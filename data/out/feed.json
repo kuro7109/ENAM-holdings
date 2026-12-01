@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-11-28T01:44:21+05:30",
+ "generated_at": "2026-12-01T05:48:59+05:30",
  "window": {
-  "from": "2026-10-29",
-  "to": "2026-11-28",
+  "from": "2026-11-01",
+  "to": "2026-12-01",
   "days": 30
  },
  "weights": {
@@ -29,11 +29,186 @@
   "worth": 40
  },
  "counts": {
-  "routine": 133,
-  "worth": 17,
-  "top": 23
+  "routine": 120,
+  "worth": 15,
+  "top": 13
  },
  "items": [
+  {
+   "id": "074fd772199c7ab2",
+   "symbol": "RELIANCE",
+   "name": "Reliance Industries",
+   "sector": "Energy & Conglomerate",
+   "filed_at": "2026-11-30T22:53:10+05:30",
+   "source": "NSE",
+   "category": "unclassified",
+   "tags": [],
+   "title": "Change in the Corporate Office address of KFin Technologies Limited, Registrar and Transfer Agent (RTA) of the Company with effect from December 1, 2026.",
+   "exchange_category": "Updates",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/kavinavora_30112026225231_SE_30112026.pdf",
+   "summary": "Received intimation from Registrar and Transfer Agent KFin Technologies Limited regarding a change in its corporate office address.",
+   "score": 5.0,
+   "tier": "routine",
+   "why": [],
+   "enriched": null,
+   "related": []
+  },
+  {
+   "id": "6dfb95482fa95365",
+   "symbol": "HDFCBANK",
+   "name": "HDFC Bank",
+   "sector": "Private Bank",
+   "filed_at": "2026-11-30T20:39:12+05:30",
+   "source": "NSE",
+   "category": "management_change",
+   "tags": [],
+   "title": "HDFC Bank Limited has informed the Exchange about change in Management",
+   "exchange_category": "Change in Management",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_30112026203613_Stock_exchange_intimation_-_Srini_V.pdf",
+   "summary": "HDFC Bank disclosed that Mr.",
+   "score": 55.0,
+   "tier": "worth",
+   "why": [],
+   "enriched": null,
+   "related": []
+  },
+  {
+   "id": "222e88dfaa37c59a",
+   "symbol": "BAJFINANCE",
+   "name": "Bajaj Finance",
+   "sector": "NBFC",
+   "filed_at": "2026-11-30T18:17:15+05:30",
+   "source": "NSE",
+   "category": "unclassified",
+   "tags": [],
+   "title": "Bajaj Finance Limited has informed the Exchange regarding Appointment of Mathan Babu Kasilingam as Group Chief Resilience and Information Security Officer w.e.f. November 30, 2026.",
+   "exchange_category": "Appointment",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_30112026181642_Change_in_SMT_Appoitment_Mathan_Babu_Kasilingam.pdf",
+   "summary": "Appointed Shri Mathan Babu Kasilingam as Group Chief Resilience and Information Security Officer, effective 30 November 2026.",
+   "score": 5.0,
+   "tier": "routine",
+   "why": [],
+   "enriched": null,
+   "related": []
+  },
+  {
+   "id": "dfaa777f17330e54",
+   "symbol": "TRENT",
+   "name": "Trent",
+   "sector": "Retail",
+   "filed_at": "2026-11-30T17:36:08+05:30",
+   "source": "NSE",
+   "category": "investor_meetings",
+   "tags": [
+    "intimation"
+   ],
+   "title": "Trent Limited has informed the Exchange about Intimation of schedule of Analyst / Institutional Investors Meeting",
+   "exchange_category": "Analysts/Institutional Investor Meet/Con. Call Updates",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/TRENT_30112026173423_InvestorAnalystMeeting30112026.pdf",
+   "summary": "Intimated the schedule of an Analyst and Institutional Investors meeting.",
+   "score": 1.6,
+   "tier": "routine",
+   "why": [],
+   "enriched": null,
+   "related": []
+  },
+  {
+   "id": "67f233ffdc5bc4ea",
+   "symbol": "HAL",
+   "name": "Hindustan Aeronautics",
+   "sector": "Defence",
+   "filed_at": "2026-11-30T15:38:00+05:30",
+   "source": "NSE",
+   "category": "management_change",
+   "tags": [],
+   "title": "Hindustan Aeronautics Limited has informed the Exchange regarding Change in Director(s) of the company.",
+   "exchange_category": "Change in Director(s)",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/HAL_30112026153745_ChangeInMngt_30112026.pdf",
+   "summary": "Informed the stock exchanges that Shri Ajay Kumar Shrivastava, DIN 10652075, will cease to be Director Engineering and Research and Development upon his superannuation…",
+   "score": 55.0,
+   "tier": "worth",
+   "why": [],
+   "enriched": null,
+   "related": []
+  },
+  {
+   "id": "f22178c8e1ba00ab",
+   "symbol": "HDFCBANK",
+   "name": "HDFC Bank",
+   "sector": "Private Bank",
+   "filed_at": "2026-11-30T12:26:11+05:30",
+   "source": "NSE",
+   "category": "unclassified",
+   "tags": [
+    "routine"
+   ],
+   "title": "HDFC Bank Limited has informed the Exchange regarding Allotment of 1194520 Shares.",
+   "exchange_category": "ESOP/ESOS/ESPS",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK_30112026122539_SELetterESOP30112026.pdf",
+   "summary": "HDFC Bank allotted 11,94,520 equity shares to employees on November 30, 2026, pursuant to the exercise of options and restricted stock units under its Employees Stock…",
+   "score": 1.0,
+   "tier": "routine",
+   "why": [],
+   "enriched": null,
+   "related": []
+  },
+  {
+   "id": "ea423236afc0f424",
+   "symbol": "DIXON",
+   "name": "Dixon Technologies",
+   "sector": "Electronics Mfg",
+   "filed_at": "2026-11-29T13:27:53+05:30",
+   "source": "NSE",
+   "category": "investor_meetings",
+   "tags": [],
+   "title": "Dixon Technologies (India) Limited has informed the Exchange about Schedule of meet",
+   "exchange_category": "Analysts/Institutional Investor Meet/Con. Call Updates",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/DIXON_29112026132725_InvestorMeetIntimation29112026.pdf",
+   "summary": "Dixon Technologies (India) Limited has intimated that its representatives will participate in the Delhi Conference CHIPTRONICS 2026 on 3rd December 2026 at 5:15 P.M.",
+   "score": 8.0,
+   "tier": "routine",
+   "why": [],
+   "enriched": null,
+   "related": []
+  },
+  {
+   "id": "7ad961f1eaacac5b",
+   "symbol": "BAJFINANCE",
+   "name": "Bajaj Finance",
+   "sector": "NBFC",
+   "filed_at": "2026-11-28T18:04:47+05:30",
+   "source": "NSE",
+   "category": "unclassified",
+   "tags": [],
+   "title": "Bajaj Finance Limited has informed the Exchange about establishment of Euro Medium Term Note Programme (\"MTN Programme\")",
+   "exchange_category": "General Updates",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_28112026180421_BSENSEIntimationMTNCommittee_Approval_for_program_establishment.pdf",
+   "summary": "Approved the establishment of a U.S.D.",
+   "score": 5.0,
+   "tier": "routine",
+   "why": [],
+   "enriched": null,
+   "related": []
+  },
+  {
+   "id": "e8339c2732ba6bfa",
+   "symbol": "IRFC",
+   "name": "IRFC",
+   "sector": "PSU Finance",
+   "filed_at": "2026-11-28T17:17:19+05:30",
+   "source": "NSE",
+   "category": "unclassified",
+   "tags": [],
+   "title": "Indian Railway Finance Corporation Limited has informed the Exchange about Intimation of fine under regulation 30 of SEBI (LODR) Regulations, 2015",
+   "exchange_category": "General Updates",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/IRFC_28112026171533_DisclosureUnderRegulation30ofSEBILODRRegulationsSeptember2026.pdf",
+   "summary": "Disclosed receipt of fines from BSE and NSE on 27th November 2026.",
+   "score": 5.0,
+   "tier": "routine",
+   "why": [],
+   "enriched": null,
+   "related": []
+  },
   {
    "id": "0ac1901d95e3f62d",
    "symbol": "TITAN",
@@ -517,6 +692,25 @@
    "related": []
   },
   {
+   "id": "f97f15f668bfe4c4",
+   "symbol": "ASIANPAINT",
+   "name": "Asian Paints",
+   "sector": "Paints",
+   "filed_at": "2026-11-24T14:24:16+05:30",
+   "source": "NSE",
+   "category": "results",
+   "tags": [],
+   "title": "This is to inform you that the management representatives would be meeting the members of the Promoter(s) & Promoter(s) Group on Friday, 27th November 2026, 4.00 pm (IST) onwards in Mumbai, to brief them on the performance of the Company for the quarter and half year ended 30th September 2026.",
+   "exchange_category": "Analysts/Institutional Investor Meet/Con. Call Updates",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_24112026142403_SEINTIMATIONPROMOTERMEETNOV2026signed.pdf",
+   "summary": "Intimated that management representatives will meet members of the Promoter and Promoter Group on Friday, 27th November 2026, at 4.00 pm IST in Mumbai.",
+   "score": 80.0,
+   "tier": "top",
+   "why": [],
+   "enriched": null,
+   "related": []
+  },
+  {
    "id": "234020465050b62e",
    "symbol": "BHARTIARTL",
    "name": "Bharti Airtel",
@@ -566,7 +760,7 @@
    "title": "Sun Pharmaceutical Industries Limited has informed the Exchange about Credit Rating",
    "exchange_category": "Credit Rating",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/SUNSEC_23112026203508_Intimation_to_SE_-_GTC_SP_Credit_Rating.pdf",
-   "summary": "Informed the exchanges that S&P Global Ratings assigned a preliminary long-term issuer credit rating of BBB+ with a stable outlook to Sun Pharma Global Treasury Centre…",
+   "summary": null,
    "score": 45.0,
    "tier": "worth",
    "why": [],
@@ -585,7 +779,7 @@
    "title": "Dixon Technologies (India) Limited has informed the Exchange about Analyst/Institutional Investor Meet",
    "exchange_category": "Analysts/Institutional Investor Meet/Con. Call Updates",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/DIXON_23112026175353_InvestorMeetOutcome23112026.pdf",
-   "summary": "Dixon Technologies held virtual one-on-one meetings on 23rd November 2026 with Tiger Pacific Capital at 2:15 P.M.",
+   "summary": null,
    "score": 8.0,
    "tier": "routine",
    "why": [],
@@ -604,7 +798,7 @@
    "title": "Find enclosed communication with respect to the institutional investor meeting to be held on 27th November 2026",
    "exchange_category": "Analysts/Institutional Investor Meet/Con. Call Updates",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_23112026174359_SEINTIMATIONANALYSTMEETSNOV272026signed.pdf",
-   "summary": "Intimated the schedule of an analyst and institutional investor meeting pursuant to Regulation 30 of the SEBI Listing Obligations and Disclosure Requirements…",
+   "summary": null,
    "score": 8.0,
    "tier": "routine",
    "why": [],
@@ -623,7 +817,7 @@
    "title": "Titan Company Limited has informed the Exchange about Credit Rating",
    "exchange_category": "Credit Rating",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/TITAN_23112026164341_SEcreditrating23112026.pdf",
-   "summary": "Informed the exchanges on 23rd November 2026 that ICRA Ltd.",
+   "summary": null,
    "score": 45.0,
    "tier": "worth",
    "why": [],
@@ -642,7 +836,7 @@
    "title": "Suzlon Energy Limited has informed the Exchange regarding 'Disclosure with respect to cyber incident'.",
    "exchange_category": "Updates",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/SUZLON1_23112026141719_Suzlon23112026.pdf",
-   "summary": "Disclosed a cyber incident on 23rd November 2026.",
+   "summary": null,
    "score": 5.0,
    "tier": "routine",
    "why": [],
@@ -661,7 +855,7 @@
    "title": "Larsen & Toubro Limited has informed the Exchange about Bagging/Receiving of orders/contracts",
    "exchange_category": "Bagging/Receiving of orders/contracts",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/PAM_23112026093338_PressRelease23112026.pdf",
-   "summary": "Secured a large order for deploying an AI cluster.",
+   "summary": null,
    "score": 5.0,
    "tier": "routine",
    "why": [],
@@ -680,7 +874,7 @@
    "title": "Persistent Systems Limited has informed the Exchange regarding 'Company Statement'.",
    "exchange_category": "Updates",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/PERSISTENTUSER1_23112026074246_CompanyStatementforexchangesreleaseNov232026Signed.pdf",
-   "summary": "Informs the exchange that a U.S.-based law firm handling its employee immigration matters may have experienced a cybersecurity incident, resulting in the purported…",
+   "summary": null,
    "score": 25.0,
    "tier": "routine",
    "why": [
@@ -709,7 +903,7 @@
    "title": "Maruti Suzuki India Limited has informed the Exchange about Price increase",
    "exchange_category": "General Updates",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/MARUTIASHISH_22112026000413_StxIntimation_PriceIncrease_22Nov20267.pdf",
-   "summary": "Increased prices of select models effective 22nd November 2026.",
+   "summary": null,
    "score": 5.0,
    "tier": "routine",
    "why": [],
@@ -728,7 +922,7 @@
    "title": "Dixon Technologies (India) Limited has informed the Exchange regarding 'Update on Asset Purchase Agreement executed between Dixon Technologies (India) Limited and Vimal Plast (India) Private Limited'.",
    "exchange_category": "Updates",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/DIXON_21112026203112_VimalClosingAnnouncement21112026.pdf",
-   "summary": "Dixon Technologies completed the acquisition of movable assets from Vimal Plast on 21st November 2026.",
+   "summary": null,
    "score": 30.0,
    "tier": "routine",
    "why": [],
@@ -750,7 +944,7 @@
    "title": "Newspaper Advertisements about opening of Special Window for transfer of physical shares",
    "exchange_category": "Copy of Newspaper Publication",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/SUNSEC_21112026124625_SEIntimationSpecialWindow21112026_signed.pdf",
-   "summary": "Published newspaper advertisements on 21 November 2026 regarding the opening of a Special Window for the transfer of physical shares.",
+   "summary": null,
    "score": 1.0,
    "tier": "routine",
    "why": [],
@@ -3299,6 +3493,28 @@
    "related": []
   },
   {
+   "id": "a55c9faeed472403",
+   "symbol": "TRENT",
+   "name": "Trent",
+   "sector": "Retail",
+   "filed_at": "2026-11-02T13:26:56+05:30",
+   "source": "NSE",
+   "category": "results",
+   "tags": [
+    "newspaper_ad",
+    "routine"
+   ],
+   "title": "Trent Limited has informed the Exchange about Newspaper Publication on Unaudited Financial Results (Standalone and Consolidated) for the second quarter and half-year ended 30th September 2026",
+   "exchange_category": "Copy of Newspaper Publication",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/TRENT_02112026132637_Q2FY27_Financial_Results_-_Newspaper_Publication.pdf",
+   "summary": null,
+   "score": 16.0,
+   "tier": "routine",
+   "why": [],
+   "enriched": null,
+   "related": []
+  },
+  {
    "id": "66e1951e4b9c1395",
    "symbol": "LT",
    "name": "Larsen & Toubro",
@@ -3401,1418 +3617,6 @@
     "vol_ratio": 2.59,
     "sigma": 3.99,
     "headline": "+5.5% on the day, 2.6x its 20-day avg volume, a 4.0σ move for this stock",
-    "severity": "high"
-   }
-  },
-  {
-   "id": "b41a1f36534afc42",
-   "symbol": "HDFCBANK",
-   "name": "HDFC Bank",
-   "sector": "Private Bank",
-   "filed_at": "2026-10-31T22:16:44+05:30",
-   "source": "NSE",
-   "category": "management_change",
-   "tags": [],
-   "title": "HDFC Bank Limited has informed the Exchange about change in Management",
-   "exchange_category": "Change in Management",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_31102026221631_SE_INTIMATION-_Sanjay_Dsouza.pdf",
-   "summary": "Sanjay D’Souza ceased as Group Head – Business Banking, Emerging & Micro Enterprises Group.",
-   "score": 55.0,
-   "tier": "worth",
-   "why": [],
-   "enriched": "ok",
-   "related": [],
-   "management": {
-    "people": [
-     {
-      "name": "Sanjay D’Souza",
-      "role": "Group Head – Business Banking, Emerging & Micro Enterprises Group",
-      "change": "ceased",
-      "effective": "October 31, 2026",
-      "reason": "superannuated",
-      "profile": "Nearly 27 years, key architect of SME business, contributed across Credit and Business",
-      "top_role": false
-     }
-    ]
-   }
-  },
-  {
-   "id": "b8e1cce54ba36912",
-   "symbol": "SUNPHARMA",
-   "name": "Sun Pharma",
-   "sector": "Pharma",
-   "filed_at": "2026-10-31T20:14:24+05:30",
-   "source": "NSE",
-   "category": "postal_ballot",
-   "tags": [],
-   "title": "Completion and Results of Postal Ballot dated 01 October 2026",
-   "exchange_category": "General Updates",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/SUNSEC_31102026201341_SEIntimationforVR_-_31_October_2026.pdf",
-   "summary": null,
-   "score": 28.0,
-   "tier": "routine",
-   "why": [
-    "Stock moved on it"
-   ],
-   "enriched": null,
-   "related": [],
-   "alert": {
-    "date": "2026-11-02",
-    "pct_change": -0.43,
-    "vol_ratio": 2.12,
-    "sigma": -0.4,
-    "headline": "-0.4% on the day, 2.1x its 20-day avg volume",
-    "severity": "medium"
-   }
-  },
-  {
-   "id": "0d92a33db10145af",
-   "symbol": "RELIANCE",
-   "name": "Reliance Industries",
-   "sector": "Energy & Conglomerate",
-   "filed_at": "2026-10-31T17:34:03+05:30",
-   "source": "NSE",
-   "category": "earnings_call",
-   "tags": [],
-   "title": "Audio recording of the discussion on the Unaudited Financial Results (Consolidated and Standalone) of the Company for the quarter and half year ended September 30, 2026, at the analyst meet held on October 30, 2026, is available on the website of the Company.",
-   "exchange_category": "Analysts/Institutional Investor Meet/Con. Call Updates",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/kavinavora_31102026173331_SE_31102026_AR.pdf",
-   "summary": null,
-   "score": 35.0,
-   "tier": "routine",
-   "why": [
-    "Stock moved on it"
-   ],
-   "enriched": null,
-   "related": [],
-   "alert": {
-    "date": "2026-11-02",
-    "pct_change": 11.6,
-    "vol_ratio": 5.83,
-    "sigma": 8.62,
-    "headline": "+11.6% on the day, 5.8x its 20-day avg volume, a 8.6σ move for this stock",
-    "severity": "high"
-   }
-  },
-  {
-   "id": "057fcb3d8df1737f",
-   "symbol": "SUNPHARMA",
-   "name": "Sun Pharma",
-   "sector": "Pharma",
-   "filed_at": "2026-10-31T17:32:02+05:30",
-   "source": "NSE",
-   "category": "unclassified",
-   "tags": [
-    "newspaper_ad",
-    "routine"
-   ],
-   "title": "Sun Pharmaceutical Industries Limited has informed the Exchange about Copy of Newspaper Publication",
-   "exchange_category": "Copy of Newspaper Publication",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/SUNSEC_31102026173121_SEIntimationforFinancialResultsNewspaperadvertisement.pdf",
-   "summary": null,
-   "score": 21.0,
-   "tier": "routine",
-   "why": [
-    "Stock moved on it"
-   ],
-   "enriched": null,
-   "related": [],
-   "alert": {
-    "date": "2026-11-02",
-    "pct_change": -0.43,
-    "vol_ratio": 2.12,
-    "sigma": -0.4,
-    "headline": "-0.4% on the day, 2.1x its 20-day avg volume",
-    "severity": "medium"
-   }
-  },
-  {
-   "id": "f65930e1500ce3c6",
-   "symbol": "LT",
-   "name": "Larsen & Toubro",
-   "sector": "Capital Goods",
-   "filed_at": "2026-10-31T13:00:35+05:30",
-   "source": "NSE",
-   "category": "M&A",
-   "tags": [],
-   "title": "Updates on the Business Transfer Agreement with Vyoma.AI Limited (Vyoma), Wholly owned Subsidiary of the Company and Share Purchase Agreement towards sale of entire stake held in L&T Network Services Private Limited to Vyoma Extension of timeline of completion",
-   "exchange_category": "General Updates",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/AB_31102026130022_SEIntimation_ExtensionofBTAVyoma_31102026.pdf",
-   "summary": "L&T extends Vyoma transaction completion to March 31, 2027.",
-   "score": 95.0,
-   "tier": "top",
-   "why": [],
-   "enriched": "ok",
-   "related": []
-  },
-  {
-   "id": "5bbaee3893aaf0d9",
-   "symbol": "BHARTIARTL",
-   "name": "Bharti Airtel",
-   "sector": "Telecom",
-   "filed_at": "2026-10-30T22:40:24+05:30",
-   "source": "NSE",
-   "category": "unclassified",
-   "tags": [],
-   "title": "Bharti Airtel Limited has informed the Exchange about Action(s) taken or orders passed",
-   "exchange_category": "Action(s) taken or orders passed",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_30102026223927_BhartiAirtelSTXdisclosure.pdf",
-   "summary": "TRAI levied ₹5.4 million penalty for alleged non‑compliance in Q4 2024.",
-   "score": 15.0,
-   "tier": "routine",
-   "why": [
-    "Stock moved on it"
-   ],
-   "enriched": "ok",
-   "related": [
-    {
-     "id": "e4f1bf3bcb7ef0ff",
-     "title": "Bharti Airtel Limited has informed the Exchange about Copy of Newspaper Publication",
-     "pdf_url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_30102026152337_STXintimationOctober302026.pdf",
-     "filed_at": "2026-10-30T15:23:54+05:30"
-    }
-   ],
-   "alert": {
-    "date": "2026-11-03",
-    "pct_change": 3.77,
-    "vol_ratio": 2.06,
-    "sigma": 2.38,
-    "headline": "+3.8% on the day, 2.1x its 20-day avg volume, a 2.4σ move for this stock",
-    "severity": "medium"
-   }
-  },
-  {
-   "id": "aa97b2dca7530642",
-   "symbol": "DIXON",
-   "name": "Dixon Technologies",
-   "sector": "Electronics Mfg",
-   "filed_at": "2026-10-30T20:32:52+05:30",
-   "source": "NSE",
-   "category": "investor_meetings",
-   "tags": [],
-   "title": "Dixon Technologies (India) Limited has informed the Exchange about Link of Recording",
-   "exchange_category": "Analysts/Institutional Investor Meet/Con. Call Updates",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/DIXON_30102026203021_ConferenceCallRecordingIntimation30102026.pdf",
-   "summary": null,
-   "score": 28.0,
-   "tier": "routine",
-   "why": [
-    "Stock moved on it"
-   ],
-   "enriched": null,
-   "related": [],
-   "alert": {
-    "date": "2026-11-02",
-    "pct_change": 11.99,
-    "vol_ratio": 5.95,
-    "sigma": 7.03,
-    "headline": "+12.0% on the day, 6.0x its 20-day avg volume, a 7.0σ move for this stock",
-    "severity": "high"
-   }
-  },
-  {
-   "id": "a20d1cf787e16514",
-   "symbol": "SUNPHARMA",
-   "name": "Sun Pharma",
-   "sector": "Pharma",
-   "filed_at": "2026-10-30T20:13:58+05:30",
-   "source": "NSE",
-   "category": "investor_meetings",
-   "tags": [],
-   "title": "Sun Pharmaceutical Industries Limited has informed the Exchange about Link of Recording",
-   "exchange_category": "Analysts/Institutional Investor Meet/Con. Call Updates",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/SUNPHARMA456_30102026201207_IntimationSE20261030_Q2FY27_Call_Recording_Signed.pdf",
-   "summary": null,
-   "score": 28.0,
-   "tier": "routine",
-   "why": [
-    "Stock moved on it"
-   ],
-   "enriched": null,
-   "related": [],
-   "alert": {
-    "date": "2026-11-02",
-    "pct_change": -0.43,
-    "vol_ratio": 2.12,
-    "sigma": -0.4,
-    "headline": "-0.4% on the day, 2.1x its 20-day avg volume",
-    "severity": "medium"
-   }
-  },
-  {
-   "id": "69066f395aedb14f",
-   "symbol": "RELIANCE",
-   "name": "Reliance Industries",
-   "sector": "Energy & Conglomerate",
-   "filed_at": "2026-10-30T19:47:12+05:30",
-   "source": "NSE",
-   "category": "investor_meetings",
-   "tags": [],
-   "title": "Reliance Industries Limited has informed the Exchange about Investor Presentation",
-   "exchange_category": "Investor Presentation",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/kavinavora_30102026194557_SE_30102026_IP.pdf",
-   "summary": "Reliance Industries presents unaudited Q2 FY27 results at analyst meet, available online.",
-   "score": 18.0,
-   "tier": "routine",
-   "why": [
-    "Stock moved on it"
-   ],
-   "enriched": "ok",
-   "related": [],
-   "alert": {
-    "date": "2026-11-02",
-    "pct_change": 11.6,
-    "vol_ratio": 5.83,
-    "sigma": 8.62,
-    "headline": "+11.6% on the day, 5.8x its 20-day avg volume, a 8.6σ move for this stock",
-    "severity": "high"
-   }
-  },
-  {
-   "id": "e602346edd1bbb20",
-   "symbol": "RELIANCE",
-   "name": "Reliance Industries",
-   "sector": "Energy & Conglomerate",
-   "filed_at": "2026-10-30T19:40:11+05:30",
-   "source": "NSE",
-   "category": "results",
-   "tags": [],
-   "title": "In continuation of our letter dated October 27, 2026, we wish to inform you that the Board of Directors of the Company, at its meeting held today, has, inter alia:1. approved the unaudited Financial Results (Consolidated and Standalone) for the quarter and half year ended September 30, 2026; and2. passed an enabling resolution authorising the issuance of listed, secured / unsecured, redeemable non-convertible debentures up to Rs. 15,000 crore, in one or more tranches, on private placement basis.",
-   "exchange_category": "Outcome of Board Meeting",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/kavinavora_30102026193952_SE_30102026_Results.pdf",
-   "summary": "Revenue +29% YoY, PAT +32% YoY, EBITDA margin 16.9% (-80 bps)",
-   "score": 100,
-   "tier": "top",
-   "why": [
-    "PAT +32% YoY",
-    "Stock moved on it"
-   ],
-   "enriched": "ok",
-   "related": [
-    {
-     "id": "6bf2ebd3eb179a22",
-     "title": "In continuation of our letter of today's date on the Unaudited Financial Results (Consolidated and Standalone) for the quarter and half year ended September 30, 2026, we attach a copy of media release being issued by the Company.",
-     "pdf_url": "https://nsearchives.nseindia.in/corporate/kavinavora_30102026194315_SE_30102026_MR.pdf",
-     "filed_at": "2026-10-30T19:43:24+05:30"
-    },
-    {
-     "id": "70d0cbf0b448b8ca",
-     "title": "In continuation of our letter dated October 27, 2026, we wish to inform you that the Board of Directors of the Company, at its meeting held today, has, inter alia:1. approved the unaudited Financial Results (Consolidated and Standalone) for the quarter and half year ended September 30, 2026; and2. passed an enabling resolution authorising the issuance of listed, secured / unsecured, redeemable non-convertible debentures up to Rs. 15,000 crore, in one or more tranches, on private placement basis.",
-     "pdf_url": "https://nsearchives.nseindia.in/corporate/kavinavora_30102026193935_SE_30102026_Results.pdf",
-     "filed_at": "2026-10-30T19:40:11+05:30"
-    }
-   ],
-   "results": {
-    "statement": "consolidated",
-    "unit": "₹ crore",
-    "is_lender": false,
-    "labels": {
-     "current": "Q2 FY27 (30-Sep-2026)",
-     "previous_quarter": "Q1 FY27 (30-Jun-2026)",
-     "year_ago_quarter": "Q2 FY26 (30-Sep-2025)"
-    },
-    "rows": [
-     {
-      "metric": "Revenue",
-      "key": "revenue",
-      "current": 332861.0,
-      "previous_quarter": 311850.0,
-      "year_ago_quarter": 258898.0,
-      "qoq": 6.7,
-      "yoy": 28.6
-     },
-     {
-      "metric": "EBITDA",
-      "key": "ebitda",
-      "current": 56316.0,
-      "previous_quarter": 47322.0,
-      "year_ago_quarter": 45939.0,
-      "qoq": 19.0,
-      "yoy": 22.6
-     },
-     {
-      "metric": "PBT",
-      "key": "pbt",
-      "current": 38613.0,
-      "previous_quarter": 30630.0,
-      "year_ago_quarter": 29124.0,
-      "qoq": 26.1,
-      "yoy": 32.6
-     },
-     {
-      "metric": "PAT",
-      "key": "pat",
-      "current": 29250.0,
-      "previous_quarter": 23001.0,
-      "year_ago_quarter": 22146.0,
-      "qoq": 27.2,
-      "yoy": 32.1
-     }
-    ],
-    "margins": {
-     "ebitda": {
-      "current": 16.9,
-      "previous_quarter": 15.2,
-      "year_ago_quarter": 17.7
-     },
-     "pat": {
-      "current": 8.8,
-      "previous_quarter": 7.4,
-      "year_ago_quarter": 8.6
-     }
-    },
-    "checks": [],
-    "headline": "Revenue +29% YoY, PAT +32% YoY, EBITDA margin 16.9% (-80 bps)",
-    "complete": true,
-    "ebitda_note": "EBITDA = PBT + finance costs + D&A − other income − one-offs"
-   },
-   "alert": {
-    "date": "2026-11-02",
-    "pct_change": 11.6,
-    "vol_ratio": 5.83,
-    "sigma": 8.62,
-    "headline": "+11.6% on the day, 5.8x its 20-day avg volume, a 8.6σ move for this stock",
-    "severity": "high"
-   }
-  },
-  {
-   "id": "64015cb308bba601",
-   "symbol": "INFY",
-   "name": "Infosys",
-   "sector": "IT Services",
-   "filed_at": "2026-10-30T18:50:50+05:30",
-   "source": "NSE",
-   "category": "press_release",
-   "tags": [],
-   "title": "Infosys Limited has informed the Exchange regarding 'Infosys Announces Expansion of Pocharam Development Center in Hyderabad'.",
-   "exchange_category": "Updates",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/INFY_30102026185037_PR_30102026.pdf",
-   "summary": "Infosys expands Pocharam Development Center with 1.1 million sq. ft. facility, adding 10,000 seats and 13,000 workforce capacity.",
-   "score": 5,
-   "tier": "routine",
-   "why": [],
-   "enriched": "ok",
-   "related": []
-  },
-  {
-   "id": "673c64601f5ae4ae",
-   "symbol": "SUZLON",
-   "name": "Suzlon Energy",
-   "sector": "Renewables",
-   "filed_at": "2026-10-30T18:22:36+05:30",
-   "source": "NSE",
-   "category": "credit_rating",
-   "tags": [],
-   "title": "Suzlon Energy Limited has informed the Exchange about Credit Rating",
-   "exchange_category": "Credit Rating",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/SUZLON1_30102026182203_Suzlon30102026.pdf",
-   "summary": "ICRA upgrades Suzlon Energy Limited ratings; long-term A+ positive, short-term A1 reaffirmed, bank loan facilities Rs.2635 crores.",
-   "score": 55.0,
-   "tier": "worth",
-   "why": [],
-   "enriched": "ok",
-   "related": []
-  },
-  {
-   "id": "1799cfe3d1747723",
-   "symbol": "DIXON",
-   "name": "Dixon Technologies",
-   "sector": "Electronics Mfg",
-   "filed_at": "2026-10-30T16:19:57+05:30",
-   "source": "NSE",
-   "category": "investor_meetings",
-   "tags": [],
-   "title": "Dixon Technologies (India) Limited has informed the Exchange about Investor Presentation",
-   "exchange_category": "Investor Presentation",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/DIXON_30102026161836_OutcomewithPPT30102026.pdf",
-   "summary": "Board approved un-audited Q4/half-year results: revenue ₹21,863 crores (+42%), EBITDA ₹666 crores (-37%), PAT ₹411 crores (-45%).",
-   "score": 38.0,
-   "tier": "routine",
-   "why": [
-    "Stock moved on it"
-   ],
-   "enriched": "ok",
-   "related": [],
-   "alert": {
-    "date": "2026-11-02",
-    "pct_change": 11.99,
-    "vol_ratio": 5.95,
-    "sigma": 7.03,
-    "headline": "+12.0% on the day, 6.0x its 20-day avg volume, a 7.0σ move for this stock",
-    "severity": "high"
-   }
-  },
-  {
-   "id": "a2d7b0676ef8da50",
-   "symbol": "DIXON",
-   "name": "Dixon Technologies",
-   "sector": "Electronics Mfg",
-   "filed_at": "2026-10-30T16:10:12+05:30",
-   "source": "NSE",
-   "category": "management_change",
-   "tags": [],
-   "title": "Dixon Technologies (India) Limited has informed the Exchange about change in Management",
-   "exchange_category": "Change in Management",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/DIXON_30102026160939_Outcome30102026.pdf",
-   "summary": "Mr. Prithvi Vachani appointed as Additional Director (Executive Director) effective 30‑Oct‑2026.",
-   "score": 75.0,
-   "tier": "top",
-   "why": [
-    "Stock moved on it"
-   ],
-   "enriched": "ok",
-   "related": [],
-   "management": {
-    "people": [
-     {
-      "name": "Mr. Prithvi Vachani",
-      "role": "Additional Director (Executive Director)",
-      "change": "appointed",
-      "effective": "2026-10-30",
-      "reason": "Appointment as an Additional Director in the capacity of Executive Director for a period of 5 consecutive years",
-      "profile": "Vice President at Dixon Technologies, 2017 Bentley University graduate, MBA London Business School, led collaborations with boAt, Asus, HP, Jio, Xiaomi, spearheaded expansion in Chennai and mobile division",
-      "top_role": false
-     }
-    ]
-   },
-   "alert": {
-    "date": "2026-11-02",
-    "pct_change": 11.99,
-    "vol_ratio": 5.95,
-    "sigma": 7.03,
-    "headline": "+12.0% on the day, 6.0x its 20-day avg volume, a 7.0σ move for this stock",
-    "severity": "high"
-   }
-  },
-  {
-   "id": "7c10727a206096ac",
-   "symbol": "DIXON",
-   "name": "Dixon Technologies",
-   "sector": "Electronics Mfg",
-   "filed_at": "2026-10-30T16:07:23+05:30",
-   "source": "NSE",
-   "category": "results",
-   "tags": [],
-   "title": "Dixon Technologies (India) Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
-   "exchange_category": "Outcome of Board Meeting",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/DIXON_30102026160547_Outcome30102026.pdf",
-   "summary": "Revenue +47% YoY, PAT -45% YoY, EBITDA margin 2.7% (-110 bps)",
-   "score": 100,
-   "tier": "top",
-   "why": [
-    "PAT -45% YoY",
-    "Stock moved on it"
-   ],
-   "enriched": "ok",
-   "related": [
-    {
-     "id": "678562700a69113b",
-     "title": "Dixon Technologies (India) Limited has informed the Exchange about copy of newspaper publication of Unaudited Financial Results (standalone & consolidated) of the Company for the quarter and half year ended 30th September, 2026",
-     "pdf_url": "https://nsearchives.nseindia.in/corporate/DIXON_31102026192630_NewspaperAdvertisement31101026.pdf",
-     "filed_at": "2026-10-31T19:32:44+05:30"
-    }
-   ],
-   "results": {
-    "statement": "consolidated",
-    "unit": "Rupees in Crores",
-    "is_lender": false,
-    "labels": {
-     "current": "Q2 FY27 (30-Sep-2026)",
-     "previous_quarter": "Q1 FY27 (30-Jun-2026)",
-     "year_ago_quarter": "Q2 FY26 (30-Sep-2025)"
-    },
-    "rows": [
-     {
-      "metric": "Revenue",
-      "key": "revenue",
-      "current": 21793.64,
-      "previous_quarter": 15547.66,
-      "year_ago_quarter": 14855.04,
-      "qoq": 40.2,
-      "yoy": 46.7
-     },
-     {
-      "metric": "EBITDA",
-      "key": "ebitda",
-      "current": 596.82,
-      "previous_quarter": 463.12,
-      "year_ago_quarter": 561.33,
-      "qoq": 28.9,
-      "yoy": 6.3
-     },
-     {
-      "metric": "PBT",
-      "key": "pbt",
-      "current": 532.35,
-      "previous_quarter": 868.98,
-      "year_ago_quarter": 923.59,
-      "qoq": -38.7,
-      "yoy": -42.4
-     },
-     {
-      "metric": "PAT",
-      "key": "pat",
-      "current": 410.87,
-      "previous_quarter": 717.83,
-      "year_ago_quarter": 745.7,
-      "qoq": -42.8,
-      "yoy": -44.9
-     }
-    ],
-    "margins": {
-     "ebitda": {
-      "current": 2.7,
-      "previous_quarter": 3.0,
-      "year_ago_quarter": 3.8
-     },
-     "pat": {
-      "current": 1.9,
-      "previous_quarter": 4.6,
-      "year_ago_quarter": 5.0
-     }
-    },
-    "checks": [],
-    "headline": "Revenue +47% YoY, PAT -45% YoY, EBITDA margin 2.7% (-110 bps)",
-    "complete": true,
-    "ebitda_note": "EBITDA = PBT + finance costs + D&A − other income − one-offs"
-   },
-   "alert": {
-    "date": "2026-11-02",
-    "pct_change": 11.99,
-    "vol_ratio": 5.95,
-    "sigma": 7.03,
-    "headline": "+12.0% on the day, 6.0x its 20-day avg volume, a 7.0σ move for this stock",
-    "severity": "high"
-   }
-  },
-  {
-   "id": "c16efb80fa470707",
-   "symbol": "SUNPHARMA",
-   "name": "Sun Pharma",
-   "sector": "Pharma",
-   "filed_at": "2026-10-30T15:18:46+05:30",
-   "source": "NSE",
-   "category": "unclassified",
-   "tags": [
-    "routine"
-   ],
-   "title": "Appointment of Statutory Auditors Pursuant to Mandatory Auditor Rotation",
-   "exchange_category": "General Updates",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/SUNSEC_30102026151827_BMOutcome30102026_Conclusion.pdf",
-   "summary": null,
-   "score": 21.0,
-   "tier": "routine",
-   "why": [
-    "Stock moved on it"
-   ],
-   "enriched": null,
-   "related": [],
-   "alert": {
-    "date": "2026-10-30",
-    "pct_change": 0.95,
-    "vol_ratio": 3.43,
-    "sigma": 0.89,
-    "headline": "+0.9% on the day, 3.4x its 20-day avg volume",
-    "severity": "medium"
-   }
-  },
-  {
-   "id": "b5a81d22cfd6ec32",
-   "symbol": "BAJFINANCE",
-   "name": "Bajaj Finance",
-   "sector": "NBFC",
-   "filed_at": "2026-10-30T14:53:37+05:30",
-   "source": "NSE",
-   "category": "unclassified",
-   "tags": [],
-   "title": "Bajaj Finance Limited has informed the Exchange regarding allotment of 2,06,950 securities pursuant to Non Convertible Securities at its meeting held on October 30, 2026",
-   "exchange_category": "Allotment of Securities",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_30102026145301_REG30_Allotment_intimation.pdf",
-   "summary": "Bajaj Finance allotted 2,06,950 NCDs on 30 Oct 2026, Rs. 2,069.501 crore, listed on BSE Wholesale Debt Market.",
-   "score": -5.0,
-   "tier": "routine",
-   "why": [],
-   "enriched": "ok",
-   "related": []
-  },
-  {
-   "id": "4dc711c29e8643db",
-   "symbol": "SUZLON",
-   "name": "Suzlon Energy",
-   "sector": "Renewables",
-   "filed_at": "2026-10-30T14:28:30+05:30",
-   "source": "NSE",
-   "category": "unclassified",
-   "tags": [],
-   "title": "Suzlon Energy Limited has informed the Exchange about Rumour Verification - Regulation 30(11)",
-   "exchange_category": "Rumour Verification - Regulation 30(11)",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/SUZLON1_30102026142755_Suzlon30102026.pdf",
-   "summary": "Suzlon Energy Limited reports MPM on 30 Oct 2026 at 9.36 a.m., no trigger found.",
-   "score": 15.0,
-   "tier": "routine",
-   "why": [
-    "Stock moved on it"
-   ],
-   "enriched": "ok",
-   "related": [],
-   "alert": {
-    "date": "2026-10-30",
-    "pct_change": -7.86,
-    "vol_ratio": 4.46,
-    "sigma": -4.23,
-    "headline": "-7.9% on the day, 4.5x its 20-day avg volume, a 4.2σ move for this stock",
-    "severity": "high"
-   }
-  },
-  {
-   "id": "2a5df608bf452ce7",
-   "symbol": "SUNPHARMA",
-   "name": "Sun Pharma",
-   "sector": "Pharma",
-   "filed_at": "2026-10-30T14:15:10+05:30",
-   "source": "NSE",
-   "category": "results",
-   "tags": [],
-   "title": "Unaudited Financial Results for the quarter and half year ended 30 September 2026",
-   "exchange_category": "Outcome of Board Meeting",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/SUNSEC_30102026141321_BMOutcomeFinancialoct26signed.pdf",
-   "summary": "Revenue +12% YoY, PAT -36% YoY, EBITDA margin 29.3% (-210 bps)",
-   "score": 100,
-   "tier": "top",
-   "why": [
-    "PAT -36% YoY",
-    "Stock moved on it"
-   ],
-   "enriched": "ok",
-   "related": [],
-   "results": {
-    "statement": "consolidated",
-    "unit": "₹ Million",
-    "is_lender": false,
-    "labels": {
-     "current": "Quarter ended 30.09.2026",
-     "previous_quarter": "Quarter ended 30.06.2026",
-     "year_ago_quarter": "Quarter ended 30.09.2025"
-    },
-    "rows": [
-     {
-      "metric": "Revenue",
-      "key": "revenue",
-      "current": 161987.1,
-      "previous_quarter": 152998.8,
-      "year_ago_quarter": 144783.1,
-      "qoq": 5.9,
-      "yoy": 11.9
-     },
-     {
-      "metric": "EBITDA",
-      "key": "ebitda",
-      "current": 47504.0,
-      "previous_quarter": 44272.4,
-      "year_ago_quarter": 45391.9,
-      "qoq": 7.3,
-      "yoy": 4.7
-     },
-     {
-      "metric": "PBT",
-      "key": "pbt",
-      "current": 31593.7,
-      "previous_quarter": 40988.1,
-      "year_ago_quarter": 41676.1,
-      "qoq": -22.9,
-      "yoy": -24.2
-     },
-     {
-      "metric": "PAT",
-      "key": "pat",
-      "current": 19885.3,
-      "previous_quarter": 28947.9,
-      "year_ago_quarter": 31179.5,
-      "qoq": -31.3,
-      "yoy": -36.2
-     }
-    ],
-    "margins": {
-     "ebitda": {
-      "current": 29.3,
-      "previous_quarter": 28.9,
-      "year_ago_quarter": 31.4
-     },
-     "pat": {
-      "current": 12.3,
-      "previous_quarter": 18.9,
-      "year_ago_quarter": 21.5
-     }
-    },
-    "checks": [
-     "Exceptional items of 12,688 this quarter; EBITDA excludes them"
-    ],
-    "headline": "Revenue +12% YoY, PAT -36% YoY, EBITDA margin 29.3% (-210 bps)",
-    "complete": true,
-    "ebitda_note": "EBITDA = PBT + finance costs + D&A − other income − one-offs"
-   },
-   "alert": {
-    "date": "2026-10-30",
-    "pct_change": 0.95,
-    "vol_ratio": 3.43,
-    "sigma": 0.89,
-    "headline": "+0.9% on the day, 3.4x its 20-day avg volume",
-    "severity": "medium"
-   }
-  },
-  {
-   "id": "5de377f4266103bc",
-   "symbol": "HDFCBANK",
-   "name": "HDFC Bank",
-   "sector": "Private Bank",
-   "filed_at": "2026-10-30T13:24:25+05:30",
-   "source": "NSE",
-   "category": "unclassified",
-   "tags": [
-    "routine"
-   ],
-   "title": "HDFC Bank Limited has informed the Exchange regarding Allotment of 4675598 Shares.",
-   "exchange_category": "ESOP/ESOS/ESPS",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK_30102026132409_SELetterESOP30102026.pdf",
-   "summary": null,
-   "score": 1.0,
-   "tier": "routine",
-   "why": [],
-   "enriched": null,
-   "related": []
-  },
-  {
-   "id": "2042f5b4ac5178b1",
-   "symbol": "POLYCAB",
-   "name": "Polycab India",
-   "sector": "Cables & Wires",
-   "filed_at": "2026-10-30T12:20:09+05:30",
-   "source": "NSE",
-   "category": "litigation",
-   "tags": [],
-   "title": "Polycab India Limited has informed the Exchange about the order passed by NCLAT setting aside the order of NCLT Ahmedabad bench dated October 07, 2026",
-   "exchange_category": "Corporate Insolvency Resolution Process",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/POLYCAB_30102026121954_SECIRP30102026.pdf",
-   "summary": "NCLAT set aside NCLT Ahmedabad order dated Oct 07, 2026 in Polycab case",
-   "score": 75.0,
-   "tier": "top",
-   "why": [],
-   "enriched": "ok",
-   "related": []
-  },
-  {
-   "id": "9c0fc21f277ba247",
-   "symbol": "SUNPHARMA",
-   "name": "Sun Pharma",
-   "sector": "Pharma",
-   "filed_at": "2026-10-30T08:05:47+05:30",
-   "source": "NSE",
-   "category": "press_release",
-   "tags": [],
-   "title": "Sun Pharmaceutical Industries Limited has informed the Exchange regarding a press release dated October 30, 2026, titled \"ILUMYA® (tildrakizumab-asmn) approved in the U.S. for the Treatment of Adults with Active Psoriatic Arthritis\".",
-   "exchange_category": "Press Release",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/SUNSEC_30102026080437_SE_Intimation_of_Press_Release_ILUMYA_PsA_Approval.pdf",
-   "summary": "FDA approves ILUMYA for psoriatic arthritis, expanding Sun Pharma’s portfolio.",
-   "score": 60.0,
-   "tier": "worth",
-   "why": [
-    "Stock moved on it"
-   ],
-   "enriched": "ok",
-   "related": [],
-   "alert": {
-    "date": "2026-10-30",
-    "pct_change": 0.95,
-    "vol_ratio": 3.43,
-    "sigma": 0.89,
-    "headline": "+0.9% on the day, 3.4x its 20-day avg volume",
-    "severity": "medium"
-   }
-  },
-  {
-   "id": "d0d0c183ba37118f",
-   "symbol": "ASIANPAINT",
-   "name": "Asian Paints",
-   "sector": "Paints",
-   "filed_at": "2026-10-29T21:18:39+05:30",
-   "source": "NSE",
-   "category": "investor_meetings",
-   "tags": [],
-   "title": "Asian Paints Limited has informed the Exchange about Link of Recording",
-   "exchange_category": "Analysts/Institutional Investor Meet/Con. Call Updates",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_29102026211830_SE_intimation__Audio_Recording_Q2FY26-27signed.pdf",
-   "summary": null,
-   "score": 8.0,
-   "tier": "routine",
-   "why": [],
-   "enriched": null,
-   "related": []
-  },
-  {
-   "id": "3ca557de7b7dd366",
-   "symbol": "SUZLON",
-   "name": "Suzlon Energy",
-   "sector": "Renewables",
-   "filed_at": "2026-10-29T20:36:10+05:30",
-   "source": "NSE",
-   "category": "investor_meetings",
-   "tags": [],
-   "title": "Suzlon Energy Limited has informed the Exchange about Link of Recording",
-   "exchange_category": "Analysts/Institutional Investor Meet/Con. Call Updates",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/SUZLON1_29102026203518_Suzlon29102026.pdf",
-   "summary": null,
-   "score": 28.0,
-   "tier": "routine",
-   "why": [
-    "Stock moved on it"
-   ],
-   "enriched": null,
-   "related": [],
-   "alert": {
-    "date": "2026-10-30",
-    "pct_change": -7.86,
-    "vol_ratio": 4.46,
-    "sigma": -4.23,
-    "headline": "-7.9% on the day, 4.5x its 20-day avg volume, a 4.2σ move for this stock",
-    "severity": "high"
-   }
-  },
-  {
-   "id": "1f40409602d162c5",
-   "symbol": "ASIANPAINT",
-   "name": "Asian Paints",
-   "sector": "Paints",
-   "filed_at": "2026-10-29T16:45:56+05:30",
-   "source": "NSE",
-   "category": "investor_meetings",
-   "tags": [],
-   "title": "Asian Paints Limited has informed the Exchange about Investor Presentation",
-   "exchange_category": "Investor Presentation",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_29102026164544_SEIntimation_Investor_Presentation_Q2FY26-27pdfsigned.pdf",
-   "summary": "Asian Paints informs exchange of investor presentation for Q2 and H1 FY27 results.",
-   "score": -12.0,
-   "tier": "routine",
-   "why": [],
-   "enriched": "ok",
-   "related": []
-  },
-  {
-   "id": "5418a59b100b7ab6",
-   "symbol": "TRENT",
-   "name": "Trent",
-   "sector": "Retail",
-   "filed_at": "2026-10-29T16:32:13+05:30",
-   "source": "NSE",
-   "category": "management_change",
-   "tags": [],
-   "title": "Trent Limited has informed the Exchange regarding Appointment of Mrs Kalpana Merchant as Non- Executive Independent Director of the company w.e.f. October 30, 2026.",
-   "exchange_category": "Appointment",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/TRENT_29102026163140_AppointmentofDirector.pdf",
-   "summary": "Noel Tata retired; Bahram Vakil appointed Chairman; Rajiv Dube appointed Additional Director; Kalpana Merchant appointed Independent Director.",
-   "score": 75.0,
-   "tier": "top",
-   "why": [
-    "Stock moved on it"
-   ],
-   "enriched": "ok",
-   "related": [
-    {
-     "id": "0204dd0c1421a5ef",
-     "title": "Trent Limited has informed the Exchange regarding Change in Director(s) of the company.",
-     "pdf_url": "https://nsearchives.nseindia.in/corporate/TRENT_29102026163102_AppointmentofDirector.pdf",
-     "filed_at": "2026-10-29T16:32:13+05:30"
-    },
-    {
-     "id": "ee8a9fad193d6ebb",
-     "title": "Trent Limited has informed the Exchange regarding Appointment of Mr Rajiv Dube as Non- Executive Director of the company w.e.f. October 30, 2026.",
-     "pdf_url": "https://nsearchives.nseindia.in/corporate/TRENT_29102026163044_AppointmentofDirector.pdf",
-     "filed_at": "2026-10-29T16:32:13+05:30"
-    },
-    {
-     "id": "5ceb0cd946e8b33c",
-     "title": "Trent Limited has informed the Exchange about Retirement of Mr. Noel N Tata as the Chairman",
-     "pdf_url": "https://nsearchives.nseindia.in/corporate/TRENT_29102026163122_AppointmentofDirector.pdf",
-     "filed_at": "2026-10-29T16:32:13+05:30"
-    }
-   ],
-   "management": {
-    "people": [
-     {
-      "name": "Noel N. Tata",
-      "role": "Chairman",
-      "change": "retired",
-      "effective": "11th November 2026",
-      "reason": "Retirement as Chairman and Director",
-      "profile": null,
-      "top_role": true
-     },
-     {
-      "name": "Bahram Vakil",
-      "role": "Chairman",
-      "change": "appointed",
-      "effective": "12th November 2026",
-      "reason": "Appointment as Chairman",
-      "profile": null,
-      "top_role": true,
-      "bio": "Bahram Vakil, co‑founder of AZB & Partners, has served on Trent’s board and as vice‑chairman of Tata Investment Corporation; he holds an LLM from Columbia and has practiced law in India and New York. He was appointed Chairman of Trent in November 2023, succeeding Noel Tata.",
-      "previous_employers": [
-       "AZB & Partners",
-       "Tata Investment Corporation",
-       "BASF India"
-      ],
-      "bio_sources": [
-       "https://www.linkedin.com/news/story/noel-tata-to-step-down-as-trent-chairman-8863401",
-       "https://www.linkedin.com/news/story/noel-tata-steps-down-from-tata-investment-corporation-8863401",
-       "https://www.linkedin.com/posts/meamabhinav_the-company-behind-zudio-and-westside-will-activity-7522172435362631680-hqQL"
-      ]
-     },
-     {
-      "name": "Rajiv Dube",
-      "role": "Additional Director (Non-Executive, Non-Independent)",
-      "change": "appointed",
-      "effective": "30th October 2026",
-      "reason": "Appointment as Additional Director",
-      "profile": "Attached separately",
-      "top_role": false
-     },
-     {
-      "name": "Kalpana Merchant",
-      "role": "Independent Director",
-      "change": "appointed",
-      "effective": "30th October 2026",
-      "reason": "Appointment as Independent Director for 3 years",
-      "profile": "Attached separately",
-      "top_role": false
-     }
-    ]
-   },
-   "alert": {
-    "date": "2026-10-30",
-    "pct_change": 5.44,
-    "vol_ratio": 3.86,
-    "sigma": 2.55,
-    "headline": "+5.4% on the day, 3.9x its 20-day avg volume, a 2.6σ move for this stock",
-    "severity": "high"
-   }
-  },
-  {
-   "id": "2a70483faefc6860",
-   "symbol": "TRENT",
-   "name": "Trent",
-   "sector": "Retail",
-   "filed_at": "2026-10-29T16:21:37+05:30",
-   "source": "NSE",
-   "category": "results",
-   "tags": [],
-   "title": "Trent Limited has informed the Exchange regarding a press release dated October 29, 2026, titled \"Press Release on Unaudited Financial Results (Standalone and Consolidated) for thesecond quarter and half-year ended 30th September 2026\".",
-   "exchange_category": "Press Release",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/TRENT_29102026162053_PressReleaseOct2026.pdf",
-   "summary": null,
-   "score": 100.0,
-   "tier": "top",
-   "why": [
-    "Stock moved on it"
-   ],
-   "enriched": "failed",
-   "related": [
-    {
-     "id": "a55c9faeed472403",
-     "title": "Trent Limited has informed the Exchange about Newspaper Publication on Unaudited Financial Results (Standalone and Consolidated) for the second quarter and half-year ended 30th September 2026",
-     "pdf_url": "https://nsearchives.nseindia.in/corporate/TRENT_02112026132637_Q2FY27_Financial_Results_-_Newspaper_Publication.pdf",
-     "filed_at": "2026-11-02T13:26:56+05:30"
-    }
-   ],
-   "alert": {
-    "date": "2026-10-30",
-    "pct_change": 5.44,
-    "vol_ratio": 3.86,
-    "sigma": 2.55,
-    "headline": "+5.4% on the day, 3.9x its 20-day avg volume, a 2.6σ move for this stock",
-    "severity": "high"
-   }
-  },
-  {
-   "id": "c2c99683ca3d938d",
-   "symbol": "TRENT",
-   "name": "Trent",
-   "sector": "Retail",
-   "filed_at": "2026-10-29T16:17:38+05:30",
-   "source": "NSE",
-   "category": "investor_meetings",
-   "tags": [],
-   "title": "Trent Limited has informed the Exchange about Investor Presentation",
-   "exchange_category": "Investor Presentation",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/TRENT_29102026161637_InvestorPresentationQ2FY27.pdf",
-   "summary": "Trent Limited submits investor presentation on unaudited Q2 FY27 results, due 30th September 2026.",
-   "score": 18.0,
-   "tier": "routine",
-   "why": [
-    "Stock moved on it"
-   ],
-   "enriched": "ok",
-   "related": [
-    {
-     "id": "68c30ea07cc92125",
-     "title": "Trent Limited has submitted to the Exchange about Outcome of Board Meeting held today i.e. 29th October 2026",
-     "pdf_url": "https://nsearchives.nseindia.in/corporate/TRENT_29102026160446_DraftOutcomeofBM.pdf",
-     "filed_at": "2026-10-29T16:08:05+05:30"
-    }
-   ],
-   "alert": {
-    "date": "2026-10-30",
-    "pct_change": 5.44,
-    "vol_ratio": 3.86,
-    "sigma": 2.55,
-    "headline": "+5.4% on the day, 3.9x its 20-day avg volume, a 2.6σ move for this stock",
-    "severity": "high"
-   }
-  },
-  {
-   "id": "bcb164403569afbc",
-   "symbol": "SUZLON",
-   "name": "Suzlon Energy",
-   "sector": "Renewables",
-   "filed_at": "2026-10-29T15:51:45+05:30",
-   "source": "NSE",
-   "category": "results",
-   "tags": [],
-   "title": "Suzlon Energy Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
-   "exchange_category": "Outcome of Board Meeting",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/SUZLON1_29102026154942_Suzlon29102026.pdf",
-   "summary": "Revenue +26% YoY, PAT -69% YoY, EBITDA margin 14.8% (-380 bps)",
-   "score": 100,
-   "tier": "top",
-   "why": [
-    "PAT -69% YoY",
-    "Stock moved on it"
-   ],
-   "enriched": "ok",
-   "related": [],
-   "results": {
-    "statement": "consolidated",
-    "unit": "₹ crore",
-    "is_lender": false,
-    "labels": {
-     "current": "Q2 FY27 (30-Sep-2026)",
-     "previous_quarter": "Q1 FY27 (30-Jun-2026)",
-     "year_ago_quarter": "Q2 FY26 (30-Sep-2025)"
-    },
-    "rows": [
-     {
-      "metric": "Revenue",
-      "key": "revenue",
-      "current": 4869.05,
-      "previous_quarter": 3819.36,
-      "year_ago_quarter": 3865.54,
-      "qoq": 27.5,
-      "yoy": 26.0
-     },
-     {
-      "metric": "EBITDA",
-      "key": "ebitda",
-      "current": 719.82,
-      "previous_quarter": 595.24,
-      "year_ago_quarter": 720.84,
-      "qoq": 20.9,
-      "yoy": -0.1
-     },
-     {
-      "metric": "PBT",
-      "key": "pbt",
-      "current": 518.21,
-      "previous_quarter": 389.47,
-      "year_ago_quarter": 562.5,
-      "qoq": 33.1,
-      "yoy": -7.9
-     },
-     {
-      "metric": "PAT",
-      "key": "pat",
-      "current": 394.15,
-      "previous_quarter": 305.22,
-      "year_ago_quarter": 1279.44,
-      "qoq": 29.1,
-      "yoy": -69.2
-     }
-    ],
-    "margins": {
-     "ebitda": {
-      "current": 14.8,
-      "previous_quarter": 15.6,
-      "year_ago_quarter": 18.6
-     },
-     "pat": {
-      "current": 8.1,
-      "previous_quarter": 8.0,
-      "year_ago_quarter": 33.1
-     }
-    },
-    "checks": [],
-    "headline": "Revenue +26% YoY, PAT -69% YoY, EBITDA margin 14.8% (-380 bps)",
-    "complete": true,
-    "ebitda_note": "EBITDA = PBT + finance costs + D&A − other income − one-offs"
-   },
-   "alert": {
-    "date": "2026-10-30",
-    "pct_change": -7.86,
-    "vol_ratio": 4.46,
-    "sigma": -4.23,
-    "headline": "-7.9% on the day, 4.5x its 20-day avg volume, a 4.2σ move for this stock",
-    "severity": "high"
-   }
-  },
-  {
-   "id": "e2caa204dd4f41e7",
-   "symbol": "INFY",
-   "name": "Infosys",
-   "sector": "IT Services",
-   "filed_at": "2026-10-29T15:15:01+05:30",
-   "source": "NSE",
-   "category": "unclassified",
-   "tags": [
-    "newspaper_ad",
-    "routine"
-   ],
-   "title": "Infosys Limited has informed the Exchange about Copy of Newspaper Publication",
-   "exchange_category": "Copy of Newspaper Publication",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/INFY_29102026151445_SE_intimation_Newspaper_ad_2.pdf",
-   "summary": null,
-   "score": 1.0,
-   "tier": "routine",
-   "why": [],
-   "enriched": null,
-   "related": []
-  },
-  {
-   "id": "116997d0a550068c",
-   "symbol": "INFY",
-   "name": "Infosys",
-   "sector": "IT Services",
-   "filed_at": "2026-10-29T15:05:32+05:30",
-   "source": "NSE",
-   "category": "press_release",
-   "tags": [],
-   "title": "Infosys Limited has informed the Exchange regarding 'Winners of Qorus-Infosys Finacle Banking Innovation Awards 2026 Announced'.",
-   "exchange_category": "Updates",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/INFY_29102026150417_PR_29102026.pdf",
-   "summary": "Infosys announces 13th Qorus-Infosys Finacle Banking Innovation Awards winners, 37 banks honored.",
-   "score": 5,
-   "tier": "routine",
-   "why": [],
-   "enriched": "ok",
-   "related": []
-  },
-  {
-   "id": "ac56708cc29e7ff1",
-   "symbol": "ASIANPAINT",
-   "name": "Asian Paints",
-   "sector": "Paints",
-   "filed_at": "2026-10-29T14:12:34+05:30",
-   "source": "NSE",
-   "category": "bonus_split",
-   "tags": [],
-   "title": "The Board of Directors at their meeting held today i.e., 29th October 2026, has, inter alia, approved the payment of interim dividend of Rs. 5.75 (Rupees five and paise seventy-five only) per equity share of the face value of Re. 1 each for the financial year ending 31st March 2027",
-   "exchange_category": "Updates",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_29102026141215_OutcomeofBM29102026signed.pdf",
-   "summary": "Board approves Rs.5.75 interim dividend per share, record date 4 Nov 2026, payable 13 Nov 2026.",
-   "score": 80.0,
-   "tier": "top",
-   "why": [
-    "Stock moved on it"
-   ],
-   "enriched": "ok",
-   "related": [],
-   "alert": {
-    "date": "2026-10-29",
-    "pct_change": 0.76,
-    "vol_ratio": 3.71,
-    "sigma": 0.61,
-    "headline": "+0.8% on the day, 3.7x its 20-day avg volume",
-    "severity": "medium"
-   }
-  },
-  {
-   "id": "35542dbce55549e9",
-   "symbol": "ASIANPAINT",
-   "name": "Asian Paints",
-   "sector": "Paints",
-   "filed_at": "2026-10-29T14:10:22+05:30",
-   "source": "NSE",
-   "category": "results",
-   "tags": [],
-   "title": "The Board of Directors at its meeting held today i.e., 29th October 2026, has, inter alia, approved the audited standalone and unaudited consolidated financial results of the Company for the quarter and half year ended 30th September 2026 and payment of interim dividend of Rs. 5.75 (Rupees five and paise seventy-five only) per equity share of the face value of Re. 1 each for the financial year ending 31st March 2027",
-   "exchange_category": "Outcome of Board Meeting",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_29102026140936_OutcomeofBM29102026signed.pdf",
-   "summary": "Revenue +17% YoY, PAT +7% YoY, EBITDA margin 15.6% (-200 bps)",
-   "score": 100.0,
-   "tier": "top",
-   "why": [
-    "Stock moved on it"
-   ],
-   "enriched": "ok",
-   "related": [
-    {
-     "id": "f97f15f668bfe4c4",
-     "title": "This is to inform you that the management representatives would be meeting the members of the Promoter(s) & Promoter(s) Group on Friday, 27th November 2026, 4.00 pm (IST) onwards in Mumbai, to brief them on the performance of the Company for the quarter and half year ended 30th September 2026.",
-     "pdf_url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_24112026142403_SEINTIMATIONPROMOTERMEETNOV2026signed.pdf",
-     "filed_at": "2026-11-24T14:24:16+05:30"
-    },
-    {
-     "id": "85231f8dc9586275",
-     "title": "Please find enclosed the Press Release on the performance of the Company for the quarter and half year ended 30th September 2026.",
-     "pdf_url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_29102026141409_OutcomeofBM29102026signed.pdf",
-     "filed_at": "2026-10-29T14:14:43+05:30"
-    },
-    {
-     "id": "52356d19433ce9ab",
-     "title": "The Board of Directors at its meeting held today i.e., 29th October 2026, has, inter alia, approved the audited standalone and unaudited consolidated financial results of the Company for the quarter and half year ended 30th September 2026 and payment of interim dividend of Rs. 5.75 (Rupees five and paise seventy-five only) per equity share of the face value of Re. 1 each for the financial year ending 31st March 2027.",
-     "pdf_url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_29102026140642_OutcomeofBM29102026signed.pdf",
-     "filed_at": "2026-10-29T14:08:00+05:30"
-    },
-    {
-     "id": "b8489f4749139a5b",
-     "title": "Asian Paints Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
-     "pdf_url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_29102026140213_OutcomeofBM29102026signed.pdf",
-     "filed_at": "2026-10-29T14:04:43+05:30"
-    }
-   ],
-   "results": {
-    "statement": "consolidated",
-    "unit": "₹ crore",
-    "is_lender": false,
-    "labels": {
-     "current": "30.09.2026",
-     "previous_quarter": "30.06.2026",
-     "year_ago_quarter": "30.09.2025"
-    },
-    "rows": [
-     {
-      "metric": "Revenue",
-      "key": "revenue",
-      "current": 9976.51,
-      "previous_quarter": 10541.94,
-      "year_ago_quarter": 8531.27,
-      "qoq": -5.4,
-      "yoy": 16.9
-     },
-     {
-      "metric": "EBITDA",
-      "key": "ebitda",
-      "current": 1557.07,
-      "previous_quarter": 2168.76,
-      "year_ago_quarter": 1503.38,
-      "qoq": -28.2,
-      "yoy": 3.6
-     },
-     {
-      "metric": "PBT",
-      "key": "pbt",
-      "current": 1477.78,
-      "previous_quarter": 2095.75,
-      "year_ago_quarter": 1391.52,
-      "qoq": -29.5,
-      "yoy": 6.2
-     },
-     {
-      "metric": "PAT",
-      "key": "pat",
-      "current": 1085.35,
-      "previous_quarter": 1559.45,
-      "year_ago_quarter": 1018.23,
-      "qoq": -30.4,
-      "yoy": 6.6
-     }
-    ],
-    "margins": {
-     "ebitda": {
-      "current": 15.6,
-      "previous_quarter": 20.6,
-      "year_ago_quarter": 17.6
-     },
-     "pat": {
-      "current": 10.9,
-      "previous_quarter": 14.8,
-      "year_ago_quarter": 11.9
-     }
-    },
-    "checks": [],
-    "headline": "Revenue +17% YoY, PAT +7% YoY, EBITDA margin 15.6% (-200 bps)",
-    "complete": true,
-    "ebitda_note": "EBITDA = PBT + finance costs + D&A − other income − one-offs"
-   },
-   "alert": {
-    "date": "2026-10-29",
-    "pct_change": 0.76,
-    "vol_ratio": 3.71,
-    "sigma": 0.61,
-    "headline": "+0.8% on the day, 3.7x its 20-day avg volume",
-    "severity": "medium"
-   }
-  },
-  {
-   "id": "a9039087f4bdc956",
-   "symbol": "BHARTIARTL",
-   "name": "Bharti Airtel",
-   "sector": "Telecom",
-   "filed_at": "2026-10-29T13:42:21+05:30",
-   "source": "NSE",
-   "category": "unclassified",
-   "tags": [],
-   "title": "Bharti Airtel Limited has informed the Exchange about Action(s) taken or orders passed",
-   "exchange_category": "Action(s) taken or orders passed",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_29102026134154_BhartiAirtelSTXIntimation.pdf",
-   "summary": "DoT imposes Rs.2,14,000 penalty on Bharti Airtel for subscriber verification violation.",
-   "score": -5.0,
-   "tier": "routine",
-   "why": [],
-   "enriched": "ok",
-   "related": []
-  },
-  {
-   "id": "f510b3375d2eab4f",
-   "symbol": "MARUTI",
-   "name": "Maruti Suzuki",
-   "sector": "Auto",
-   "filed_at": "2026-10-29T10:50:48+05:30",
-   "source": "NSE",
-   "category": "press_release",
-   "tags": [],
-   "title": "Maruti Suzuki India Limited has informed the Exchange regarding a press release dated October 29, 2026, titled \"Maruti Suzuki, India s No. 1 Electric Vehicle exporter, crosses EV exports of 50,000 units\".",
-   "exchange_category": "Press Release",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/MARUTI_29102026104658_StxIntimation_EVExports.pdf",
-   "summary": "Maruti Suzuki crosses 50,000 EV export units, 93% of India’s EV exports, 50 countries reached",
-   "score": 50.0,
-   "tier": "worth",
-   "why": [],
-   "enriched": "ok",
-   "related": []
-  },
-  {
-   "id": "f97cea65dab34030",
-   "symbol": "RELIANCE",
-   "name": "Reliance Industries",
-   "sector": "Energy & Conglomerate",
-   "filed_at": "2026-10-29T08:55:40+05:30",
-   "source": "NSE",
-   "category": "unclassified",
-   "tags": [],
-   "title": "Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 Voluntary strike off of Hamleys (Franchising) Limited",
-   "exchange_category": "Other Restructuring",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/kavinavora_29102026084603_SE_29102026.pdf",
-   "summary": "Reliance informs voluntary strike off of HFL, subsidiary with Rs.56.08 crore turnover, effective Oct 27, 2026.",
-   "score": 15.0,
-   "tier": "routine",
-   "why": [
-    "Stock moved on it"
-   ],
-   "enriched": "ok",
-   "related": [],
-   "alert": {
-    "date": "2026-11-02",
-    "pct_change": 11.6,
-    "vol_ratio": 5.83,
-    "sigma": 8.62,
-    "headline": "+11.6% on the day, 5.8x its 20-day avg volume, a 8.6σ move for this stock",
     "severity": "high"
    }
   }

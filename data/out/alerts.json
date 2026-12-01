@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-28T01:44:00+05:30",
-  "as_of": "2026-11-26",
+  "generated_at": "2026-12-01T05:48:36+05:30",
+  "as_of": "2026-11-27",
   "thresholds": {
     "global": {
       "price_move_pct": 4.0,
@@ -20,6 +20,25 @@
     }
   },
   "alerts": [
+    {
+      "symbol": "HAL",
+      "date": "2026-11-27",
+      "close": 5074.0,
+      "pct_change": 3.35,
+      "vol_ratio": 3.0,
+      "sigma": 2.02,
+      "triggers": [
+        {
+          "type": "volume_spike",
+          "value": 3.0,
+          "threshold": 2.0
+        }
+      ],
+      "severity": "medium",
+      "headline": "+3.3% on the day, 3.0x its 20-day avg volume, a 2.0σ move for this stock",
+      "name": "Hindustan Aeronautics",
+      "sector": "Defence"
+    },
     {
       "symbol": "INFY",
       "date": "2026-11-26",
@@ -706,25 +725,6 @@
       "headline": "+3.7% on the day, 3.2x its 20-day avg volume, a 3.3σ move for this stock",
       "name": "Larsen & Toubro",
       "sector": "Capital Goods"
-    },
-    {
-      "symbol": "POLYCAB",
-      "date": "2026-10-26",
-      "close": 7739.0,
-      "pct_change": 4.02,
-      "vol_ratio": 0.43,
-      "sigma": 2.31,
-      "triggers": [
-        {
-          "type": "price_move",
-          "value": 4.02,
-          "threshold": 4.0
-        }
-      ],
-      "severity": "medium",
-      "headline": "+4.0% on the day, a 2.3σ move for this stock",
-      "name": "Polycab India",
-      "sector": "Cables & Wires"
     }
   ]
 }
