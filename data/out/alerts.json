@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-01T05:48:36+05:30",
-  "as_of": "2026-11-27",
+  "generated_at": "2026-12-02T14:51:11+05:30",
+  "as_of": "2026-12-01",
   "thresholds": {
     "global": {
       "price_move_pct": 4.0,
@@ -20,6 +20,82 @@
     }
   },
   "alerts": [
+    {
+      "symbol": "HAL",
+      "date": "2026-12-01",
+      "close": 5410.0,
+      "pct_change": 2.57,
+      "vol_ratio": 2.33,
+      "sigma": 1.45,
+      "triggers": [
+        {
+          "type": "volume_spike",
+          "value": 2.33,
+          "threshold": 2.0
+        }
+      ],
+      "severity": "medium",
+      "headline": "+2.6% on the day, 2.3x its 20-day avg volume",
+      "name": "Hindustan Aeronautics",
+      "sector": "Defence"
+    },
+    {
+      "symbol": "SUNPHARMA",
+      "date": "2026-11-30",
+      "close": 1970.0,
+      "pct_change": 3.69,
+      "vol_ratio": 1.91,
+      "sigma": 3.02,
+      "triggers": [
+        {
+          "type": "unusual_for_stock",
+          "value": 3.02,
+          "threshold": 3.0
+        }
+      ],
+      "severity": "medium",
+      "headline": "+3.7% on the day, a 3.0σ move for this stock",
+      "name": "Sun Pharma",
+      "sector": "Pharma"
+    },
+    {
+      "symbol": "ASIANPAINT",
+      "date": "2026-11-30",
+      "close": 2546.1,
+      "pct_change": 0.53,
+      "vol_ratio": 3.0,
+      "sigma": 0.34,
+      "triggers": [
+        {
+          "type": "volume_spike",
+          "value": 3.0,
+          "threshold": 2.0
+        }
+      ],
+      "severity": "medium",
+      "headline": "+0.5% on the day, 3.0x its 20-day avg volume",
+      "name": "Asian Paints",
+      "sector": "Paints"
+    },
+    {
+      "symbol": "HAL",
+      "date": "2026-11-30",
+      "close": 5274.2,
+      "pct_change": 3.95,
+      "vol_ratio": 3.41,
+      "sigma": 2.31,
+      "triggers": [
+        {
+          "type": "volume_spike",
+          "value": 3.41,
+          "threshold": 2.0
+        }
+      ],
+      "severity": "medium",
+      "headline": "+3.9% on the day, 3.4x its 20-day avg volume, a 2.3σ move for this stock",
+      "name": "Hindustan Aeronautics",
+      "sector": "Defence"
+    },
     {
       "symbol": "HAL",
       "date": "2026-11-27",
@@ -701,30 +777,6 @@
       "headline": "+0.8% on the day, 3.7x its 20-day avg volume",
       "name": "Asian Paints",
       "sector": "Paints"
-    },
-    {
-      "symbol": "LT",
-      "date": "2026-10-28",
-      "close": 3801.3,
-      "pct_change": 3.72,
-      "vol_ratio": 3.2,
-      "sigma": 3.3,
-      "triggers": [
-        {
-          "type": "volume_spike",
-          "value": 3.2,
-          "threshold": 2.0
-        },
-        {
-          "type": "unusual_for_stock",
-          "value": 3.3,
-          "threshold": 3.0
-        }
-      ],
-      "severity": "high",
-      "headline": "+3.7% on the day, 3.2x its 20-day avg volume, a 3.3σ move for this stock",
-      "name": "Larsen & Toubro",
-      "sector": "Capital Goods"
     }
   ]
 }
