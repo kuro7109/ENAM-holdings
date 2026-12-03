@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-02T14:51:11+05:30",
-  "as_of": "2026-12-01",
+  "generated_at": "2026-12-03T19:16:54+05:30",
+  "as_of": "2026-12-03",
   "thresholds": {
     "global": {
       "price_move_pct": 4.0,
@@ -20,6 +20,25 @@
     }
   },
   "alerts": [
+    {
+      "symbol": "TRENT",
+      "date": "2026-12-02",
+      "close": 3450.0,
+      "pct_change": 3.76,
+      "vol_ratio": 2.77,
+      "sigma": 1.65,
+      "triggers": [
+        {
+          "type": "volume_spike",
+          "value": 2.77,
+          "threshold": 2.0
+        }
+      ],
+      "severity": "medium",
+      "headline": "+3.8% on the day, 2.8x its 20-day avg volume",
+      "name": "Trent",
+      "sector": "Retail"
+    },
     {
       "symbol": "HAL",
       "date": "2026-12-01",
@@ -672,111 +691,6 @@
       "headline": "-0.4% on the day, 2.1x its 20-day avg volume",
       "name": "Sun Pharma",
       "sector": "Pharma"
-    },
-    {
-      "symbol": "TRENT",
-      "date": "2026-10-30",
-      "close": 3017.3,
-      "pct_change": 5.44,
-      "vol_ratio": 3.86,
-      "sigma": 2.55,
-      "triggers": [
-        {
-          "type": "price_move",
-          "value": 5.44,
-          "threshold": 4.0
-        },
-        {
-          "type": "volume_spike",
-          "value": 3.86,
-          "threshold": 2.0
-        }
-      ],
-      "severity": "high",
-      "headline": "+5.4% on the day, 3.9x its 20-day avg volume, a 2.6σ move for this stock",
-      "name": "Trent",
-      "sector": "Retail"
-    },
-    {
-      "symbol": "SUZLON",
-      "date": "2026-10-30",
-      "close": 33.9,
-      "pct_change": -7.86,
-      "vol_ratio": 4.46,
-      "sigma": -4.23,
-      "triggers": [
-        {
-          "type": "price_move",
-          "value": -7.86,
-          "threshold": 6.0
-        },
-        {
-          "type": "volume_spike",
-          "value": 4.46,
-          "threshold": 2.0
-        }
-      ],
-      "severity": "high",
-      "headline": "-7.9% on the day, 4.5x its 20-day avg volume, a 4.2σ move for this stock",
-      "name": "Suzlon Energy",
-      "sector": "Renewables"
-    },
-    {
-      "symbol": "SUNPHARMA",
-      "date": "2026-10-30",
-      "close": 1777.7,
-      "pct_change": 0.95,
-      "vol_ratio": 3.43,
-      "sigma": 0.89,
-      "triggers": [
-        {
-          "type": "volume_spike",
-          "value": 3.43,
-          "threshold": 2.0
-        }
-      ],
-      "severity": "medium",
-      "headline": "+0.9% on the day, 3.4x its 20-day avg volume",
-      "name": "Sun Pharma",
-      "sector": "Pharma"
-    },
-    {
-      "symbol": "DIXON",
-      "date": "2026-10-30",
-      "close": 11000.0,
-      "pct_change": -4.25,
-      "vol_ratio": 1.99,
-      "sigma": -2.6,
-      "triggers": [
-        {
-          "type": "price_move",
-          "value": -4.25,
-          "threshold": 4.0
-        }
-      ],
-      "severity": "medium",
-      "headline": "-4.2% on the day, a 2.6σ move for this stock",
-      "name": "Dixon Technologies",
-      "sector": "Electronics Mfg"
-    },
-    {
-      "symbol": "ASIANPAINT",
-      "date": "2026-10-29",
-      "close": 2302.0,
-      "pct_change": 0.76,
-      "vol_ratio": 3.71,
-      "sigma": 0.61,
-      "triggers": [
-        {
-          "type": "volume_spike",
-          "value": 3.71,
-          "threshold": 2.0
-        }
-      ],
-      "severity": "medium",
-      "headline": "+0.8% on the day, 3.7x its 20-day avg volume",
-      "name": "Asian Paints",
-      "sector": "Paints"
     }
   ]
 }

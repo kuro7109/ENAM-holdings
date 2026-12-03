@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-02T14:51:34+05:30",
+ "generated_at": "2026-12-03T19:17:19+05:30",
  "window": {
-  "from": "2026-11-02",
-  "to": "2026-12-02",
+  "from": "2026-11-03",
+  "to": "2026-12-03",
   "days": 30
  },
  "weights": {
@@ -31,9 +31,148 @@
  "counts": {
   "routine": 129,
   "worth": 15,
-  "top": 14
+  "top": 12
  },
  "items": [
+  {
+   "id": "bbf25e4e09771502",
+   "symbol": "BAJFINANCE",
+   "name": "Bajaj Finance",
+   "sector": "NBFC",
+   "filed_at": "2026-12-03T13:13:22+05:30",
+   "source": "NSE",
+   "category": "unclassified",
+   "tags": [],
+   "title": "Bajaj Finance Limited has informed the Exchange regarding allotment of 115600 Non Convertible Securities at its meeting held on December 03, 2026",
+   "exchange_category": "Allotment of Securities",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_03122026131258_REG30Allotmentintimation_sd.pdf",
+   "summary": "Allotted 1,15,600 Secured Redeemable Non-Convertible Debentures on 03 December 2026.",
+   "score": 5.0,
+   "tier": "routine",
+   "why": [],
+   "enriched": null,
+   "related": []
+  },
+  {
+   "id": "82a6c139d394fa57",
+   "symbol": "BHARTIARTL",
+   "name": "Bharti Airtel",
+   "sector": "Telecom",
+   "filed_at": "2026-12-03T12:04:53+05:30",
+   "source": "NSE",
+   "category": "unclassified",
+   "tags": [],
+   "title": "Bharti Airtel Limited has informed the Exchange about Action(s) taken or orders passed",
+   "exchange_category": "Action(s) taken or orders passed",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_03122026120444_BhartiAirtelReg30disclosure.pdf",
+   "summary": "Received a notice from the Department of Telecommunications, Uttar Pradesh on December 2, 2026.",
+   "score": 5.0,
+   "tier": "routine",
+   "why": [],
+   "enriched": null,
+   "related": []
+  },
+  {
+   "id": "96ca6476e4b0837c",
+   "symbol": "LT",
+   "name": "Larsen & Toubro",
+   "sector": "Capital Goods",
+   "filed_at": "2026-12-02T21:44:26+05:30",
+   "source": "NSE",
+   "category": "investor_meetings",
+   "tags": [],
+   "title": "Larsen & Toubro Limited has informed the Exchange about Schedule of meet",
+   "exchange_category": "Analysts/Institutional Investor Meet/Con. Call Updates",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/PAM_02122026214319_Intimation02122026-1.pdf",
+   "summary": "Scheduled an Analyst and Institutional Investors meet for 07th December 2026.",
+   "score": 8.0,
+   "tier": "routine",
+   "why": [],
+   "enriched": null,
+   "related": []
+  },
+  {
+   "id": "c3eb22b5a9d3904b",
+   "symbol": "SUNPHARMA",
+   "name": "Sun Pharma",
+   "sector": "Pharma",
+   "filed_at": "2026-12-02T17:17:39+05:30",
+   "source": "NSE",
+   "category": "unclassified",
+   "tags": [
+    "newspaper_ad",
+    "routine"
+   ],
+   "title": "Newspaper Advertisements about transfer of equity shares and unclaimed dividends to the Investor Education and Protection Fund (IEPF)",
+   "exchange_category": "Copy of Newspaper Publication",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/SUNSEC_02122026171444_SEIntimation_IEPF.pdf",
+   "summary": "Published newspaper advertisements on 02 December 2026 in all editions of Financial Express and the Ahmedabad Edition of Financial Express.",
+   "score": 1.0,
+   "tier": "routine",
+   "why": [],
+   "enriched": null,
+   "related": []
+  },
+  {
+   "id": "04ede59e4fb946d4",
+   "symbol": "PERSISTENT",
+   "name": "Persistent Systems",
+   "sector": "IT Services",
+   "filed_at": "2026-12-02T16:49:53+05:30",
+   "source": "NSE",
+   "category": "unclassified",
+   "tags": [],
+   "title": "Persistent Systems Limited has informed the Exchange about General Updates",
+   "exchange_category": "General Updates",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/PERSISTENTUSER1_02122026164935_PSLESGRatingissuedbyNSESustainabilityRatingsandAnalyticsLtdSd.pdf",
+   "summary": "Received an ESG Rating of 81 in the Leader category from NSE Sustainability Ratings and Analytics Ltd.",
+   "score": 5.0,
+   "tier": "routine",
+   "why": [],
+   "enriched": null,
+   "related": []
+  },
+  {
+   "id": "f175abd7b02b32ab",
+   "symbol": "BAJFINANCE",
+   "name": "Bajaj Finance",
+   "sector": "NBFC",
+   "filed_at": "2026-12-02T16:44:05+05:30",
+   "source": "NSE",
+   "category": "unclassified",
+   "tags": [],
+   "title": "Bajaj Finance Limited has informed the Exchange about final approval received for establishment of Euro Medium Terms Note Programme (the \"MTN Programme\").",
+   "exchange_category": "General Updates",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_02122026164338_BSENSE_Intimation_MTN_-_Final_Approval_for_program_establishment.pdf",
+   "summary": "Received final approval from India International Exchange and NSE IFSC Limited on 2 December 2026 for the establishment of a U.S.D.",
+   "score": 5.0,
+   "tier": "routine",
+   "why": [],
+   "enriched": null,
+   "related": []
+  },
+  {
+   "id": "d6af784c609d263a",
+   "symbol": "POLYCAB",
+   "name": "Polycab India",
+   "sector": "Cables & Wires",
+   "filed_at": "2026-12-02T15:07:52+05:30",
+   "source": "NSE",
+   "category": "unclassified",
+   "tags": [
+    "newspaper_ad",
+    "routine"
+   ],
+   "title": "Polycab India Limited has informed the Exchange about Copy of Newspaper Publication regarding notice to shareholders for transfer of equity shares of the company to Investor Education and Protection Fund (IEPF) account",
+   "exchange_category": "Copy of Newspaper Publication",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/POLYCAB_02122026150726_IntimationtoStockexchange.pdf",
+   "summary": "Published a notice on December 02, 2026, regarding the transfer of equity shares to the Investor Education and Protection Fund Account.",
+   "score": 1.0,
+   "tier": "routine",
+   "why": [],
+   "enriched": null,
+   "related": []
+  },
   {
    "id": "64d398e63b54c7d9",
    "symbol": "LT",
@@ -106,11 +245,21 @@
    "exchange_category": "Analysts/Institutional Investor Meet/Con. Call Updates",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/TRENT_01122026163238_InvestorAnalystMeeting1122026.pdf",
    "summary": "Intimated the schedule of an Analyst and Institutional Investors meeting pursuant to Regulation 30 of the SEBI Listing Obligations and Disclosure Requirements…",
-   "score": 1.6,
+   "score": 21.6,
    "tier": "routine",
-   "why": [],
+   "why": [
+    "Stock moved on it"
+   ],
    "enriched": null,
-   "related": []
+   "related": [],
+   "alert": {
+    "date": "2026-12-02",
+    "pct_change": 3.76,
+    "vol_ratio": 2.77,
+    "sigma": 1.65,
+    "headline": "+3.8% on the day, 2.8x its 20-day avg volume",
+    "severity": "medium"
+   }
   },
   {
    "id": "7165bdfff695c66c",
@@ -376,11 +525,21 @@
    "exchange_category": "Analysts/Institutional Investor Meet/Con. Call Updates",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/TRENT_30112026173423_InvestorAnalystMeeting30112026.pdf",
    "summary": "Intimated the schedule of an Analyst and Institutional Investors meeting.",
-   "score": 1.6,
+   "score": 21.6,
    "tier": "routine",
-   "why": [],
+   "why": [
+    "Stock moved on it"
+   ],
    "enriched": null,
-   "related": []
+   "related": [],
+   "alert": {
+    "date": "2026-12-02",
+    "pct_change": 3.76,
+    "vol_ratio": 2.77,
+    "sigma": 1.65,
+    "headline": "+3.8% on the day, 2.8x its 20-day avg volume",
+    "severity": "medium"
+   }
   },
   {
    "id": "67f233ffdc5bc4ea",
@@ -630,7 +789,7 @@
    "title": "Infosys Limited has informed the Exchange regarding 'Investor Conference'.",
    "exchange_category": "Updates",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/Infosys_26112026221607_SE_filing_Investor_conference_26112026.pdf",
-   "summary": "Announces that its management representatives will participate in investor meetings.",
+   "summary": null,
    "score": 8.0,
    "tier": "routine",
    "why": [],
@@ -649,7 +808,7 @@
    "title": "Asian Paints Limited has informed the Exchange about Investor Presentation",
    "exchange_category": "Investor Presentation",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_26112026201352_Investor_Presentation_Japan_filingsigned.pdf",
-   "summary": "Filed a corporate presentation under Regulation 30 of the SEBI Listing Regulations for the Nomura Investment Forum in Tokyo on 1st December 2026 and 2nd December 2026.",
+   "summary": null,
    "score": 25.0,
    "tier": "routine",
    "why": [
@@ -678,7 +837,7 @@
    "title": "Sun Pharmaceutical Industries Limited has informed the Exchange about Investor Presentation",
    "exchange_category": "Investor Presentation",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/SUNPHARMA456_26112026195823_IntimationSE20261126_Investor_Presenatation_Nov2026_Signed.pdf",
-   "summary": "Filed an investor presentation with the National Stock Exchange of India Limited and BSE Limited on 26 November 2026.",
+   "summary": null,
    "score": 25.0,
    "tier": "routine",
    "why": [
@@ -707,7 +866,7 @@
    "title": "Titan Company Limited has informed the Exchange about Redemption of Commercial Paper",
    "exchange_category": "General Updates",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/Titan002_26112026171852_SECPRedemption26112026_1.pdf",
-   "summary": "Fully redeemed its Commercial Papers with a total value of Rs.",
+   "summary": null,
    "score": 5.0,
    "tier": "routine",
    "why": [],
@@ -726,7 +885,7 @@
    "title": "Titan Company Limited has informed the Exchange about Schedule of meet",
    "exchange_category": "Analysts/Institutional Investor Meet/Con. Call Updates",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/Titan002_26112026170841_SEintimation_20_Novfinal.pdf",
-   "summary": "Disclosed the schedule for analyst and institutional investor meetings planned for December 2026.",
+   "summary": null,
    "score": 8.0,
    "tier": "routine",
    "why": [],
@@ -747,7 +906,7 @@
    "title": "Trent Limited has informed the Exchange about Intimation of schedule of Analyst / Institutional Investors Meeting",
    "exchange_category": "Analysts/Institutional Investor Meet/Con. Call Updates",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/TRENT_26112026143736_InvestorAnalystMeeting261120261.pdf",
-   "summary": "Intimated the schedule of an Analyst and Institutional Investors meeting.",
+   "summary": null,
    "score": 1.6,
    "tier": "routine",
    "why": [],
@@ -773,7 +932,7 @@
    "title": "Dixon Technologies (India) Limited has informed the Exchange about Analyst/Institutional Investor Meet",
    "exchange_category": "Analysts/Institutional Investor Meet/Con. Call Updates",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/DIXON_26112026111744_InvestorMeetOutcome26112026.pdf",
-   "summary": "Dixon Technologies held one-on-one meetings with Balyasny Asset Management and Emkay Global on 25th November, 2026.",
+   "summary": null,
    "score": 8.0,
    "tier": "routine",
    "why": [],
@@ -3557,290 +3716,6 @@
    "tier": "routine",
    "why": [],
    "enriched": null,
-   "related": []
-  },
-  {
-   "id": "3fc759fac5c35370",
-   "symbol": "MARUTI",
-   "name": "Maruti Suzuki",
-   "sector": "Auto",
-   "filed_at": "2026-11-02T21:08:18+05:30",
-   "source": "NSE",
-   "category": "earnings_call",
-   "tags": [],
-   "title": "Maruti Suzuki India Limited has informed the Exchange about Transcript",
-   "exchange_category": "Analysts/Institutional Investor Meet/Con. Call Updates",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/MARUTIASHISH_02112026210459_Transcript_27Oct026.pdf",
-   "summary": null,
-   "score": 35.0,
-   "tier": "routine",
-   "why": [
-    "Stock moved on it"
-   ],
-   "enriched": null,
-   "related": [],
-   "alert": {
-    "date": "2026-11-05",
-    "pct_change": 5.48,
-    "vol_ratio": 2.59,
-    "sigma": 3.99,
-    "headline": "+5.5% on the day, 2.6x its 20-day avg volume, a 4.0σ move for this stock",
-    "severity": "high"
-   }
-  },
-  {
-   "id": "95684602aa614d22",
-   "symbol": "SUNPHARMA",
-   "name": "Sun Pharma",
-   "sector": "Pharma",
-   "filed_at": "2026-11-02T20:58:22+05:30",
-   "source": "NSE",
-   "category": "press_release",
-   "tags": [],
-   "title": "Clarification regarding news report relating to the Company s Assam facility",
-   "exchange_category": "Rumour Verification - Regulation 30(11)",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/SUNSEC_02112026205719_Reply_to_SEs_-_Rumour_Verification02112026.pdf",
-   "summary": "Sun Pharma clarifies Assam facility news; cites August 2026 event, not 30 Oct 2026, and shares moved after Q1 results release.",
-   "score": 25,
-   "tier": "routine",
-   "why": [
-    "Stock moved on it"
-   ],
-   "enriched": "ok",
-   "related": [
-    {
-     "id": "b8ca1c28284d7103",
-     "title": "The Exchange has sought clarification from Sun Pharmaceutical Industries Limited with respect to recent news item captioned India orders Sun Pharma to halt eye-care drug production at plant after quality lapses. The response from the Company is awaited.",
-     "pdf_url": null,
-     "filed_at": "2026-11-02T14:18:39+05:30"
-    }
-   ],
-   "alert": {
-    "date": "2026-11-04",
-    "pct_change": 0.2,
-    "vol_ratio": 2.8,
-    "sigma": 0.19,
-    "headline": "+0.2% on the day, 2.8x its 20-day avg volume",
-    "severity": "medium"
-   }
-  },
-  {
-   "id": "f3e1ce21473e5249",
-   "symbol": "BAJFINANCE",
-   "name": "Bajaj Finance",
-   "sector": "NBFC",
-   "filed_at": "2026-11-02T19:31:06+05:30",
-   "source": "NSE",
-   "category": "agm_egm",
-   "tags": [],
-   "title": "Bajaj Finance Limited has informed the Exchange regarding Proceedings of Extraordinary General Meeting held on November 02, 2026",
-   "exchange_category": "Shareholders meeting",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_02112026193032_BFLEGMProceedings.pdf",
-   "summary": null,
-   "score": 28.0,
-   "tier": "routine",
-   "why": [
-    "Stock moved on it"
-   ],
-   "enriched": null,
-   "related": [],
-   "alert": {
-    "date": "2026-11-05",
-    "pct_change": 7.65,
-    "vol_ratio": 3.45,
-    "sigma": 4.63,
-    "headline": "+7.6% on the day, 3.5x its 20-day avg volume, a 4.6σ move for this stock",
-    "severity": "high"
-   }
-  },
-  {
-   "id": "3c72815720129ba3",
-   "symbol": "ITC",
-   "name": "ITC",
-   "sector": "FMCG",
-   "filed_at": "2026-11-02T18:45:24+05:30",
-   "source": "NSE",
-   "category": "M&A",
-   "tags": [],
-   "title": "ITC Limited has informed the Exchange about Amalgamation/Merger",
-   "exchange_category": "Amalgamation/Merger",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/ITC_02112026184512_SE_Sproutlife_.pdf",
-   "summary": "ITC approves amalgamation of Sproutlife Foods, effective 1 April 2026, consolidating assets and turnover.",
-   "score": 95.0,
-   "tier": "top",
-   "why": [],
-   "enriched": "ok",
-   "related": []
-  },
-  {
-   "id": "2f44aac4b934a447",
-   "symbol": "ITC",
-   "name": "ITC",
-   "sector": "FMCG",
-   "filed_at": "2026-11-02T18:32:13+05:30",
-   "source": "NSE",
-   "category": "press_release",
-   "tags": [],
-   "title": "ITC Limited has informed the Exchange about Media Statement and Presentation",
-   "exchange_category": "General Updates",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/ITC_02112026183159_SE_Media_.pdf",
-   "summary": "ITC releases media statement and presentation on unaudited financial results for quarter ended 30 Sep 2026.",
-   "score": 30.0,
-   "tier": "routine",
-   "why": [],
-   "enriched": "ok",
-   "related": [
-    {
-     "id": "9d64721f81cac49d",
-     "title": "ITC Limited has informed the Exchange regarding Board meeting held on November 02, 2026.",
-     "pdf_url": "https://nsearchives.nseindia.in/corporate/ITC_02112026181547_SE_Results_.pdf",
-     "filed_at": "2026-11-02T18:15:57+05:30"
-    }
-   ]
-  },
-  {
-   "id": "069c78d684f7ca39",
-   "symbol": "ITC",
-   "name": "ITC",
-   "sector": "FMCG",
-   "filed_at": "2026-11-02T18:20:16+05:30",
-   "source": "NSE",
-   "category": "results",
-   "tags": [],
-   "title": "ITC Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
-   "exchange_category": "Outcome of Board Meeting",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/ITC_02112026181912_SE_Results_.pdf",
-   "summary": "Revenue +44% YoY, PAT -18% YoY, EBITDA margin 18.5% (-1300 bps)",
-   "score": 80.0,
-   "tier": "top",
-   "why": [],
-   "enriched": "ok",
-   "related": [],
-   "results": {
-    "statement": "consolidated",
-    "unit": "₹ Crores",
-    "is_lender": false,
-    "labels": {
-     "current": "3 Months ended 30.09.2026",
-     "previous_quarter": "Preceding 3 Months ended 30.06.2026",
-     "year_ago_quarter": "Corresponding 3 Months ended 30.09.2025"
-    },
-    "rows": [
-     {
-      "metric": "Revenue",
-      "key": "revenue",
-      "current": 30578.4,
-      "previous_quarter": 29523.3,
-      "year_ago_quarter": 21255.86,
-      "qoq": 3.6,
-      "yoy": 43.9
-     },
-     {
-      "metric": "EBITDA",
-      "key": "ebitda",
-      "current": 5644.83,
-      "previous_quarter": 5180.86,
-      "year_ago_quarter": 6694.69,
-      "qoq": 9.0,
-      "yoy": -15.7
-     },
-     {
-      "metric": "PBT",
-      "key": "pbt",
-      "current": 5694.62,
-      "previous_quarter": 5860.85,
-      "year_ago_quarter": 6978.68,
-      "qoq": -2.8,
-      "yoy": -18.4
-     },
-     {
-      "metric": "PAT",
-      "key": "pat",
-      "current": 4229.33,
-      "previous_quarter": 4508.79,
-      "year_ago_quarter": 5186.55,
-      "qoq": -6.2,
-      "yoy": -18.5
-     }
-    ],
-    "margins": {
-     "ebitda": {
-      "current": 18.5,
-      "previous_quarter": 17.5,
-      "year_ago_quarter": 31.5
-     },
-     "pat": {
-      "current": 13.8,
-      "previous_quarter": 15.3,
-      "year_ago_quarter": 24.4
-     }
-    },
-    "checks": [
-     "PBT includes exceptional items of -26; EBITDA excludes them"
-    ],
-    "headline": "Revenue +44% YoY, PAT -18% YoY, EBITDA margin 18.5% (-1300 bps)",
-    "complete": true,
-    "ebitda_note": "EBITDA = PBT + finance costs + D&A − other income − one-offs"
-   }
-  },
-  {
-   "id": "4afdc59d6a700626",
-   "symbol": "LT",
-   "name": "Larsen & Toubro",
-   "sector": "Capital Goods",
-   "filed_at": "2026-11-02T17:56:36+05:30",
-   "source": "NSE",
-   "category": "earnings_call",
-   "tags": [],
-   "title": "Larsen & Toubro Limited has informed the Exchange about Transcript",
-   "exchange_category": "Analysts/Institutional Investor Meet/Con. Call Updates",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/PAM_02112026175603_TranscriptSep2026.pdf",
-   "summary": null,
-   "score": 15.0,
-   "tier": "routine",
-   "why": [],
-   "enriched": null,
-   "related": []
-  },
-  {
-   "id": "a55c9faeed472403",
-   "symbol": "TRENT",
-   "name": "Trent",
-   "sector": "Retail",
-   "filed_at": "2026-11-02T13:26:56+05:30",
-   "source": "NSE",
-   "category": "results",
-   "tags": [
-    "newspaper_ad",
-    "routine"
-   ],
-   "title": "Trent Limited has informed the Exchange about Newspaper Publication on Unaudited Financial Results (Standalone and Consolidated) for the second quarter and half-year ended 30th September 2026",
-   "exchange_category": "Copy of Newspaper Publication",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/TRENT_02112026132637_Q2FY27_Financial_Results_-_Newspaper_Publication.pdf",
-   "summary": null,
-   "score": 16.0,
-   "tier": "routine",
-   "why": [],
-   "enriched": null,
-   "related": []
-  },
-  {
-   "id": "66e1951e4b9c1395",
-   "symbol": "LT",
-   "name": "Larsen & Toubro",
-   "sector": "Capital Goods",
-   "filed_at": "2026-11-02T10:18:49+05:30",
-   "source": "NSE",
-   "category": "press_release",
-   "tags": [],
-   "title": "Larsen & Toubro Limited has informed the Exchange about Bagging/Receiving of orders/contracts",
-   "exchange_category": "Bagging/Receiving of orders/contracts",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/PAM_02112026101835_PressRelease02112026.pdf",
-   "summary": "L&T secured multiple orders for residential and commercial towers in Mumbai, Bengaluru, Hyderabad.",
-   "score": 15,
-   "tier": "routine",
-   "why": [],
-   "enriched": "ok",
    "related": []
   }
  ]
