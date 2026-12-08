@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08T06:14:15+05:30",
-  "as_of": "2026-12-04",
+  "generated_at": "2026-12-09T04:06:03+05:30",
+  "as_of": "2026-12-07",
   "thresholds": {
     "global": {
       "price_move_pct": 4.0,
@@ -20,6 +20,49 @@
     }
   },
   "alerts": [
+    {
+      "symbol": "DIXON",
+      "date": "2026-12-07",
+      "close": 13477.0,
+      "pct_change": 5.41,
+      "vol_ratio": 2.13,
+      "sigma": 2.2,
+      "triggers": [
+        {
+          "type": "price_move",
+          "value": 5.41,
+          "threshold": 4.0
+        },
+        {
+          "type": "volume_spike",
+          "value": 2.13,
+          "threshold": 2.0
+        }
+      ],
+      "severity": "high",
+      "headline": "+5.4% on the day, 2.1x its 20-day avg volume, a 2.2σ move for this stock",
+      "name": "Dixon Technologies",
+      "sector": "Electronics Mfg"
+    },
+    {
+      "symbol": "INFY",
+      "date": "2026-12-07",
+      "close": 1221.9,
+      "pct_change": 4.32,
+      "vol_ratio": 1.45,
+      "sigma": 2.0,
+      "triggers": [
+        {
+          "type": "price_move",
+          "value": 4.32,
+          "threshold": 4.0
+        }
+      ],
+      "severity": "medium",
+      "headline": "+4.3% on the day, a 2.0σ move for this stock",
+      "name": "Infosys",
+      "sector": "IT Services"
+    },
     {
       "symbol": "DIXON",
       "date": "2026-12-04",
@@ -581,68 +624,6 @@
       "headline": "+4.2% on the day, a 3.4σ move for this stock",
       "name": "Titan Company",
       "sector": "Consumer"
-    },
-    {
-      "symbol": "ASIANPAINT",
-      "date": "2026-11-03",
-      "close": 2437.8,
-      "pct_change": 3.99,
-      "vol_ratio": 2.55,
-      "sigma": 3.27,
-      "triggers": [
-        {
-          "type": "volume_spike",
-          "value": 2.55,
-          "threshold": 2.0
-        },
-        {
-          "type": "unusual_for_stock",
-          "value": 3.27,
-          "threshold": 3.0
-        }
-      ],
-      "severity": "high",
-      "headline": "+4.0% on the day, 2.5x its 20-day avg volume, a 3.3σ move for this stock",
-      "name": "Asian Paints",
-      "sector": "Paints"
-    },
-    {
-      "symbol": "RELIANCE",
-      "date": "2026-11-03",
-      "close": 1307.9,
-      "pct_change": 0.61,
-      "vol_ratio": 2.27,
-      "sigma": 0.3,
-      "triggers": [
-        {
-          "type": "volume_spike",
-          "value": 2.27,
-          "threshold": 2.0
-        }
-      ],
-      "severity": "medium",
-      "headline": "+0.6% on the day, 2.3x its 20-day avg volume",
-      "name": "Reliance Industries",
-      "sector": "Energy & Conglomerate"
-    },
-    {
-      "symbol": "BHARTIARTL",
-      "date": "2026-11-03",
-      "close": 2065.0,
-      "pct_change": 3.77,
-      "vol_ratio": 2.06,
-      "sigma": 2.38,
-      "triggers": [
-        {
-          "type": "volume_spike",
-          "value": 2.06,
-          "threshold": 2.0
-        }
-      ],
-      "severity": "medium",
-      "headline": "+3.8% on the day, 2.1x its 20-day avg volume, a 2.4σ move for this stock",
-      "name": "Bharti Airtel",
-      "sector": "Telecom"
     }
   ]
 }
