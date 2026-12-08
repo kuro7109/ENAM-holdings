@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-05T01:22:20+05:30",
+ "generated_at": "2026-12-08T06:14:36+05:30",
  "window": {
-  "from": "2026-11-05",
-  "to": "2026-12-05",
+  "from": "2026-11-08",
+  "to": "2026-12-08",
   "days": 30
  },
  "weights": {
@@ -29,11 +29,260 @@
   "worth": 40
  },
  "counts": {
-  "routine": 121,
   "worth": 15,
-  "top": 10
+  "routine": 115,
+  "top": 7
  },
  "items": [
+  {
+   "id": "f2783ecb35a2778b",
+   "symbol": "HDFCBANK",
+   "name": "HDFC Bank",
+   "sector": "Private Bank",
+   "filed_at": "2026-12-07T23:22:07+05:30",
+   "source": "NSE",
+   "category": "management_change",
+   "tags": [],
+   "title": "HDFC Bank Limited has informed the Exchange about change in Management",
+   "exchange_category": "Change in Management",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_07122026232143_SE_Intimation-_Rakesh_Singh.pdf",
+   "summary": "Discloses that Mr.",
+   "score": 55.0,
+   "tier": "worth",
+   "why": [],
+   "enriched": null,
+   "related": []
+  },
+  {
+   "id": "a3e350b0d87420ab",
+   "symbol": "BHARTIARTL",
+   "name": "Bharti Airtel",
+   "sector": "Telecom",
+   "filed_at": "2026-12-07T23:15:40+05:30",
+   "source": "NSE",
+   "category": "postal_ballot",
+   "tags": [],
+   "title": "Bharti Airtel Limited has submitted the Exchange a copy Srutinizers report of Postal Ballot. Further, the company has informed the Exchange regarding voting results.",
+   "exchange_category": "Shareholders meeting",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_07122026230719_Stx_Intimation_Results.pdf",
+   "summary": "Announces that shareholders approved five special resolutions regarding the Employee Stock Option Scheme 2026 on December 5, 2026.",
+   "score": 8.0,
+   "tier": "routine",
+   "why": [],
+   "enriched": null,
+   "related": []
+  },
+  {
+   "id": "d36098119fbb6ff7",
+   "symbol": "BAJFINANCE",
+   "name": "Bajaj Finance",
+   "sector": "NBFC",
+   "filed_at": "2026-12-07T22:25:20+05:30",
+   "source": "NSE",
+   "category": "earnings_call",
+   "tags": [],
+   "title": "Bajaj Finance Limited has informed the Exchange about Link of Audio Recording",
+   "exchange_category": "Analysts/Institutional Investor Meet/Con. Call Updates",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_07122026222458_Outcome_of_investor_call_07122026.pdf",
+   "summary": "Intimates that the Investor and Analyst Group Meet held on 7 December 2026 in Mumbai has been audio recorded.",
+   "score": 15.0,
+   "tier": "routine",
+   "why": [],
+   "enriched": null,
+   "related": []
+  },
+  {
+   "id": "a27325ed684381a7",
+   "symbol": "DIXON",
+   "name": "Dixon Technologies",
+   "sector": "Electronics Mfg",
+   "filed_at": "2026-12-07T22:24:36+05:30",
+   "source": "NSE",
+   "category": "postal_ballot",
+   "tags": [],
+   "title": "Dixon Technologies (India) Limited has informed the Exchange regarding Notice of Postal Ballot",
+   "exchange_category": "Shareholders meeting",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/DIXON_07122026222328_Initmation_of_Postal_Ballot.pdf",
+   "summary": "Dixon Technologies has issued a postal ballot notice seeking shareholder approval for two resolutions.",
+   "score": 8.0,
+   "tier": "routine",
+   "why": [],
+   "enriched": null,
+   "related": []
+  },
+  {
+   "id": "cc9c039ac1a2d06f",
+   "symbol": "DIXON",
+   "name": "Dixon Technologies",
+   "sector": "Electronics Mfg",
+   "filed_at": "2026-12-07T19:01:19+05:30",
+   "source": "NSE",
+   "category": "investor_meetings",
+   "tags": [],
+   "title": "Dixon Technologies (India) Limited has informed the Exchange about Analyst/Institutional Investor Meet Outcome",
+   "exchange_category": "Analysts/Institutional Investor Meet/Con. Call Updates",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/DIXON_07122026190050_InvestorMeetOutcome07122026.pdf",
+   "summary": "Dixon Technologies held meetings with Matthews Asia and Balyasny AM on 7th December 2026.",
+   "score": 8.0,
+   "tier": "routine",
+   "why": [],
+   "enriched": null,
+   "related": []
+  },
+  {
+   "id": "75ba618f02533ed7",
+   "symbol": "TITAN",
+   "name": "Titan Company",
+   "sector": "Consumer",
+   "filed_at": "2026-12-07T17:51:31+05:30",
+   "source": "NSE",
+   "category": "unclassified",
+   "tags": [],
+   "title": "Titan Company Limited has informed the Exchange about Redemption of Commercial Paper",
+   "exchange_category": "General Updates",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/TITAN_07122026175119_SECPRedemption07122026.pdf",
+   "summary": "Fully redeemed its Commercial Papers with a face value of 1500 crore rupees.",
+   "score": 5.0,
+   "tier": "routine",
+   "why": [],
+   "enriched": null,
+   "related": []
+  },
+  {
+   "id": "b50d06c6681229a3",
+   "symbol": "BHARTIARTL",
+   "name": "Bharti Airtel",
+   "sector": "Telecom",
+   "filed_at": "2026-12-07T17:49:53+05:30",
+   "source": "NSE",
+   "category": "unclassified",
+   "tags": [],
+   "title": "Bharti Airtel Limited has informed the Exchange regarding 'Update on Conversion of Partly Paid-Up Equity Shares into Fully Paid-Up Equity Shares, Upon Receipt of First and Final Call.'.",
+   "exchange_category": "Updates",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_07122026174934_STX_Intimation.pdf",
+   "summary": "Received an aggregate amount of INR 81.73 million towards the First and Final Call of INR 401.25 per share.",
+   "score": 5.0,
+   "tier": "routine",
+   "why": [],
+   "enriched": null,
+   "related": []
+  },
+  {
+   "id": "93bb44a069f2e69d",
+   "symbol": "TITAN",
+   "name": "Titan Company",
+   "sector": "Consumer",
+   "filed_at": "2026-12-07T17:49:26+05:30",
+   "source": "NSE",
+   "category": "investor_meetings",
+   "tags": [],
+   "title": "Titan Company Limited has informed the Exchange about Schedule of meet",
+   "exchange_category": "Analysts/Institutional Investor Meet/Con. Call Updates",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/TITAN_07122026174900_SEintimation_7_Dec_26.pdf",
+   "summary": "Disclosed the schedule for analyst and institutional investor meetings for December 2026.",
+   "score": 8.0,
+   "tier": "routine",
+   "why": [],
+   "enriched": null,
+   "related": []
+  },
+  {
+   "id": "4e4e4fe8f7873f20",
+   "symbol": "POLYCAB",
+   "name": "Polycab India",
+   "sector": "Cables & Wires",
+   "filed_at": "2026-12-07T16:52:22+05:30",
+   "source": "NSE",
+   "category": "investor_meetings",
+   "tags": [],
+   "title": "Polycab India Limited has informed the Exchange about Analyst(s)/Investor(s) meet.",
+   "exchange_category": "General Updates",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/POLYCAB_07122026165211_Intimationtostockexchange.pdf",
+   "summary": "Intimated the exchange regarding investor meetings scheduled for December 10, 2026, with Citadel in Mumbai via virtual mode, and December 11, 2026, with Carlenian…",
+   "score": 8.0,
+   "tier": "routine",
+   "why": [],
+   "enriched": null,
+   "related": []
+  },
+  {
+   "id": "be8a1dfa3f43883c",
+   "symbol": "TRENT",
+   "name": "Trent",
+   "sector": "Retail",
+   "filed_at": "2026-12-07T16:08:37+05:30",
+   "source": "NSE",
+   "category": "investor_meetings",
+   "tags": [
+    "intimation"
+   ],
+   "title": "Trent Limited has informed the Exchange about Intimation of schedule of Analyst / Institutional Investors Meeting",
+   "exchange_category": "Analysts/Institutional Investor Meet/Con. Call Updates",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/TRENT_07122026155938_InvestorAnalystMeeting7122026.pdf",
+   "summary": "Intimated the schedule of an Analyst and Institutional Investors meeting.",
+   "score": 1.6,
+   "tier": "routine",
+   "why": [],
+   "enriched": null,
+   "related": []
+  },
+  {
+   "id": "21b0008a85c86720",
+   "symbol": "BAJFINANCE",
+   "name": "Bajaj Finance",
+   "sector": "NBFC",
+   "filed_at": "2026-12-07T12:18:20+05:30",
+   "source": "NSE",
+   "category": "unclassified",
+   "tags": [],
+   "title": "Bajaj Finance Limited has informed the Exchange about Investor Presentation",
+   "exchange_category": "Investor Presentation",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_07122026121800_Investor_Day_2026_-_Bajaj_Finance_signed_for_upload.pdf",
+   "summary": "Submitted its investor and analyst group meet presentation to the BSE and NSE on 7 December 2026.",
+   "score": 5.0,
+   "tier": "routine",
+   "why": [],
+   "enriched": null,
+   "related": []
+  },
+  {
+   "id": "3fc45227482ab660",
+   "symbol": "ASIANPAINT",
+   "name": "Asian Paints",
+   "sector": "Paints",
+   "filed_at": "2026-12-05T19:15:12+05:30",
+   "source": "NSE",
+   "category": "M&A",
+   "tags": [],
+   "title": "Asian Paints Limited has informed the Exchange about Amalgamation/Merger",
+   "exchange_category": "Amalgamation/Merger",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_05122026191456_Intimation_of_effective_date_Harind_Nova.pdf",
+   "summary": "Disclosed that the Regional Director sanctioned the Scheme of Amalgamation of Nova Surface-Care Centre Private Limited with Harind Chemicals and Pharmaceuticals Private…",
+   "score": 75.0,
+   "tier": "top",
+   "why": [],
+   "enriched": null,
+   "related": []
+  },
+  {
+   "id": "273c8bd5bf9832a2",
+   "symbol": "POLYCAB",
+   "name": "Polycab India",
+   "sector": "Cables & Wires",
+   "filed_at": "2026-12-05T18:23:57+05:30",
+   "source": "NSE",
+   "category": "investor_meetings",
+   "tags": [],
+   "title": "Polycab India Limited has informed the Exchange about Analyst(s)/Investor(s) meet.",
+   "exchange_category": "General Updates",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/POLYCAB_05122026182043_Intimationtostockexchange.pdf",
+   "summary": "Intimated the BSE and NSE regarding scheduled meetings with institutional investors and analysts under Regulation 30 of the SEBI Listing Regulations.",
+   "score": 8.0,
+   "tier": "routine",
+   "why": [],
+   "enriched": null,
+   "related": []
+  },
   {
    "id": "9a3d58c298f3220e",
    "symbol": "PERSISTENT",
@@ -397,11 +646,21 @@
    "exchange_category": "Analysts/Institutional Investor Meet/Con. Call Updates",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/DIXON_01122026182017_InvestorMeetOutcome01122026.pdf",
    "summary": "Dixon Technologies (India) Limited intimates that officials held one-on-one meetings with Northcape Capital and Ambit Capital on 1st December 2026.",
-   "score": 8.0,
+   "score": 28.0,
    "tier": "routine",
-   "why": [],
+   "why": [
+    "Stock moved on it"
+   ],
    "enriched": null,
-   "related": []
+   "related": [],
+   "alert": {
+    "date": "2026-12-04",
+    "pct_change": -3.14,
+    "vol_ratio": 2.12,
+    "sigma": -1.29,
+    "headline": "-3.1% on the day, 2.1x its 20-day avg volume",
+    "severity": "medium"
+   }
   },
   {
    "id": "a0c0526ceb94e98e",
@@ -638,7 +897,7 @@
    "title": "Change in the Corporate Office address of KFin Technologies Limited, Registrar and Transfer Agent (RTA) of the Company with effect from December 1, 2026.",
    "exchange_category": "Updates",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/kavinavora_30112026225231_SE_30112026.pdf",
-   "summary": "Received intimation from Registrar and Transfer Agent KFin Technologies Limited regarding a change in its corporate office address.",
+   "summary": null,
    "score": 5.0,
    "tier": "routine",
    "why": [],
@@ -657,7 +916,7 @@
    "title": "HDFC Bank Limited has informed the Exchange about change in Management",
    "exchange_category": "Change in Management",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_30112026203613_Stock_exchange_intimation_-_Srini_V.pdf",
-   "summary": "HDFC Bank disclosed that Mr.",
+   "summary": null,
    "score": 55.0,
    "tier": "worth",
    "why": [],
@@ -676,7 +935,7 @@
    "title": "Bajaj Finance Limited has informed the Exchange regarding Appointment of Mathan Babu Kasilingam as Group Chief Resilience and Information Security Officer w.e.f. November 30, 2026.",
    "exchange_category": "Appointment",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_30112026181642_Change_in_SMT_Appoitment_Mathan_Babu_Kasilingam.pdf",
-   "summary": "Appointed Shri Mathan Babu Kasilingam as Group Chief Resilience and Information Security Officer, effective 30 November 2026.",
+   "summary": null,
    "score": 5.0,
    "tier": "routine",
    "why": [],
@@ -697,7 +956,7 @@
    "title": "Trent Limited has informed the Exchange about Intimation of schedule of Analyst / Institutional Investors Meeting",
    "exchange_category": "Analysts/Institutional Investor Meet/Con. Call Updates",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/TRENT_30112026173423_InvestorAnalystMeeting30112026.pdf",
-   "summary": "Intimated the schedule of an Analyst and Institutional Investors meeting.",
+   "summary": null,
    "score": 21.6,
    "tier": "routine",
    "why": [
@@ -726,7 +985,7 @@
    "title": "Hindustan Aeronautics Limited has informed the Exchange regarding Change in Director(s) of the company.",
    "exchange_category": "Change in Director(s)",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/HAL_30112026153745_ChangeInMngt_30112026.pdf",
-   "summary": "Informed the stock exchanges that Shri Ajay Kumar Shrivastava, DIN 10652075, will cease to be Director Engineering and Research and Development upon his superannuation…",
+   "summary": null,
    "score": 75.0,
    "tier": "top",
    "why": [
@@ -757,7 +1016,7 @@
    "title": "HDFC Bank Limited has informed the Exchange regarding Allotment of 1194520 Shares.",
    "exchange_category": "ESOP/ESOS/ESPS",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK_30112026122539_SELetterESOP30112026.pdf",
-   "summary": "HDFC Bank allotted 11,94,520 equity shares to employees on November 30, 2026, pursuant to the exercise of options and restricted stock units under its Employees Stock…",
+   "summary": null,
    "score": 1.0,
    "tier": "routine",
    "why": [],
@@ -776,7 +1035,7 @@
    "title": "Dixon Technologies (India) Limited has informed the Exchange about Schedule of meet",
    "exchange_category": "Analysts/Institutional Investor Meet/Con. Call Updates",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/DIXON_29112026132725_InvestorMeetIntimation29112026.pdf",
-   "summary": "Dixon Technologies (India) Limited has intimated that its representatives will participate in the Delhi Conference CHIPTRONICS 2026 on 3rd December 2026 at 5:15 P.M.",
+   "summary": null,
    "score": 8.0,
    "tier": "routine",
    "why": [],
@@ -795,7 +1054,7 @@
    "title": "Bajaj Finance Limited has informed the Exchange about establishment of Euro Medium Term Note Programme (\"MTN Programme\")",
    "exchange_category": "General Updates",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_28112026180421_BSENSEIntimationMTNCommittee_Approval_for_program_establishment.pdf",
-   "summary": "Approved the establishment of a U.S.D.",
+   "summary": null,
    "score": 5.0,
    "tier": "routine",
    "why": [],
@@ -814,7 +1073,7 @@
    "title": "Indian Railway Finance Corporation Limited has informed the Exchange about Intimation of fine under regulation 30 of SEBI (LODR) Regulations, 2015",
    "exchange_category": "General Updates",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/IRFC_28112026171533_DisclosureUnderRegulation30ofSEBILODRRegulationsSeptember2026.pdf",
-   "summary": "Disclosed receipt of fines from BSE and NSE on 27th November 2026.",
+   "summary": null,
    "score": 5.0,
    "tier": "routine",
    "why": [],
@@ -2766,725 +3025,6 @@
    "tier": "routine",
    "why": [],
    "enriched": "ok",
-   "related": []
-  },
-  {
-   "id": "a8fef41c5b177389",
-   "symbol": "BAJFINANCE",
-   "name": "Bajaj Finance",
-   "sector": "NBFC",
-   "filed_at": "2026-11-07T16:41:29+05:30",
-   "source": "NSE",
-   "category": "press_release",
-   "tags": [],
-   "title": "Bajaj Finance Limited has informed the Exchange about General Updates",
-   "exchange_category": "General Updates",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_07112026162848_Half_yearly_communication_Signed.pdf",
-   "summary": "Bajaj Finance FY2026-27 half‑yearly report: PAT up 28% to ₹12,447 crore, AUM 26% to ₹584,624 crore, NII 23% to ₹31,198 crore. Board approved ₹11,700 crore QIP and ₹5,800 crore warrants.",
-   "score": 15,
-   "tier": "routine",
-   "why": [],
-   "enriched": "ok",
-   "related": []
-  },
-  {
-   "id": "7965eb01c5df1d60",
-   "symbol": "HDFCBANK",
-   "name": "HDFC Bank",
-   "sector": "Private Bank",
-   "filed_at": "2026-11-06T22:27:43+05:30",
-   "source": "NSE",
-   "category": "postal_ballot",
-   "tags": [],
-   "title": "HDFC Bank Limited has submitted the Exchange a copy Srutinizers report of Postal Ballot. Further, the company has informed the Exchange regarding voting results.",
-   "exchange_category": "Shareholders meeting",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK_06112026222722_SEIntimation_PBResults_06112026.pdf",
-   "summary": null,
-   "score": 8.0,
-   "tier": "routine",
-   "why": [],
-   "enriched": null,
-   "related": []
-  },
-  {
-   "id": "5d053a9c7b06b163",
-   "symbol": "ASIANPAINT",
-   "name": "Asian Paints",
-   "sector": "Paints",
-   "filed_at": "2026-11-06T22:06:58+05:30",
-   "source": "NSE",
-   "category": "management_change",
-   "tags": [],
-   "title": "Asian Paints Limited has informed the Exchange regarding Appointment of Mr Leo Puri as Independent Director of the company w.e.f. September 07, 2026.",
-   "exchange_category": "Appointment",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_06112026220521_SE_intimation_-_Appointment_of_ID.pdf",
-   "summary": "Leo Puri appointed as Independent Director of Asian Paints Limited",
-   "score": 55.0,
-   "tier": "worth",
-   "why": [],
-   "enriched": "ok",
-   "related": [
-    {
-     "id": "8aef189793cf9cee",
-     "title": "Asian Paints Limited has informed the Exchange regarding Change in Director(s) of the company.",
-     "pdf_url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_06112026220150_SE_intimation_-_Appointment_of_ID.pdf",
-     "filed_at": "2026-11-06T22:02:45+05:30"
-    }
-   ],
-   "management": {
-    "people": [
-     {
-      "name": "Leo Puri",
-      "role": "Independent Director",
-      "change": "appointed",
-      "effective": "7th September 2026",
-      "reason": "approved by shareholders",
-      "profile": "DIN 01764813, Additional and Independent Director for five years",
-      "top_role": false
-     }
-    ]
-   }
-  },
-  {
-   "id": "721b8afc98030c13",
-   "symbol": "POLYCAB",
-   "name": "Polycab India",
-   "sector": "Cables & Wires",
-   "filed_at": "2026-11-06T22:03:41+05:30",
-   "source": "NSE",
-   "category": "investor_meetings",
-   "tags": [],
-   "title": "Polycab India Limited has informed the Exchange about Analyst(s)/Investor(s) meet.",
-   "exchange_category": "General Updates",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/POLYCAB_06112026220329_Intimationtostockexchange.pdf",
-   "summary": null,
-   "score": 8.0,
-   "tier": "routine",
-   "why": [],
-   "enriched": null,
-   "related": []
-  },
-  {
-   "id": "8e99b555e4924cf7",
-   "symbol": "ASIANPAINT",
-   "name": "Asian Paints",
-   "sector": "Paints",
-   "filed_at": "2026-11-06T21:46:25+05:30",
-   "source": "NSE",
-   "category": "postal_ballot",
-   "tags": [],
-   "title": "Please find enclosed the following: 1. Voting results of postal ballot pursuant to Regulation 44(3) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 and 2. Scrutinizer s Report dated 6th November 2026 on remote e-Voting pursuant to Section 108 of the Companies Act, 2013 read with the Companies (Management and Administration) Rules, 2014",
-   "exchange_category": "Shareholders meeting",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_06112026214436_SE_intimation_Result_of_Postal_ballot.pdf",
-   "summary": null,
-   "score": 8.0,
-   "tier": "routine",
-   "why": [],
-   "enriched": null,
-   "related": []
-  },
-  {
-   "id": "0f398e28923690bf",
-   "symbol": "RELIANCE",
-   "name": "Reliance Industries",
-   "sector": "Energy & Conglomerate",
-   "filed_at": "2026-11-06T19:10:58+05:30",
-   "source": "NSE",
-   "category": "investor_meetings",
-   "tags": [],
-   "title": "Please note that the Company executives will be participating in the Institutional Investors' Meeting - CLSA India Forum, scheduled to be held on November 16, 2026 at Mumbai. It is expected that the meeting with the investors will be on one-on-one basis.",
-   "exchange_category": "Analysts/Institutional Investor Meet/Con. Call Updates",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/kavinavora_06112026191022_Pre_CLSA_SE_06112026.pdf",
-   "summary": null,
-   "score": 8.0,
-   "tier": "routine",
-   "why": [],
-   "enriched": null,
-   "related": []
-  },
-  {
-   "id": "7e3f1ec51d711a6b",
-   "symbol": "BHARTIARTL",
-   "name": "Bharti Airtel",
-   "sector": "Telecom",
-   "filed_at": "2026-11-06T16:11:04+05:30",
-   "source": "NSE",
-   "category": "investor_meetings",
-   "tags": [],
-   "title": "Bharti Airtel Limited has informed the Exchange about Link of Recording",
-   "exchange_category": "Analysts/Institutional Investor Meet/Con. Call Updates",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_06112026160637_BhartiAirtelSTXdisclosure.pdf",
-   "summary": null,
-   "score": 8.0,
-   "tier": "routine",
-   "why": [],
-   "enriched": null,
-   "related": []
-  },
-  {
-   "id": "456317e6fb5e084f",
-   "symbol": "LT",
-   "name": "Larsen & Toubro",
-   "sector": "Capital Goods",
-   "filed_at": "2026-11-06T15:36:59+05:30",
-   "source": "NSE",
-   "category": "investor_meetings",
-   "tags": [],
-   "title": "Larsen & Toubro Limited has informed the Exchange about Schedule of meet",
-   "exchange_category": "Analysts/Institutional Investor Meet/Con. Call Updates",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/PAM_06112026153645_AnalystMeetIntimation06112026.pdf",
-   "summary": null,
-   "score": 8.0,
-   "tier": "routine",
-   "why": [],
-   "enriched": null,
-   "related": []
-  },
-  {
-   "id": "ca298a2b6d9a0ef3",
-   "symbol": "HDFCBANK",
-   "name": "HDFC Bank",
-   "sector": "Private Bank",
-   "filed_at": "2026-11-06T15:21:56+05:30",
-   "source": "NSE",
-   "category": "management_change",
-   "tags": [],
-   "title": "HDFC Bank Limited has informed the Exchange about change in Management",
-   "exchange_category": "Change in Management",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_06112026152141_SE_Intimation-Srivatsan.pdf",
-   "summary": "V. N. Srivatsan appointed Chief Compliance Officer of HDFC Bank",
-   "score": 75.0,
-   "tier": "top",
-   "why": [
-    "Stock moved on it"
-   ],
-   "enriched": "ok",
-   "related": [],
-   "management": {
-    "people": [
-     {
-      "name": "V. N. Srivatsan",
-      "role": "Chief Compliance Officer",
-      "change": "appointed",
-      "effective": "2026-11-06",
-      "reason": "appointment",
-      "profile": "34 years overall experience, 25 in BFSI, 10 in Compliance, former Head – Compliance at ICICI Bank",
-      "top_role": false
-     }
-    ]
-   },
-   "alert": {
-    "date": "2026-11-06",
-    "pct_change": 3.72,
-    "vol_ratio": 2.31,
-    "sigma": 2.68,
-    "headline": "+3.7% on the day, 2.3x its 20-day avg volume, a 2.7σ move for this stock",
-    "severity": "medium"
-   }
-  },
-  {
-   "id": "13a1514c100722be",
-   "symbol": "BHARTIARTL",
-   "name": "Bharti Airtel",
-   "sector": "Telecom",
-   "filed_at": "2026-11-06T14:50:32+05:30",
-   "source": "NSE",
-   "category": "unclassified",
-   "tags": [],
-   "title": "Bharti Airtel Limited has informed the Exchange about Action(s) taken or orders passed",
-   "exchange_category": "Action(s) taken or orders passed",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_06112026144741_BhartiAirtelReg30disclosure.pdf",
-   "summary": "DoT imposed Rs.1,60,000 penalty on Bharti Airtel for subscriber verification breach, Nov 05, 2026.",
-   "score": 5.0,
-   "tier": "routine",
-   "why": [],
-   "enriched": "ok",
-   "related": []
-  },
-  {
-   "id": "f753d43cb3a176be",
-   "symbol": "TRENT",
-   "name": "Trent",
-   "sector": "Retail",
-   "filed_at": "2026-11-06T10:35:35+05:30",
-   "source": "NSE",
-   "category": "investor_meetings",
-   "tags": [
-    "intimation"
-   ],
-   "title": "Trent Limited has informed the Exchange about Intimation of schedule of Analyst / Institutional Investors Meeting",
-   "exchange_category": "Analysts/Institutional Investor Meet/Con. Call Updates",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/TRENT_06112026103411_Investor_Analyst_Meeting_06112026.pdf",
-   "summary": null,
-   "score": 1.6,
-   "tier": "routine",
-   "why": [],
-   "enriched": null,
-   "related": []
-  },
-  {
-   "id": "c93d6f3d6b174140",
-   "symbol": "PERSISTENT",
-   "name": "Persistent Systems",
-   "sector": "IT Services",
-   "filed_at": "2026-11-05T23:30:49+05:30",
-   "source": "NSE",
-   "category": "press_release",
-   "tags": [],
-   "title": "Persistent Systems Limited has informed the Exchange about General Updates",
-   "exchange_category": "General Updates",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/PERSISTENTUSER1_05112026233015_PersistentSEOutcomeAllotmentofCPsNovember52026signed.pdf",
-   "summary": "Persistent Systems Limited allotted 12,000 CPs, face value ₹500,000 each, totaling ₹6 billion on 5 Nov 2026.",
-   "score": 15,
-   "tier": "routine",
-   "why": [],
-   "enriched": "ok",
-   "related": []
-  },
-  {
-   "id": "1753390d86d7237a",
-   "symbol": "TITAN",
-   "name": "Titan Company",
-   "sector": "Consumer",
-   "filed_at": "2026-11-05T20:33:40+05:30",
-   "source": "NSE",
-   "category": "investor_meetings",
-   "tags": [],
-   "title": "Titan Company Limited has informed the Exchange about Analyst Call Recording",
-   "exchange_category": "Analysts/Institutional Investor Meet/Con. Call Updates",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/TITAN_05112026203327_SEaudiocallQ227.pdf",
-   "summary": null,
-   "score": 28.0,
-   "tier": "routine",
-   "why": [
-    "Stock moved on it"
-   ],
-   "enriched": null,
-   "related": [],
-   "alert": {
-    "date": "2026-11-06",
-    "pct_change": 3.42,
-    "vol_ratio": 5.55,
-    "sigma": 2.59,
-    "headline": "+3.4% on the day, 5.6x its 20-day avg volume, a 2.6σ move for this stock",
-    "severity": "high"
-   }
-  },
-  {
-   "id": "421051fd41f5d89c",
-   "symbol": "BHARTIARTL",
-   "name": "Bharti Airtel",
-   "sector": "Telecom",
-   "filed_at": "2026-11-05T19:35:15+05:30",
-   "source": "NSE",
-   "category": "unclassified",
-   "tags": [],
-   "title": "Bharti Airtel Limited has informed the Exchange about statement of deviation(s) or variation(s) under Reg. 32",
-   "exchange_category": "Statement of deviation(s) or variation(s) under Reg. 32",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_05112026193500_STX_IntimationMAReport.pdf",
-   "summary": "Bharti Airtel submits nil deviation statement for Q3 2026, confirming no deviation in call proceeds.",
-   "score": -15.0,
-   "tier": "routine",
-   "why": [],
-   "enriched": "ok",
-   "related": [
-    {
-     "id": "06b85d680d906f1d",
-     "title": "Bharti Airtel Limited has informed the Exchange about Copy of Newspaper Publication.",
-     "pdf_url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_05112026140108_StxIntimation__2_.pdf",
-     "filed_at": "2026-11-05T14:01:30+05:30"
-    }
-   ]
-  },
-  {
-   "id": "db6140e03ed7218a",
-   "symbol": "TITAN",
-   "name": "Titan Company",
-   "sector": "Consumer",
-   "filed_at": "2026-11-05T18:51:55+05:30",
-   "source": "NSE",
-   "category": "management_change",
-   "tags": [
-    "top_role"
-   ],
-   "title": "Titan Company Limited has informed the Exchange about Retirement of Mr. Noel N. Tata as Director and Vice-Chairman",
-   "exchange_category": "Retirement",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/TITAN_05112026185140_SENNTata.pdf",
-   "summary": "Mr. Noel N. Tata retired as Non-Executive, Non-Independent Director and Vice-Chairman.",
-   "score": 100.0,
-   "tier": "top",
-   "why": [
-    "Top-role change",
-    "Stock moved on it"
-   ],
-   "enriched": "ok",
-   "related": [],
-   "management": {
-    "people": [
-     {
-      "name": "Mr. Noel N. Tata",
-      "role": "Non-Executive, Non-Independent Director and Vice-Chairman",
-      "change": "retired",
-      "effective": "12th November 2026",
-      "reason": "In accordance with the Tata Group Governance Guidelines",
-      "profile": null,
-      "top_role": true
-     }
-    ]
-   },
-   "alert": {
-    "date": "2026-11-06",
-    "pct_change": 3.42,
-    "vol_ratio": 5.55,
-    "sigma": 2.59,
-    "headline": "+3.4% on the day, 5.6x its 20-day avg volume, a 2.6σ move for this stock",
-    "severity": "high"
-   }
-  },
-  {
-   "id": "39a7b919ac7f42b6",
-   "symbol": "TITAN",
-   "name": "Titan Company",
-   "sector": "Consumer",
-   "filed_at": "2026-11-05T18:23:47+05:30",
-   "source": "NSE",
-   "category": "unclassified",
-   "tags": [],
-   "title": "Titan Company Limited has informed the Exchange about Redemption of Commercial Paper",
-   "exchange_category": "General Updates",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/TITAN_05112026182331_SECPRedemption05112026.pdf",
-   "summary": "Titan Company fully redeemed ₹1600 crore Commercial Papers issued 7 Aug 2026.",
-   "score": 15.0,
-   "tier": "routine",
-   "why": [
-    "Stock moved on it"
-   ],
-   "enriched": "ok",
-   "related": [
-    {
-     "id": "ff066ac8e80881dd",
-     "title": "Titan Company Limited has informed the Exchange about Certificate pursuant to SEBI Circular no. SEBI/HO/DDHS/P/CIR/2021/613 dated August 10, 2021",
-     "pdf_url": "https://nsearchives.nseindia.in/corporate/TITAN_05112026180204_SECPQ2.pdf",
-     "filed_at": "2026-11-05T18:02:26+05:30"
-    },
-    {
-     "id": "7683168c3adb4250",
-     "title": "Titan Company Limited has informed the Exchange about Investor Presentation",
-     "pdf_url": "https://nsearchives.nseindia.in/corporate/TITAN_05112026171559_SEinvestorpreQ227.pdf",
-     "filed_at": "2026-11-05T17:16:16+05:30"
-    },
-    {
-     "id": "b45e37cec7dad727",
-     "title": "Titan Company Limited has informed the Exchange regarding Change in Auditors of the company.",
-     "pdf_url": "https://nsearchives.nseindia.in/corporate/TITAN_05112026183608_SEappoinmentofstatutoryauditor.pdf",
-     "filed_at": "2026-11-05T18:36:30+05:30"
-    }
-   ],
-   "alert": {
-    "date": "2026-11-06",
-    "pct_change": 3.42,
-    "vol_ratio": 5.55,
-    "sigma": 2.59,
-    "headline": "+3.4% on the day, 5.6x its 20-day avg volume, a 2.6σ move for this stock",
-    "severity": "high"
-   }
-  },
-  {
-   "id": "28a5cd2a4fbe4634",
-   "symbol": "DIXON",
-   "name": "Dixon Technologies",
-   "sector": "Electronics Mfg",
-   "filed_at": "2026-11-05T17:16:41+05:30",
-   "source": "NSE",
-   "category": "unclassified",
-   "tags": [
-    "routine"
-   ],
-   "title": "Dixon Technologies (India) Limited has informed the Exchange regarding allotment of 37750 securities pursuant to ESOP/ESPS at its meeting held on November 05, 2026",
-   "exchange_category": "Allotment of Securities",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/DIXON_05112026171618_Reg30ESOPAllotmentNov.pdf",
-   "summary": null,
-   "score": 1.0,
-   "tier": "routine",
-   "why": [],
-   "enriched": null,
-   "related": []
-  },
-  {
-   "id": "00d63a790b3ddf5c",
-   "symbol": "SUZLON",
-   "name": "Suzlon Energy",
-   "sector": "Renewables",
-   "filed_at": "2026-11-05T17:10:51+05:30",
-   "source": "NSE",
-   "category": "investor_meetings",
-   "tags": [],
-   "title": "Suzlon Energy Limited has informed the Exchange about Schedule of meet",
-   "exchange_category": "Analysts/Institutional Investor Meet/Con. Call Updates",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/SUZLON1_05112026171020_Suzlon05112026.pdf",
-   "summary": null,
-   "score": 8.0,
-   "tier": "routine",
-   "why": [],
-   "enriched": null,
-   "related": [
-    {
-     "id": "01e4abe6e511686d",
-     "title": "Suzlon Energy Limited has informed the Exchange about Schedule of meet",
-     "pdf_url": "https://nsearchives.nseindia.in/corporate/SUZLON1_05112026170822_Suzlon05112026.pdf",
-     "filed_at": "2026-11-05T17:08:57+05:30"
-    }
-   ]
-  },
-  {
-   "id": "5d6bb1c52ad90c5d",
-   "symbol": "TITAN",
-   "name": "Titan Company",
-   "sector": "Consumer",
-   "filed_at": "2026-11-05T16:50:49+05:30",
-   "source": "NSE",
-   "category": "results",
-   "tags": [],
-   "title": "Titan Company Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
-   "exchange_category": "Outcome of Board Meeting",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/TITAN_05112026165028_SEoutcomeQ227.pdf",
-   "summary": "Revenue +8% YoY, PAT +56% YoY",
-   "score": 100,
-   "tier": "top",
-   "why": [
-    "PAT +56% YoY",
-    "Stock moved on it"
-   ],
-   "enriched": "ok",
-   "related": [
-    {
-     "id": "392140809d2d3206",
-     "title": "Newspaper publication for Unaudited financial results for the second quarter and halfyear ended 30th September 2026",
-     "pdf_url": "https://nsearchives.nseindia.in/corporate/TITAN_06112026165556_SEnewspaperadresultQ2-combined.pdf",
-     "filed_at": "2026-11-06T16:56:24+05:30"
-    }
-   ],
-   "results": {
-    "statement": "standalone",
-    "unit": "₹ in Crores",
-    "is_lender": false,
-    "labels": {
-     "current": "Q2 FY27 (30-Sep-2026)",
-     "previous_quarter": "Q1 FY27 (30-Jun-2026)",
-     "year_ago_quarter": "Q2 FY26 (30-Sep-2025)"
-    },
-    "rows": [
-     {
-      "metric": "Revenue",
-      "key": "revenue",
-      "current": 17830.0,
-      "previous_quarter": 18101.0,
-      "year_ago_quarter": 16534.0,
-      "qoq": -1.5,
-      "yoy": 7.8
-     },
-     {
-      "metric": "EBITDA",
-      "key": "ebitda",
-      "current": null,
-      "previous_quarter": null,
-      "year_ago_quarter": null,
-      "qoq": null,
-      "yoy": null
-     },
-     {
-      "metric": "PBT",
-      "key": "pbt",
-      "current": 2123.0,
-      "previous_quarter": 2281.0,
-      "year_ago_quarter": 1361.0,
-      "qoq": -6.9,
-      "yoy": 56.0
-     },
-     {
-      "metric": "PAT",
-      "key": "pat",
-      "current": 1572.0,
-      "previous_quarter": 1699.0,
-      "year_ago_quarter": 1006.0,
-      "qoq": -7.5,
-      "yoy": 56.3
-     }
-    ],
-    "margins": {
-     "ebitda": {
-      "current": null,
-      "previous_quarter": null,
-      "year_ago_quarter": null
-     },
-     "pat": {
-      "current": 8.8,
-      "previous_quarter": 9.4,
-      "year_ago_quarter": 6.1
-     }
-    },
-    "checks": [],
-    "headline": "Revenue +8% YoY, PAT +56% YoY",
-    "complete": true,
-    "ebitda_note": "EBITDA = PBT + finance costs + D&A − other income − one-offs"
-   },
-   "alert": {
-    "date": "2026-11-06",
-    "pct_change": 3.42,
-    "vol_ratio": 5.55,
-    "sigma": 2.59,
-    "headline": "+3.4% on the day, 5.6x its 20-day avg volume, a 2.6σ move for this stock",
-    "severity": "high"
-   }
-  },
-  {
-   "id": "071a7034c198238a",
-   "symbol": "DIXON",
-   "name": "Dixon Technologies",
-   "sector": "Electronics Mfg",
-   "filed_at": "2026-11-05T16:36:21+05:30",
-   "source": "NSE",
-   "category": "earnings_call",
-   "tags": [],
-   "title": "Dixon Technologies (India) Limited has informed the Exchange about Transcript",
-   "exchange_category": "Analysts/Institutional Investor Meet/Con. Call Updates",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/DIXON_05112026163605_EarningCallTranscriptQ2Intimation.pdf",
-   "summary": null,
-   "score": 15.0,
-   "tier": "routine",
-   "why": [],
-   "enriched": null,
-   "related": []
-  },
-  {
-   "id": "8b86162bc268e682",
-   "symbol": "BHARTIARTL",
-   "name": "Bharti Airtel",
-   "sector": "Telecom",
-   "filed_at": "2026-11-05T16:25:56+05:30",
-   "source": "NSE",
-   "category": "results",
-   "tags": [],
-   "title": "Bharti Airtel Limited has informed the Exchange regarding 'Bharti Airtel Limited has informed the Exchange regarding Quarterly Report w.r.t. Financial Results second quarter (Q2) and six months ended September 30, 2026.'.",
-   "exchange_category": "Updates",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_05112026162542_QR.pdf",
-   "summary": "Revenue +17% YoY, PAT +31% YoY, EBITDA margin 58.3% (+90 bps)",
-   "score": 90.0,
-   "tier": "top",
-   "why": [
-    "PAT +31% YoY"
-   ],
-   "enriched": "ok",
-   "related": [
-    {
-     "id": "2d37b3135de1617d",
-     "title": "Bharti Airtel Limited has informed the Exchange about Publication of Newspaper Advertisements w.r.t Audited Financial Results for the second quarter (Q2) and six months ended September 30, 2026",
-     "pdf_url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_06112026130412_StxIntimationNewspaperAdv.pdf",
-     "filed_at": "2026-11-06T13:04:48+05:30"
-    },
-    {
-     "id": "ecadcf7987500806",
-     "title": "Monitoring Agency Report for the quarter ended September 30, 2026",
-     "pdf_url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_05112026193332_STX_IntimationMAReport.pdf",
-     "filed_at": "2026-11-05T19:33:57+05:30"
-    },
-    {
-     "id": "59f8410719385dfa",
-     "title": "Bharti Airtel Limited has informed the Exchange regarding a press release dated November 05, 2026, titled \"Bharti Airtel Limited has informed the Exchange regarding a press release dated November 5, 2026, titled financial results for second quarter (Q2) and six months ended September 30, 2026.\".",
-     "pdf_url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_05112026162337_PR.pdf",
-     "filed_at": "2026-11-05T16:23:51+05:30"
-    },
-    {
-     "id": "8b0f5f8e42b7ac7c",
-     "title": "Bharti Airtel Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
-     "pdf_url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_05112026162023_FR.pdf",
-     "filed_at": "2026-11-05T16:20:40+05:30"
-    }
-   ],
-   "results": {
-    "statement": "consolidated",
-    "unit": "Rs Mn",
-    "is_lender": false,
-    "labels": {
-     "current": "Q2 FY27 (30-Sep-2026)",
-     "previous_quarter": "Q1 FY27 (30-Jun-2026)",
-     "year_ago_quarter": "Q2 FY26 (30-Sep-2025)"
-    },
-    "rows": [
-     {
-      "metric": "Revenue",
-      "key": "revenue",
-      "current": 608775.0,
-      "previous_quarter": 585391.0,
-      "year_ago_quarter": 521454.0,
-      "qoq": 4.0,
-      "yoy": 16.7
-     },
-     {
-      "metric": "EBITDA",
-      "key": "ebitda",
-      "current": 354631.0,
-      "previous_quarter": 335144.0,
-      "year_ago_quarter": 299324.0,
-      "qoq": 5.8,
-      "yoy": 18.5
-     },
-     {
-      "metric": "PBT",
-      "key": "pbt",
-      "current": 156082.0,
-      "previous_quarter": 141262.0,
-      "year_ago_quarter": 123223.0,
-      "qoq": 10.5,
-      "yoy": 26.7
-     },
-     {
-      "metric": "PAT",
-      "key": "pat",
-      "current": 88875.0,
-      "previous_quarter": 81674.0,
-      "year_ago_quarter": 67916.0,
-      "qoq": 8.8,
-      "yoy": 30.9
-     }
-    ],
-    "margins": {
-     "ebitda": {
-      "current": 58.3,
-      "previous_quarter": 57.3,
-      "year_ago_quarter": 57.4
-     },
-     "pat": {
-      "current": 14.6,
-      "previous_quarter": 14.0,
-      "year_ago_quarter": 13.0
-     }
-    },
-    "checks": [
-     "PBT includes exceptional items of -1,802; EBITDA excludes them"
-    ],
-    "headline": "Revenue +17% YoY, PAT +31% YoY, EBITDA margin 58.3% (+90 bps)",
-    "complete": true,
-    "ebitda_note": "EBITDA = PBT + finance costs + D&A − other income − one-offs"
-   }
-  },
-  {
-   "id": "dc3595b8d3b885dd",
-   "symbol": "SUNPHARMA",
-   "name": "Sun Pharma",
-   "sector": "Pharma",
-   "filed_at": "2026-11-05T15:54:14+05:30",
-   "source": "NSE",
-   "category": "investor_meetings",
-   "tags": [],
-   "title": "Sun Pharmaceutical Industries Limited has informed the Exchange about Schedule of meet",
-   "exchange_category": "Analysts/Institutional Investor Meet/Con. Call Updates",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/SUNPHARMA456_05112026155401_IntimationSE20261105_for_Analyst_and_Investor_meeting_Signed.pdf",
-   "summary": null,
-   "score": 8.0,
-   "tier": "routine",
-   "why": [],
-   "enriched": null,
    "related": []
   }
  ]

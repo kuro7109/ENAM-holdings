@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05T01:21:57+05:30",
-  "as_of": "2026-12-03",
+  "generated_at": "2026-12-08T06:14:15+05:30",
+  "as_of": "2026-12-04",
   "thresholds": {
     "global": {
       "price_move_pct": 4.0,
@@ -20,6 +20,25 @@
     }
   },
   "alerts": [
+    {
+      "symbol": "DIXON",
+      "date": "2026-12-04",
+      "close": 12785.0,
+      "pct_change": -3.14,
+      "vol_ratio": 2.12,
+      "sigma": -1.29,
+      "triggers": [
+        {
+          "type": "volume_spike",
+          "value": 2.12,
+          "threshold": 2.0
+        }
+      ],
+      "severity": "medium",
+      "headline": "-3.1% on the day, 2.1x its 20-day avg volume",
+      "name": "Dixon Technologies",
+      "sector": "Electronics Mfg"
+    },
     {
       "symbol": "TRENT",
       "date": "2026-12-02",
@@ -624,73 +643,6 @@
       "headline": "+3.8% on the day, 2.1x its 20-day avg volume, a 2.4σ move for this stock",
       "name": "Bharti Airtel",
       "sector": "Telecom"
-    },
-    {
-      "symbol": "RELIANCE",
-      "date": "2026-11-02",
-      "close": 1300.0,
-      "pct_change": 11.6,
-      "vol_ratio": 5.83,
-      "sigma": 8.62,
-      "triggers": [
-        {
-          "type": "price_move",
-          "value": 11.6,
-          "threshold": 4.0
-        },
-        {
-          "type": "volume_spike",
-          "value": 5.83,
-          "threshold": 2.0
-        }
-      ],
-      "severity": "high",
-      "headline": "+11.6% on the day, 5.8x its 20-day avg volume, a 8.6σ move for this stock",
-      "name": "Reliance Industries",
-      "sector": "Energy & Conglomerate"
-    },
-    {
-      "symbol": "DIXON",
-      "date": "2026-11-02",
-      "close": 12319.0,
-      "pct_change": 11.99,
-      "vol_ratio": 5.95,
-      "sigma": 7.03,
-      "triggers": [
-        {
-          "type": "price_move",
-          "value": 11.99,
-          "threshold": 4.0
-        },
-        {
-          "type": "volume_spike",
-          "value": 5.95,
-          "threshold": 2.0
-        }
-      ],
-      "severity": "high",
-      "headline": "+12.0% on the day, 6.0x its 20-day avg volume, a 7.0σ move for this stock",
-      "name": "Dixon Technologies",
-      "sector": "Electronics Mfg"
-    },
-    {
-      "symbol": "SUNPHARMA",
-      "date": "2026-11-02",
-      "close": 1770.0,
-      "pct_change": -0.43,
-      "vol_ratio": 2.12,
-      "sigma": -0.4,
-      "triggers": [
-        {
-          "type": "volume_spike",
-          "value": 2.12,
-          "threshold": 2.0
-        }
-      ],
-      "severity": "medium",
-      "headline": "-0.4% on the day, 2.1x its 20-day avg volume",
-      "name": "Sun Pharma",
-      "sector": "Pharma"
     }
   ]
 }
