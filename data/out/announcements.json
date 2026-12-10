@@ -1,30 +1,117 @@
 {
-  "generated_at": "2026-12-09T04:06:25+05:30",
+  "generated_at": "2026-12-10T07:12:28+05:30",
   "window": {
-    "from": "2026-11-09",
-    "to": "2026-12-09",
+    "from": "2026-11-10",
+    "to": "2026-12-10",
     "days": 30
   },
   "summary": {
     "total": 154,
-    "material": 32,
+    "material": 33,
     "needs_llm": 50,
     "by_category": {
       "unclassified": 62,
-      "investor_meetings": 54,
+      "investor_meetings": 52,
       "management_change": 12,
       "press_release": 5,
+      "postal_ballot": 4,
       "credit_rating": 4,
       "fund_raise": 4,
-      "postal_ballot": 3,
+      "M&A": 3,
       "earnings_call": 3,
       "results": 3,
-      "M&A": 2,
       "capex": 1,
       "insider_trading": 1
     }
   },
   "items": [
+    {
+      "id": "a0e7b287ce0c3664",
+      "symbol": "LT",
+      "company": "Larsen & Toubro Limited",
+      "source": "NSE",
+      "filed_at": "2026-12-09T18:45:05+05:30",
+      "exchange_category": "Scheme of Arrangement",
+      "subject": "Larsen & Toubro Limited has informed the Exchange about Updates with regard to Scheme of Amalgamation amongst the Company and L&T Power Development Limited, a wholly owned subsidiary of the Company",
+      "pdf_url": "https://nsearchives.nseindia.in/corporate/AB_09122026184434_LT_SE_Intimation_PDLMerger1stMotionOrder_091226.pdf",
+      "category": "M&A",
+      "secondary": [],
+      "tags": [],
+      "needs_llm": false,
+      "fetched_at": "2026-12-10T07:12:05+05:30",
+      "exchange_summary": "Larsen & Toubro Limited intimates that the National Company Law Tribunal, Mumbai Bench, via orders dated November 19, 2026, and December 2, 2026, has directed dispensing with the requirement of convening shareholder and creditor meetings for the Scheme of Amalgamation with wholly owned subsidiary L&T Power Development Limited. The December 2, 2026 order rectifies clerical errors in the earlier order, including correcting the company name and share capital figures, while rejecting a request to review directions on notice issuance. The appointed date for the Scheme is April 1, 2026. Larsen & Toubro Limited will take necessary steps to comply with the Tribunal's directions.",
+      "material": true
+    },
+    {
+      "id": "85d2293b23d46a63",
+      "symbol": "HDFCBANK",
+      "company": "HDFC Bank Limited",
+      "source": "NSE",
+      "filed_at": "2026-12-09T16:08:37+05:30",
+      "exchange_category": "Shareholders meeting",
+      "subject": "HDFC Bank Limited has informed the Exchange regarding Notice of Postal Ballot",
+      "pdf_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_09122026160728_SE_Intimation-_Postal_Ballot_Notice-_Dec_2026.pdf",
+      "category": "postal_ballot",
+      "secondary": [
+        "agm_egm"
+      ],
+      "tags": [],
+      "needs_llm": false,
+      "fetched_at": "2026-12-10T07:12:05+05:30",
+      "exchange_summary": "HDFC Bank Limited has issued a notice for a postal ballot seeking shareholder approval for two resolutions. The first is an ordinary resolution to re-appoint Mr. V. Srinivasa Rangan, DIN 00030248, as a Whole-Time Director, effective from November 23, 2026, to November 22, 2027. His total annual compensation is proposed at Rs. 25,47,07,116, comprising fixed pay of Rs. 8,49,02,372 and variable pay up to Rs. 16,98,04,744. The second is a special resolution to re-appoint Dr. Harsh Kumar Bhanwala, DIN 06417704, as an Independent Director. Remote e-voting is facilitated by NSDL and will be open from December 10, 2026, at 10:00 A.M. IST to January 8, 2027, at 5:00 P.M. IST. The cut-off date for determining eligible voters is December 4, 2026. The resolutions are pending member approval.",
+      "material": false
+    },
+    {
+      "id": "758dad35dcbc612e",
+      "symbol": "BHARTIARTL",
+      "company": "Bharti Airtel Limited",
+      "source": "NSE",
+      "filed_at": "2026-12-09T16:07:07+05:30",
+      "exchange_category": "Action(s) taken or orders passed",
+      "subject": "Bharti Airtel Limited has informed the Exchange about Action(s) taken or orders passed",
+      "pdf_url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_09122026160631_BhartiAirtelReg30disclosure.pdf",
+      "category": "unclassified",
+      "secondary": [],
+      "tags": [],
+      "needs_llm": true,
+      "fetched_at": "2026-12-10T07:12:05+05:30",
+      "exchange_summary": "Bharti Airtel Limited received a notice from the Department of Telecommunications on December 8, 2026, imposing a penalty of Rs. 1,44,000 for alleged violation of subscriber verification norms. The penalty stems from a Customer Application Form Audit conducted for May, 2026. The company has opted not to contest the notice and will pay the penalty.",
+      "material": false
+    },
+    {
+      "id": "45e452a541a6816d",
+      "symbol": "HAL",
+      "company": "Hindustan Aeronautics Limited",
+      "source": "NSE",
+      "filed_at": "2026-12-09T15:32:45+05:30",
+      "exchange_category": "Bagging/Receiving of orders/contracts",
+      "subject": "Hindustan Aeronautics Limited has informed the Exchange about Bagging/Receiving of orders/contracts",
+      "pdf_url": "https://nsearchives.nseindia.in/corporate/HAL_09122026153234_Dornier_contract.pdf",
+      "category": "unclassified",
+      "secondary": [],
+      "tags": [],
+      "needs_llm": true,
+      "fetched_at": "2026-12-10T07:12:05+05:30",
+      "exchange_summary": "Hindustan Aeronautics Limited signed a contract with the Ministry of Defence on 9th December 2026. The agreement covers the procurement, installation, and integration of upgraded Electro Optical Infra-Red systems on 32 Indian Coast Guard Dornier aircraft. The total contract value is Rs 650 crore. This initiative falls under the Buy Indian category. The new digital system will replace the existing CoMPASS-III equipment. It aims to enhance operational capabilities for reconnaissance and surveillance in various weather conditions. The project is expected to generate between 30,000 and 35,000 man-hours of work. This filing was submitted to BSE and NSE in compliance with SEBI LODR Regulations.",
+      "material": false
+    },
+    {
+      "id": "e5388bcc0f4bdad4",
+      "symbol": "DIXON",
+      "company": "Dixon Technologies (India) Limited",
+      "source": "NSE",
+      "filed_at": "2026-12-09T11:36:26+05:30",
+      "exchange_category": "Analysts/Institutional Investor Meet/Con. Call Updates",
+      "subject": "Dixon Technologies (India) Limited has informed the Exchange about Analyst/Institutional Investor Meet Outcome",
+      "pdf_url": "https://nsearchives.nseindia.in/corporate/DIXON_09122026113454_InvestorMeetOutcome09122026.pdf",
+      "category": "investor_meetings",
+      "secondary": [],
+      "tags": [],
+      "needs_llm": false,
+      "fetched_at": "2026-12-10T07:12:05+05:30",
+      "exchange_summary": "Dixon Technologies held an in-person one-on-one meeting with C-Worldwide Asset Management on 08th December 2026 at 12:30 P.M. The company confirmed that no unpublished price sensitive information was shared during the session. No presentation was made at the meeting. This intimation is filed pursuant to Regulations 30 and 46 of the SEBI LODR Regulations, 2015.",
+      "material": false
+    },
     {
       "id": "6633660e53f83552",
       "symbol": "PERSISTENT",
@@ -38,7 +125,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": "Persistent Systems Limited reports the outcome of an investor session held on December 8, 2026. The company interacted in person with Guggenheim Securities LLC, D1 Capital Partners, and Viking Global Investors. Balyasny Asset Management, Avantyr Capital Partners, and Coatue Management LLC were scheduled but did not attend. During the session, the company reiterated information shared during the earnings call for the quarter ended September 30, 2026. No unpublished price-sensitive information was disclosed. The company references an analyst presentation and fact sheet for Q2 FY27 available via a provided web link.",
       "material": false
     },
@@ -55,7 +142,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": "Polycab India Limited has intimated a one-on-one meeting with Hillfort Capital on December 11, 2026. The meeting will be held in person in Mumbai. The company stated that the schedule is subject to change. During the meeting, only corporate and earnings presentations hosted on the company website and other publicly available information will be shared. This disclosure is made pursuant to Regulation 30 of the SEBI Listing Obligations and Disclosure Requirements Regulations, 2015. The notice was issued by Manita Carmen A. Gonsalves, Vice President-Legal and Company Secretary.",
       "material": false
     },
@@ -72,7 +159,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": "Infosys and TITAN Group announced a strategic collaboration on December 8, 2026, to drive AI-led digital transformation. Infosys will leverage its Topaz platform to embed AI and automation across TITAN’s manufacturing, supply chain, and enterprise functions. The partnership includes establishing a global digital capability hub to enhance productivity and service quality. TITAN aims to achieve overall efficiencies of €100 million through this initiative as part of its Forward 2029 strategy. The collaboration focuses on operational excellence, improved customer experience, and scalable business growth. TITAN is a leading international building materials company listed on Euronext exchanges and the NYSE. Infosys is a global leader in AI-first business consulting and technology services. The press release highlights the potential for Agentic AI innovation within the building materials industry.",
       "material": true
     },
@@ -92,7 +179,7 @@
         "routine"
       ],
       "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": "Dixon Technologies announced the completion of dispatching electronic Postal Ballot Notices to members as on 4th December 2026. The notice seeks shareholder approval for two special resolutions. The first resolution proposes the appointment of Ms. Aruna Jayanthi, DIN 00817860, as Non-Executive and Independent Director for five consecutive years. The second resolution proposes the appointment of Mr. Prithvi Vachani, DIN 08247706, as Executive Director for five consecutive years along with his remuneration. Remote e-voting commenced on 9th December 2026 and ends on 7th January 2027. The resolutions are pending vote and subject to shareholder approval. Results are awaited.",
       "material": false
     },
@@ -111,7 +198,7 @@
       ],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": "Larsen & Toubro Limited disclosed that its subsidiary L&T Energy Green Tech Limited and its wholly owned subsidiary Panipat Green Hydrogen Private Limited entered into a joint venture agreement with Torrent Power Limited on December 8, 2026. Torrent Power Limited will hold 49% equity in Panipat Green Hydrogen Private Limited by investing 129.72 crores. The joint venture aims to establish a 10 KTPA Green Hydrogen facility at Panipat, Haryana, under the SIGHT Scheme of the National Green Hydrogen Mission. Torrent Power Limited will leverage its expertise in renewable energy for the project. Upon closing, Panipat Green Hydrogen Private Limited will cease to be a wholly owned subsidiary of L&T Energy Green Tech Limited.",
       "material": true
     },
@@ -128,7 +215,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": true,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": "Larsen & Toubro Limited has won two significant orders for residential projects in the Mumbai Metropolitan Region. The first project is in Thane and includes eight residential towers with configurations of two basements plus ground floor and 39 to 41 floors. The scope covers design and construction of civil structures and waterproofing. The second project is in Mumbai’s eastern suburbs and features two towers of ground plus 47 floors each. L&T’s scope for this project includes civil and structural works. These orders strengthen the company's position in the residential construction segment. The announcement was issued on December 8, 2026.",
       "material": false
     },
@@ -145,7 +232,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": true,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": "HDFC Bank Limited discloses that Mr. Rakesh Singh, a member of the Senior Management, has tendered his resignation. The resignation will take effect from February 28, 2027, to pursue other interests. The bank states that the letter of resignation, as required under SEBI Listing Regulations, will be communicated within the prescribed timelines. The bank wishes Mr. Singh all the best for his future endeavors. This disclosure is made under Regulation 30 of the Securities and Exchange Board of India Listing Obligations and Disclosure Requirements Regulations, 2015. The notice was issued on December 7, 2026.",
       "material": true
     },
@@ -164,7 +251,7 @@
       ],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": "Bharti Airtel Limited announces that shareholders approved five special resolutions regarding the Employee Stock Option Scheme 2026 on December 5, 2026. The approved items include the scheme itself, its implementation through the Bharti Airtel Employees' Welfare Trust, extension to unlisted subsidiary employees, authorization for the Trust to acquire shares via secondary market acquisition, and provisioning of money by the Company to the Trust. Voting results indicate 100 percent approval for the first resolution. The second resolution received 99.71 percent approval. The third resolution received 99.71 percent approval. The fourth and fifth resolutions received 100 percent approval. The Scrutinizer's Report dated December 7, 2026, confirms these results. The scheme details are available on the Company's website.",
       "material": false
     },
@@ -183,7 +270,7 @@
       ],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": "Bajaj Finance Limited intimates that the Investor and Analyst Group Meet held on 7 December 2026 in Mumbai has been audio recorded. The presentation was shared with the Exchanges earlier on the same day. The audio recording is now available on the company website at https://www.aboutbajajfinserv.com/finance-investor-relations-quarterly-earnings-call. This notice is addressed to the Listing Departments of BSE Limited and National Stock Exchange of India Limited.",
       "material": false
     },
@@ -202,7 +289,7 @@
       ],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": "Dixon Technologies has issued a postal ballot notice seeking shareholder approval for two resolutions. The first resolution proposes the appointment of Ms. Aruna Jayanthi, DIN 00817860, as Non-Executive and Independent Director for a term of 5 consecutive years. The second resolution proposes the appointment of Mr. Prithvi Vachani, DIN 08247706, as Executive Director for a term of 5 consecutive years along with his remuneration. Voting is conducted via remote e-voting through KFin Technologies Limited. The e-voting period commences on 9th December 2026 at 09:00 A.M. IST and ends on 7th January 2027 at 05:00 P.M. IST. The cut-off date for determining voting rights is 4th December 2026. Results of the postal ballot, along with the Scrutinizer's Report, will be declared on or before 9th January 2027.",
       "material": false
     },
@@ -219,7 +306,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": "Dixon Technologies held meetings with Matthews Asia and Balyasny AM on 7th December 2026. The session with Matthews Asia occurred at 11:00 A.M. in person. The session with Balyasny AM took place at 2:00 P.M. virtually. Both meetings were one-on-one. The company confirmed that no unpublished price sensitive information was shared. No presentation was made during these meetings. This intimation is filed pursuant to Regulations 30 and 46 of the SEBI LODR Regulations, 2015.",
       "material": false
     },
@@ -236,7 +323,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": true,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": "Titan Company Limited has fully redeemed its Commercial Papers with a face value of 1500 crore rupees. The securities carry the ISIN code INE280A14666 and were originally issued on 8th October 2026. The company confirms that maturity proceeds have been paid to all holders on 7th December 2026. This intimation is filed in compliance with SEBI Operational Circular No. SEBI/HO/DDHS/P/CIR/2021/613 dated 10th August 2021. A copy of the notice is available on the company website at www.titancompany.in. The communication was signed by Dinesh Shetty, General Counsel and Company Secretary.",
       "material": false
     },
@@ -253,7 +340,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": true,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": "Bharti Airtel Limited has received an aggregate amount of INR 81.73 million towards the First and Final Call of INR 401.25 per share. Consequently, the Special Committee of Directors has approved the conversion of 191,481 partly paid-up equity shares into fully paid-up equity shares. These converted shares carry a face value of INR 5 each and will rank pari passu with existing fully paid-up shares. Trading on the National Stock Exchange of India Limited and BSE Limited under ISIN INE397D01024 is subject to completion of necessary formalities and receipt of requisite listing and trading approvals. Following this conversion, the company's paid-up equity share capital has increased to INR 31,204,052,752.50. This capital is divided into 6,240,695,962 fully paid-up equity shares of INR 5 each and 458,354 partly paid-up equity shares of INR 5 each. The company will issue a further reminder notice for the balance 458,354 partly paid-up shares in due course.",
       "material": false
     },
@@ -270,7 +357,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": "Titan Company Limited has disclosed the schedule for analyst and institutional investor meetings for December 2026. The company plans a one-on-one meeting with Hudson Bay Capital Management on 10-Dec-26. The event will take place physically from 10:30 a.m. to 11:30 a.m. This schedule is in addition to previously disclosed meetings. The company confirms that no price-sensitive information or forward-looking statements will be discussed during these interactions. The schedule is subject to change due to exigencies on the part of investors or the company. This disclosure is made pursuant to Regulation 30 of the SEBI Listing Obligations and Disclosure Requirements Regulations, 2015.",
       "material": false
     },
@@ -287,7 +374,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": "Polycab India Limited has intimated the exchange regarding investor meetings scheduled for December 10, 2026, with Citadel in Mumbai via virtual mode, and December 11, 2026, with Carlenian Capital. The company states that these meetings will be subject to changes. During these sessions, only corporate and earnings presentations hosted on the company website and other publicly available information will be shared. The disclosure is made pursuant to Regulation 30 of the SEBI Listing Obligations and Disclosure Requirements Regulations, 2015. The notice was issued by Manita Carmen A. Gonsalves, Vice President-Legal and Company Secretary, on December 07, 2026.",
       "material": false
     },
@@ -306,7 +393,7 @@
         "intimation"
       ],
       "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": "Trent Limited has intimated the schedule of an Analyst and Institutional Investors meeting. The meeting is scheduled for 18th December 2026. It will be a one-to-one meeting with Aditya Birla Capital. The schedule is subject to change due to exigencies on either side. The company confirmed that no unpublished price sensitive information will be shared during the meeting. This intimation is pursuant to Regulation 30 of the SEBI Listing Obligations and Disclosure Requirements Regulations, 2015. The notice was issued by Krupa Anandpara, Company Secretary of Trent Limited.",
       "material": false
     },
@@ -323,7 +410,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": true,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": "Bajaj Finance Limited submitted its investor and analyst group meet presentation to the BSE and NSE on 7 December 2026. Vice Chairman and Managing Director Rajeev Jain presented the Investor Day 2026 deck. The company reported a 19-year consolidated profit after tax CAGR of 46% and a net total income CAGR of 33%. For FY27, management revised customer franchise addition guidance to 18 to 20 million and AUM growth to 26 to 28 percent. Net interest margin moderation is projected at 15 to 20 basis points. Profitability is expected to grow over 30 percent with a return on equity of 20 to 21 percent post capital raise. Gross non-performing assets are targeted at 1.0 to 1.1 percent. The company highlighted progress in its FINAI transformation, citing 204 live agents and 100 percent business requirement documents generated by AI. Long-term strategy aims for AUM of 48 lakh crore by FY36.",
       "material": false
     },
@@ -340,7 +427,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": "Asian Paints Limited disclosed that the Regional Director sanctioned the Scheme of Amalgamation of Nova Surface-Care Centre Private Limited with Harind Chemicals and Pharmaceuticals Private Limited via an Order dated 4th December 2026. The certified copy was filed with the Registrar of Companies on 5th December 2026, making the Scheme effective from that date. Consequently, Nova has ceased to exist as a separate legal entity and is no longer a step-down subsidiary of Asian Paints. The amalgamation is an internal restructuring between these two subsidiary companies. It does not have any material impact on the consolidated financial position of the Company.",
       "material": true
     },
@@ -357,7 +444,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": "Polycab India Limited has intimated the BSE and NSE regarding scheduled meetings with institutional investors and analysts under Regulation 30 of the SEBI Listing Regulations. The company will hold a one-on-one virtual meeting with FACT Capital in Mumbai on December 11, 2026. An in-person meeting with Dolat Capital is also scheduled for the same date. A meeting with Sohum AMC is planned for December 15, 2026. The company stated that these meetings are subject to change. During these sessions, only corporate and earnings presentations hosted on the company website and other publicly available information will be shared. The intimation was issued by Manita Carmen A. Gonsalves, Vice President-Legal and Company Secretary, on December 05, 2026.",
       "material": false
     },
@@ -377,7 +464,7 @@
         "routine"
       ],
       "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": "Persistent Systems Limited submitted newspaper advertisements to the National Stock Exchange and BSE Limited on December 4, 2026. The filings confirm the publication of notices regarding the transfer of Equity Shares to the Investor Education and Protection Fund Account. The advertisements appeared in the Financial Express in English across all editions and in Loksatta in Marathi for the Pune edition. The submission complies with Regulation 30 read with Regulation 47 of the SEBI Listing Obligations and Disclosure Requirements Regulations, 2015. The company requests the exchanges to take the documents on record.",
       "material": false
     },
@@ -394,7 +481,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": "Dixon Technologies held a one-on-one meeting with DAM Capital on 04th December 2026 at 10:30 A.M. in person. The company confirmed that no unpublished price sensitive information was shared during the meeting. No presentation was made. This intimation is filed pursuant to Regulations 30 and 46 of the SEBI LODR Regulations, 2015.",
       "material": false
     },
@@ -411,7 +498,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": true,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": "Hindustan Aeronautics Ltd has notified changes in its Senior Management. Shri Santosh Kumar Nayak, General Manager Finance, and Shri K T Venkatesh, General Manager Finance, have been transferred effective 04.12.2026. The company filed this disclosure with BSE Limited and National Stock Exchange of India Ltd under Regulation 30 of the SEBI Listing Obligations and Disclosure Requirements Regulations, 2015. The filing was signed by Shailesh Bansal, Company Secretary and Compliance Officer.",
       "material": true
     },
@@ -430,7 +517,7 @@
         "routine"
       ],
       "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": "Persistent Systems Limited intends to purchase up to 50,000 equity shares through its ESOP Trust in the secondary market before December 31, 2026. This acquisition aims to meet upcoming vesting commitments under the PESOS 2014 and ESOP 2017 schemes. The purchases will be executed in multiple tranches starting the week of December 7, 2026, excluding periods when the trading window is closed. The plan complies with SEBI regulations and the company's code of conduct. Previously, the ESOP Trust acquired 142,447 shares between November 27, 2026, and December 4, 2026.",
       "material": false
     },
@@ -447,7 +534,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": "Suzlon Energy Limited has announced that its representatives will attend an Analysts and Investors Conference organized by Centrum Broking on 9th December 2026. The event will be conducted in virtual mode. The company confirmed that only the existing IR presentation, available on its website and stock exchange platforms, will be discussed. No unpublished price sensitive information will be shared during the meeting. This disclosure is made under Regulation 30 of the SEBI Listing Obligations and Disclosure Requirements Regulations, 2015. The notice was issued on 4th December 2026 by Geetanjali S.Vaidya, Company Secretary of Suzlon Energy Limited.",
       "material": false
     },
@@ -464,7 +551,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": "Persistent Systems Limited has intimated the National Stock Exchange and BSE regarding an investor and analyst session scheduled for Tuesday, December 8, 2026, at 2:00 PM IST. The meeting will be held in person with a group of investors including Guggenheim Securities LLC, D1 Capital Partners, Balyasny Asset Management, Avantyr Capital Partners, Viking Global Investors, and Coatue Management LLC. The company stated that it will reiterate information previously communicated during the earnings call held on Thursday, October 15, 2026, for the quarter ended September 30, 2026. No unpublished price-sensitive information will be shared during this session. The company referenced an analyst presentation and fact sheet for Q2 FY27 available via a provided web link. This intimation is filed pursuant to Regulation 30 of the SEBI Listing Obligations and Disclosure Requirements Regulations, 2015.",
       "material": false
     },
@@ -483,7 +570,7 @@
         "intimation"
       ],
       "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": "Trent Limited has intimated the schedule of an Analyst and Institutional Investors meeting to the National Stock Exchange and BSE Limited. The meeting is scheduled for 10th December 2026. It is a one-to-one meeting with Bajaj Mutual Fund. The company states that the schedule is subject to change due to exigencies on either side. Trent Limited confirms that no unpublished price sensitive information will be shared during the meeting. This intimation is provided pursuant to Regulation 30 of the SEBI Listing Obligations and Disclosure Requirements Regulations, 2015. The notice was issued on 3rd December 2026 by Krupa Anandpara, Company Secretary of Trent Limited.",
       "material": false
     },
@@ -500,7 +587,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": true,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": "Suzlon Energy Limited reports that the Office of the Commissioner Appeals, Central Excise and GST, Jaipur, has allowed an appeal against a penalty of Rs. 11.03 Lacs levied on Suzlon Global Services Limited by the Office of the Asst. Commissioner of Central GST Jaipur. The Commissioner Appeals issued an Order-In-Appeal dated 3rd December 2026, setting aside the Original Order of the Adjudicating Authority. The order holds that the penalty is not liable to be paid since the original demand is not sustainable on merit. This information is provided for the members and the public at large.",
       "material": false
     },
@@ -517,7 +604,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": true,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": "Titan Company Limited has fully redeemed its Commercial Papers with a face value of ₹ 1000 crore. The securities carry ISIN INE280A14633 and were originally issued on 4th September 2026. The company confirms that maturity proceeds have been paid to all holders on 3rd December 2026. This intimation is provided in compliance with SEBI Operational Circular No. SEBI/HO/DDHS/P/CIR/2021/613 dated 10th August 2021. A copy of the notice is available on the company website at www.titancompany.in. The communication was signed by Dinesh Shetty, General Counsel and Company Secretary.",
       "material": false
     },
@@ -536,7 +623,7 @@
         "routine"
       ],
       "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": "Bajaj Finance Limited has allotted 49,00,737 equity shares of face value Re. 1 to the Trustees of BFL Employee Welfare Trust under the Employee Stock Option Scheme, 2009. The Allotment Committee made this decision on 3 December 2026. The shares were allotted across six grant dates. The first grant was on 27 April 2021 at Rs. 473.66 per share, with 2,40,642 shares allotted. The second grant was on 26 April 2022 at Rs. 700.55 per share, with 6,59,216 shares allotted. The third grant was on 26 April 2023 at Rs. 607.53 per share, with 16,29,696 shares allotted. The fourth grant was on 25 April 2024 at Rs. 732.92 per share, with 9,50,534 shares allotted. The fifth grant was on 28 April 2025 at Rs. 911.2 per share, with 5,05,109 shares allotted. The sixth grant was on 28 April 2026 at Rs. 921.8 per share, with 9,15,540 shares allotted. The meeting commenced at 15:00 hrs and concluded at 15:15 hrs.",
       "material": false
     },
@@ -553,7 +640,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": true,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": "Bajaj Finance Limited allotted 1,15,600 Secured Redeemable Non-Convertible Debentures on 03 December 2026. The face value is Rs. 1 Lakh per debenture, aggregating to Rs. 1,156 crore. The instrument carries an interest rate of 8.70% per annum. The tenure is 3653 days, maturing on 03 December 2036. First coupon payment is due on 03 December 2027, with annual payments thereafter. The debentures are proposed to be listed on the Wholesale Debt Market Segment of BSE Limited. The ISIN is FRESH-ISSUE - INE296A07UJ2. Repayment is secured by a first pari-passu charge on book debts and loan receivables. The security cover shall not be less than 1.00 times the aggregate outstanding value of the debentures.",
       "material": false
     },
@@ -570,7 +657,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": true,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": "Bharti Airtel Limited received a notice from the Department of Telecommunications, Uttar Pradesh on December 2, 2026. The notice imposes a penalty of Rs. 1,01,000 for alleged violation of subscriber verification norms. The violation stems from a Customer Application Form Audit conducted for September 2026. The company has opted not to contest the penalty and will pay the amount. The maximum financial impact is limited to the penalty levied.",
       "material": false
     },
@@ -587,8 +674,8 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
-      "exchange_summary": "Larsen & Toubro Limited has scheduled an Analyst and Institutional Investors meet for 07th December 2026. The event is a physical visit to the L&T Kattupalli Shipyard and Modular Fabrication Facility in Kattupalli. The meeting is set for 02:00 PM. The company will present information consistent with materials already available on its or the exchanges' websites. This notice is filed pursuant to Regulation 30 of the SEBI Listing Obligations and Disclosure Requirements Regulations 2015. The communication was issued by Subramanian Narayan, Company Secretary and Compliance Officer, on December 2, 2026.",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
+      "exchange_summary": null,
       "material": false
     },
     {
@@ -607,8 +694,8 @@
         "routine"
       ],
       "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
-      "exchange_summary": "Sun Pharmaceutical Industries Limited published newspaper advertisements on 02 December 2026 in all editions of Financial Express and the Ahmedabad Edition of Financial Express. The advertisements contain information regarding the transfer of equity shares and unclaimed dividends to the Investor Education and Protection Fund Account. This action is pursuant to Section 124(6) of the Companies Act, 2013 read with the Investor Education and Protection Fund Authority Rules, 2016. Copies of the newspaper clippings are attached as Annexure-A and are available on the Company’s website at www.sunpharma.com. The intimation is filed under Regulation 30 of SEBI Listing Obligations and Disclosure Requirements Regulations, 2015.",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
+      "exchange_summary": null,
       "material": false
     },
     {
@@ -624,8 +711,8 @@
       "secondary": [],
       "tags": [],
       "needs_llm": true,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
-      "exchange_summary": "Persistent Systems Limited received an ESG Rating of 81 in the Leader category from NSE Sustainability Ratings and Analytics Ltd. The rating is voluntary and based on the company's disclosures for the fiscal year 2025-26 along with other publicly available information. The agency is registered with SEBI as a Category-I ESG Rating Provider. The company filed this information with the National Stock Exchange of India Limited and BSE Limited on December 2, 2026. The announcement was signed by Amit Atre, Company Secretary.",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
+      "exchange_summary": null,
       "material": false
     },
     {
@@ -641,8 +728,8 @@
       "secondary": [],
       "tags": [],
       "needs_llm": true,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
-      "exchange_summary": "Bajaj Finance Limited received final approval from India International Exchange and NSE IFSC Limited on 2 December 2026 for the establishment of a U.S.D. 5,000,000,000 Euro Medium Term Note Programme. The company may undertake drawdowns under this programme at its discretion and subject to market conditions. The offering circulars are available on the respective exchange websites.",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
+      "exchange_summary": null,
       "material": false
     },
     {
@@ -661,8 +748,8 @@
         "routine"
       ],
       "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
-      "exchange_summary": "Polycab India Limited published a notice on December 02, 2026, regarding the transfer of equity shares to the Investor Education and Protection Fund Account. Bajaj Housing Finance Limited issued demand notices under Section 13 of the SARFAESI Act for three borrowers. The first involves Keyur Mahendrabhai and Bhartiben Mahendrabhai with an outstanding amount of Rs. 45,73,262/- against a residential property in Ahmedabad. The second involves Bipinchandra Upadhyay and Nayanaben Bipinchandra Upadhyay with an outstanding amount of Rs. 2,50,954/- against a shop in Surendranagar. The third involves Abdulgani Shaledarebi and Parvej Abdulgani Darebi with an outstanding amount of Rs. 1,61,075/- against a property in Vansda. UGRO Capital Limited issued demand notices for Jay Mataji Provision Store and Vijaybhai Patel with an outstanding amount of Rs. 39,99,284/- against properties in Vadodara. Another notice was issued for Momai Roadlines and Pushprajsinh Jadeja with an outstanding amount of Rs. 26,31,019/- against a property in Morbi. Unity Small Finance Bank Limited took possession of a property from borrower Lalguru Tractor Garag.",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
+      "exchange_summary": null,
       "material": false
     },
     {
@@ -678,8 +765,8 @@
       "secondary": [],
       "tags": [],
       "needs_llm": true,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
-      "exchange_summary": "Larsen & Toubro Limited has secured a major order for Phase-II of Terminal 2 at Kempegowda International Airport in Bengaluru. The engineering, procurement and construction order was awarded by Bangalore International Airport Ltd. The project aims to enhance Terminal 2's passenger handling capacity to 45 million passengers per annum. L&T’s scope includes structural works, architectural finishes, electromechanical services, airport systems and associated apron infrastructure. This follows previous deliveries of Terminal 1 and Phase-I of Terminal 2. The order is classified as major, indicating a value between 5,000 to 10,000 crore rupees. Larsen & Toubro Limited filed this press release with the BSE and NSE on December 2, 2026.",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
+      "exchange_summary": null,
       "material": false
     },
     {
@@ -695,7 +782,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -712,7 +799,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -731,7 +818,7 @@
         "intimation"
       ],
       "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -748,7 +835,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": true,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -765,7 +852,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": true
     },
@@ -782,7 +869,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": true
     },
@@ -799,7 +886,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": true
     },
@@ -816,7 +903,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": true,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -835,7 +922,7 @@
         "routine"
       ],
       "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -852,7 +939,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": true,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -869,7 +956,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": true
     },
@@ -886,7 +973,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": true,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -905,7 +992,7 @@
         "routine"
       ],
       "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -922,7 +1009,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": true,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -939,7 +1026,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": true,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": true
     },
@@ -956,7 +1043,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": true,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -975,7 +1062,7 @@
         "intimation"
       ],
       "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -992,7 +1079,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": true
     },
@@ -1011,7 +1098,7 @@
         "routine"
       ],
       "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -1028,7 +1115,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -1045,7 +1132,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": true,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -1062,7 +1149,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": true,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -1081,7 +1168,7 @@
         "intimation"
       ],
       "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -1101,7 +1188,7 @@
         "routine"
       ],
       "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -1118,7 +1205,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": true,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -1135,7 +1222,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": true,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -1152,7 +1239,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -1169,7 +1256,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -1186,7 +1273,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -1203,7 +1290,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": true,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -1220,7 +1307,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": true,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -1237,7 +1324,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": true,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -1254,7 +1341,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -1273,7 +1360,7 @@
         "intimation"
       ],
       "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -1290,7 +1377,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -1309,7 +1396,7 @@
         "intimation"
       ],
       "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -1328,7 +1415,7 @@
         "intimation"
       ],
       "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -1345,7 +1432,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": true
     },
@@ -1362,7 +1449,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -1379,7 +1466,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -1396,7 +1483,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": true,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -1413,7 +1500,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": true
     },
@@ -1430,7 +1517,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": true,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -1447,7 +1534,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": true,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -1464,7 +1551,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": true,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -1481,7 +1568,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -1498,7 +1585,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": true,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -1517,7 +1604,7 @@
       ],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": true
     },
@@ -1534,7 +1621,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": true,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -1551,7 +1638,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -1568,7 +1655,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": true
     },
@@ -1585,7 +1672,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -1602,7 +1689,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -1619,7 +1706,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": true
     },
@@ -1636,7 +1723,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": true,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -1653,7 +1740,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": true,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -1670,7 +1757,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": true,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -1687,7 +1774,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": true,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -1704,7 +1791,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": true
     },
@@ -1724,7 +1811,7 @@
         "routine"
       ],
       "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -1743,7 +1830,7 @@
       ],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -1762,7 +1849,7 @@
         "intimation"
       ],
       "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -1779,7 +1866,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -1796,7 +1883,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -1813,7 +1900,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -1830,7 +1917,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -1847,7 +1934,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": true
     },
@@ -1864,7 +1951,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -1881,7 +1968,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": true
     },
@@ -1898,7 +1985,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": true
     },
@@ -1915,7 +2002,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": true,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -1932,7 +2019,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": true,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -1949,7 +2036,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -1969,7 +2056,7 @@
         "routine"
       ],
       "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -1986,7 +2073,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": true,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -2003,7 +2090,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": true,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -2020,7 +2107,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -2039,7 +2126,7 @@
         "routine"
       ],
       "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -2056,7 +2143,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": true,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -2075,7 +2162,7 @@
         "intimation"
       ],
       "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -2094,7 +2181,7 @@
         "routine"
       ],
       "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -2111,7 +2198,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": true
     },
@@ -2128,7 +2215,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": true
     },
@@ -2145,7 +2232,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": true
     },
@@ -2162,7 +2249,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -2179,7 +2266,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": true,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -2196,7 +2283,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -2213,7 +2300,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -2230,7 +2317,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": true
     },
@@ -2247,7 +2334,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -2267,7 +2354,7 @@
         "routine"
       ],
       "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -2284,7 +2371,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -2301,7 +2388,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": true
     },
@@ -2320,7 +2407,7 @@
         "routine"
       ],
       "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -2337,7 +2424,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": true,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": true
     },
@@ -2354,7 +2441,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": true,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -2371,7 +2458,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -2388,7 +2475,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": true,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -2407,7 +2494,7 @@
       ],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -2426,7 +2513,7 @@
         "top_role"
       ],
       "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": true
     },
@@ -2445,7 +2532,7 @@
         "intimation"
       ],
       "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -2462,7 +2549,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -2479,7 +2566,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": true
     },
@@ -2496,7 +2583,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -2513,7 +2600,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": true,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -2530,7 +2617,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -2547,7 +2634,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": true
     },
@@ -2564,7 +2651,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": true
     },
@@ -2583,7 +2670,7 @@
       ],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -2600,7 +2687,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": true
     },
@@ -2617,7 +2704,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": true,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -2634,96 +2721,9 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
+      "fetched_at": "2026-12-10T07:12:05+05:30",
       "exchange_summary": null,
       "material": true
-    },
-    {
-      "id": "32dccff49062e2ac",
-      "symbol": "ASIANPAINT",
-      "company": "Asian Paints Limited",
-      "source": "NSE",
-      "filed_at": "2026-11-09T18:11:20+05:30",
-      "exchange_category": "Analysts/Institutional Investor Meet/Con. Call Updates",
-      "subject": "The Company will be participating in the analyst/institutional investor conferences/meetings on 18th and 19th November 2026 as per enclosed schedule.",
-      "pdf_url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_09112026175712_SEINTIMATIONANALYSTMEETSNOV2026.pdf",
-      "category": "investor_meetings",
-      "secondary": [],
-      "tags": [],
-      "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
-      "exchange_summary": null,
-      "material": false
-    },
-    {
-      "id": "0e9ab7d762fb2bea",
-      "symbol": "TITAN",
-      "company": "Titan Company Limited",
-      "source": "NSE",
-      "filed_at": "2026-11-09T15:06:51+05:30",
-      "exchange_category": "General Updates",
-      "subject": "Titan Company Limited has informed the Exchange about Redemption of Commercial Paper",
-      "pdf_url": "https://nsearchives.nseindia.in/corporate/TITAN_09112026150627_SECPRedemption09112026.pdf",
-      "category": "unclassified",
-      "secondary": [],
-      "tags": [],
-      "needs_llm": true,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
-      "exchange_summary": null,
-      "material": false
-    },
-    {
-      "id": "8cdd6c8278fdae20",
-      "symbol": "TITAN",
-      "company": "Titan Company Limited",
-      "source": "NSE",
-      "filed_at": "2026-11-09T14:58:25+05:30",
-      "exchange_category": "Analysts/Institutional Investor Meet/Con. Call Updates",
-      "subject": "Titan Company Limited has informed the Exchange about Schedule of meet",
-      "pdf_url": "https://nsearchives.nseindia.in/corporate/TITAN_09112026145809_SEintimation_9_Nov_26.pdf",
-      "category": "investor_meetings",
-      "secondary": [],
-      "tags": [],
-      "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
-      "exchange_summary": null,
-      "material": false
-    },
-    {
-      "id": "0035bd617f6f6df8",
-      "symbol": "TRENT",
-      "company": "Trent Limited",
-      "source": "NSE",
-      "filed_at": "2026-11-09T13:00:58+05:30",
-      "exchange_category": "Analysts/Institutional Investor Meet/Con. Call Updates",
-      "subject": "Trent Limited has informed the Exchange about intimation of schedule of Analyst / Institutional Investors Meetings",
-      "pdf_url": "https://nsearchives.nseindia.in/corporate/TRENT_09112026125235_Investor_Analyst_Meeting_09112026.pdf",
-      "category": "investor_meetings",
-      "secondary": [],
-      "tags": [
-        "intimation"
-      ],
-      "needs_llm": false,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
-      "exchange_summary": null,
-      "material": false
-    },
-    {
-      "id": "111cb1fabf3abb05",
-      "symbol": "LT",
-      "company": "Larsen & Toubro Limited",
-      "source": "NSE",
-      "filed_at": "2026-11-09T10:37:33+05:30",
-      "exchange_category": "Bagging/Receiving of orders/contracts",
-      "subject": "Larsen & Toubro Limited has informed the Exchange about Bagging/Receiving of orders/contracts",
-      "pdf_url": "https://nsearchives.nseindia.in/corporate/PAM_09112026103717_PressRelease09112026.pdf",
-      "category": "unclassified",
-      "secondary": [],
-      "tags": [],
-      "needs_llm": true,
-      "fetched_at": "2026-12-09T04:06:05+05:30",
-      "exchange_summary": null,
-      "material": false
     }
   ],
   "errors": []

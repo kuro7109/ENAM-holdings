@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-09T04:06:03+05:30",
-  "as_of": "2026-12-07",
+  "generated_at": "2026-12-10T07:12:02+05:30",
+  "as_of": "2026-12-08",
   "thresholds": {
     "global": {
       "price_move_pct": 4.0,
@@ -20,6 +20,44 @@
     }
   },
   "alerts": [
+    {
+      "symbol": "INFY",
+      "date": "2026-12-08",
+      "close": 1228.9,
+      "pct_change": 0.57,
+      "vol_ratio": 2.08,
+      "sigma": 0.26,
+      "triggers": [
+        {
+          "type": "volume_spike",
+          "value": 2.08,
+          "threshold": 2.0
+        }
+      ],
+      "severity": "medium",
+      "headline": "+0.6% on the day, 2.1x its 20-day avg volume",
+      "name": "Infosys",
+      "sector": "IT Services"
+    },
+    {
+      "symbol": "POLYCAB",
+      "date": "2026-12-08",
+      "close": 7648.0,
+      "pct_change": 4.64,
+      "vol_ratio": 1.22,
+      "sigma": 2.79,
+      "triggers": [
+        {
+          "type": "price_move",
+          "value": 4.64,
+          "threshold": 4.0
+        }
+      ],
+      "severity": "medium",
+      "headline": "+4.6% on the day, a 2.8σ move for this stock",
+      "name": "Polycab India",
+      "sector": "Cables & Wires"
+    },
     {
       "symbol": "DIXON",
       "date": "2026-12-07",
@@ -586,44 +624,6 @@
       "headline": "+3.1% on the day, 2.0x its 20-day avg volume, a 2.9σ move for this stock",
       "name": "Sun Pharma",
       "sector": "Pharma"
-    },
-    {
-      "symbol": "SUNPHARMA",
-      "date": "2026-11-04",
-      "close": 1773.4,
-      "pct_change": 0.2,
-      "vol_ratio": 2.8,
-      "sigma": 0.19,
-      "triggers": [
-        {
-          "type": "volume_spike",
-          "value": 2.8,
-          "threshold": 2.0
-        }
-      ],
-      "severity": "medium",
-      "headline": "+0.2% on the day, 2.8x its 20-day avg volume",
-      "name": "Sun Pharma",
-      "sector": "Pharma"
-    },
-    {
-      "symbol": "TITAN",
-      "date": "2026-11-04",
-      "close": 4754.4,
-      "pct_change": 4.22,
-      "vol_ratio": 1.65,
-      "sigma": 3.38,
-      "triggers": [
-        {
-          "type": "price_move",
-          "value": 4.22,
-          "threshold": 4.0
-        }
-      ],
-      "severity": "medium",
-      "headline": "+4.2% on the day, a 3.4σ move for this stock",
-      "name": "Titan Company",
-      "sector": "Consumer"
     }
   ]
 }
