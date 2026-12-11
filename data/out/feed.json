@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-10T07:12:28+05:30",
+ "generated_at": "2026-12-11T10:09:38+05:30",
  "window": {
-  "from": "2026-11-10",
-  "to": "2026-12-10",
+  "from": "2026-11-11",
+  "to": "2026-12-11",
   "days": 30
  },
  "weights": {
@@ -29,11 +29,73 @@
   "worth": 40
  },
  "counts": {
-  "top": 9,
-  "routine": 118,
+  "routine": 120,
+  "top": 7,
   "worth": 16
  },
  "items": [
+  {
+   "id": "26f8e8fa4aad176a",
+   "symbol": "TITAN",
+   "name": "Titan Company",
+   "sector": "Consumer",
+   "filed_at": "2026-12-11T00:00:07+05:30",
+   "source": "NSE",
+   "category": "unclassified",
+   "tags": [],
+   "title": "Titan Company Limited has informed the Exchange about Redemption of Commercial Paper",
+   "exchange_category": "General Updates",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/TITAN_10122026235956_SECPRedemption10122026.pdf",
+   "summary": "Fully redeemed its Commercial Papers totaling Rs.",
+   "score": 5.0,
+   "tier": "routine",
+   "why": [],
+   "enriched": null,
+   "related": []
+  },
+  {
+   "id": "9c01622c31e34b5b",
+   "symbol": "ASIANPAINT",
+   "name": "Asian Paints",
+   "sector": "Paints",
+   "filed_at": "2026-12-10T14:03:05+05:30",
+   "source": "NSE",
+   "category": "unclassified",
+   "tags": [
+    "routine"
+   ],
+   "title": "Find enclosed the communication pertaining to the ESG rating received by the Company from CFC Finlease Private Limited.",
+   "exchange_category": "General Updates",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_10122026140244_ESG_Rating_CFC_Finlease_Signed.pdf",
+   "summary": "Been assigned an Environmental, Social and Governance rating of 75 by CFC Finlease Private Limited.",
+   "score": 1.0,
+   "tier": "routine",
+   "why": [],
+   "enriched": null,
+   "related": []
+  },
+  {
+   "id": "f6a9009dad92037f",
+   "symbol": "HDFCBANK",
+   "name": "HDFC Bank",
+   "sector": "Private Bank",
+   "filed_at": "2026-12-10T12:10:10+05:30",
+   "source": "NSE",
+   "category": "unclassified",
+   "tags": [
+    "newspaper_ad",
+    "routine"
+   ],
+   "title": "HDFC Bank Limited has informed the Exchange about Copy of Newspaper Publication",
+   "exchange_category": "Copy of Newspaper Publication",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_10122026120952_SE_Intimation-_PB_advertisement.pdf",
+   "summary": "Published a newspaper advertisement confirming the dispatch of the Postal Ballot Notice dated November 25, 2026.",
+   "score": 1.0,
+   "tier": "routine",
+   "why": [],
+   "enriched": null,
+   "related": []
+  },
   {
    "id": "a0e7b287ce0c3664",
    "symbol": "LT",
@@ -123,11 +185,21 @@
    "exchange_category": "Analysts/Institutional Investor Meet/Con. Call Updates",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/DIXON_09122026113454_InvestorMeetOutcome09122026.pdf",
    "summary": "Dixon Technologies held an in-person one-on-one meeting with C-Worldwide Asset Management on 08th December 2026 at 12:30 P.M.",
-   "score": 8.0,
+   "score": 28.0,
    "tier": "routine",
-   "why": [],
+   "why": [
+    "Stock moved on it"
+   ],
    "enriched": null,
-   "related": []
+   "related": [],
+   "alert": {
+    "date": "2026-12-09",
+    "pct_change": -5.64,
+    "vol_ratio": 2.38,
+    "sigma": -2.2,
+    "headline": "-5.6% on the day, 2.4x its 20-day avg volume, a 2.2σ move for this stock",
+    "severity": "high"
+   }
   },
   {
    "id": "6633660e53f83552",
@@ -212,11 +284,21 @@
    "exchange_category": "Copy of Newspaper Publication",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/DIXON_08122026145809_PostalBallotNewspaperAdvertisement08122026.pdf",
    "summary": "Dixon Technologies announced the completion of dispatching electronic Postal Ballot Notices to members as on 4th December 2026.",
-   "score": 1.0,
+   "score": 21.0,
    "tier": "routine",
-   "why": [],
+   "why": [
+    "Stock moved on it"
+   ],
    "enriched": null,
-   "related": []
+   "related": [],
+   "alert": {
+    "date": "2026-12-09",
+    "pct_change": -5.64,
+    "vol_ratio": 2.38,
+    "sigma": -2.2,
+    "headline": "-5.6% on the day, 2.4x its 20-day avg volume, a 2.2σ move for this stock",
+    "severity": "high"
+   }
   },
   {
    "id": "116af96cb1016bac",
@@ -326,11 +408,21 @@
    "exchange_category": "Shareholders meeting",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/DIXON_07122026222328_Initmation_of_Postal_Ballot.pdf",
    "summary": "Dixon Technologies has issued a postal ballot notice seeking shareholder approval for two resolutions.",
-   "score": 8.0,
+   "score": 28.0,
    "tier": "routine",
-   "why": [],
+   "why": [
+    "Stock moved on it"
+   ],
    "enriched": null,
-   "related": []
+   "related": [],
+   "alert": {
+    "date": "2026-12-09",
+    "pct_change": -5.64,
+    "vol_ratio": 2.38,
+    "sigma": -2.2,
+    "headline": "-5.6% on the day, 2.4x its 20-day avg volume, a 2.2σ move for this stock",
+    "severity": "high"
+   }
   },
   {
    "id": "cc9c039ac1a2d06f",
@@ -345,11 +437,21 @@
    "exchange_category": "Analysts/Institutional Investor Meet/Con. Call Updates",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/DIXON_07122026190050_InvestorMeetOutcome07122026.pdf",
    "summary": "Dixon Technologies held meetings with Matthews Asia and Balyasny AM on 7th December 2026.",
-   "score": 8.0,
+   "score": 28.0,
    "tier": "routine",
-   "why": [],
+   "why": [
+    "Stock moved on it"
+   ],
    "enriched": null,
-   "related": []
+   "related": [],
+   "alert": {
+    "date": "2026-12-09",
+    "pct_change": -5.64,
+    "vol_ratio": 2.38,
+    "sigma": -2.2,
+    "headline": "-5.6% on the day, 2.4x its 20-day avg volume, a 2.2σ move for this stock",
+    "severity": "high"
+   }
   },
   {
    "id": "75ba618f02533ed7",
@@ -540,7 +642,7 @@
    "title": "Persistent Systems Limited has informed the Exchange about Copy of Newspaper Publication",
    "exchange_category": "Copy of Newspaper Publication",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/PERSISTENTUSER1_04122026195716_PSLNewspaperPublicationIEPFsd.pdf",
-   "summary": "Submitted newspaper advertisements to the National Stock Exchange and BSE Limited on December 4, 2026.",
+   "summary": null,
    "score": 1.0,
    "tier": "routine",
    "why": [],
@@ -566,7 +668,7 @@
    "title": "Dixon Technologies (India) Limited has informed the Exchange about Analyst/Institutional Investor Meet Outcome",
    "exchange_category": "Analysts/Institutional Investor Meet/Con. Call Updates",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/DIXON_04122026180903_InvestorMeetOutcome04122026.pdf",
-   "summary": "Dixon Technologies held a one-on-one meeting with DAM Capital on 04th December 2026 at 10:30 A.M.",
+   "summary": null,
    "score": 28.0,
    "tier": "routine",
    "why": [
@@ -595,7 +697,7 @@
    "title": "Hindustan Aeronautics Limited has informed the Exchange about change in Management",
    "exchange_category": "Change in Management",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/HAL_04122026172142_changeinmngt_04122026.pdf",
-   "summary": "Notified changes in its Senior Management.",
+   "summary": null,
    "score": 55.0,
    "tier": "worth",
    "why": [],
@@ -614,7 +716,7 @@
    "title": "Suzlon Energy Limited has informed the Exchange about Schedule of meet",
    "exchange_category": "Analysts/Institutional Investor Meet/Con. Call Updates",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/SUZLON1_04122026143821_Suzlon04122026.pdf",
-   "summary": "Announced that its representatives will attend an Analysts and Investors Conference organized by Centrum Broking on 9th December 2026.",
+   "summary": null,
    "score": 8.0,
    "tier": "routine",
    "why": [],
@@ -633,7 +735,7 @@
    "title": "Persistent Systems Limited has informed the Exchange about Schedule of meet",
    "exchange_category": "Analysts/Institutional Investor Meet/Con. Call Updates",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/PERSISTENTUSER1_03122026175503_PSLIntimationofInvestorSessionsDecember32026sd.pdf",
-   "summary": "Intimated the National Stock Exchange and BSE regarding an investor and analyst session scheduled for Tuesday, December 8, 2026, at 2:00 PM IST.",
+   "summary": null,
    "score": 8.0,
    "tier": "routine",
    "why": [],
@@ -654,7 +756,7 @@
    "title": "Trent Limited has informed the Exchange about Intimation of schedule of Analyst / Institutional Investors Meeting",
    "exchange_category": "Analysts/Institutional Investor Meet/Con. Call Updates",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/TRENT_03122026174223_InvestorAnalystMeeting03122026.pdf",
-   "summary": "Intimated the schedule of an Analyst and Institutional Investors meeting to the National Stock Exchange and BSE Limited.",
+   "summary": null,
    "score": 1.6,
    "tier": "routine",
    "why": [],
@@ -673,7 +775,7 @@
    "title": "Suzlon Energy Limited has informed the Exchange about General Updates",
    "exchange_category": "General Updates",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/SUZLON1_03122026170824_Suzlon03122026.pdf",
-   "summary": "Reports that the Office of the Commissioner Appeals, Central Excise and GST, Jaipur, has allowed an appeal against a penalty of Rs.",
+   "summary": null,
    "score": 5.0,
    "tier": "routine",
    "why": [],
@@ -692,7 +794,7 @@
    "title": "Titan Company Limited has informed the Exchange about Redemption of Commercial Paper",
    "exchange_category": "General Updates",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/TITAN_03122026165929_SECPRedemption03122026.pdf",
-   "summary": "Fully redeemed its Commercial Papers with a face value of ₹ 1000 crore.",
+   "summary": null,
    "score": 5.0,
    "tier": "routine",
    "why": [],
@@ -713,7 +815,7 @@
    "title": "Bajaj Finance Limited has informed the Exchange regarding Allotment of 49,00,737 Shares under Employee Stock Option Scheme, 2009",
    "exchange_category": "ESOP/ESOS/ESPS",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_03122026152300_SE_Allotment_of_ESOPs.pdf",
-   "summary": "Allotted 49,00,737 equity shares of face value Re.",
+   "summary": null,
    "score": 1.0,
    "tier": "routine",
    "why": [],
@@ -739,7 +841,7 @@
    "title": "Bharti Airtel Limited has informed the Exchange about Action(s) taken or orders passed",
    "exchange_category": "Action(s) taken or orders passed",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_03122026120444_BhartiAirtelReg30disclosure.pdf",
-   "summary": "Received a notice from the Department of Telecommunications, Uttar Pradesh on December 2, 2026.",
+   "summary": null,
    "score": 5.0,
    "tier": "routine",
    "why": [],
@@ -3123,63 +3225,6 @@
    "tier": "routine",
    "why": [],
    "enriched": null,
-   "related": []
-  },
-  {
-   "id": "28d9a610549c7fe1",
-   "symbol": "BAJFINANCE",
-   "name": "Bajaj Finance",
-   "sector": "NBFC",
-   "filed_at": "2026-11-10T12:58:49+05:30",
-   "source": "NSE",
-   "category": "fund_raise",
-   "tags": [],
-   "title": "Bajaj Finance Limited has informed the Exchange regarding allotment of 5,74,25,740 securities pursuant to Preferential Issue at its meeting held on November 10, 2026",
-   "exchange_category": "Allotment of Securities",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_10112026125828_BFL_Reg_30__Allotment_of_warrants_Final_1.pdf",
-   "summary": "Bajaj Finance approved preferential allotment of 5,742,5740 warrants at Rs.1,010 each on 10 Nov 2026.",
-   "score": 70.0,
-   "tier": "top",
-   "why": [],
-   "enriched": "ok",
-   "related": []
-  },
-  {
-   "id": "76dd0706b3c5d608",
-   "symbol": "BAJFINANCE",
-   "name": "Bajaj Finance",
-   "sector": "NBFC",
-   "filed_at": "2026-11-10T12:15:58+05:30",
-   "source": "NSE",
-   "category": "unclassified",
-   "tags": [],
-   "title": "Bajaj Finance Limited has informed the Exchange regarding Outcome of PI 2026 - Special Committee Meeting held on November 10, 2026.",
-   "exchange_category": "Committee Meeting Updates",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_10112026121523_BFL_Reg_30_Outcome_PricingofPIpostVRFinal.pdf",
-   "summary": "Bajaj Finance approved 5,74,25,740 warrants to promoter at Rs.1,010 each, totaling Rs.57,99,99,97,400 on 10 Nov 2026.",
-   "score": 5.0,
-   "tier": "routine",
-   "why": [],
-   "enriched": "ok",
-   "related": []
-  },
-  {
-   "id": "e2209e8b8aec35dd",
-   "symbol": "MARUTI",
-   "name": "Maruti Suzuki",
-   "sector": "Auto",
-   "filed_at": "2026-11-10T11:56:00+05:30",
-   "source": "NSE",
-   "category": "results",
-   "tags": [],
-   "title": "Maruti Suzuki India Limited has informed the Exchange about Reference to the Financial Results issued by Suzuki Motor Corporation",
-   "exchange_category": "General Updates",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/MARUTIASHISH_10112026115416_STxIntimation_SMCResults_FirstHalfYr_10Nov2026.pdf",
-   "summary": null,
-   "score": 80.0,
-   "tier": "top",
-   "why": [],
-   "enriched": "failed",
    "related": []
   }
  ]

@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T07:12:02+05:30",
-  "as_of": "2026-12-08",
+  "generated_at": "2026-12-11T10:09:15+05:30",
+  "as_of": "2026-12-10",
   "thresholds": {
     "global": {
       "price_move_pct": 4.0,
@@ -20,6 +20,30 @@
     }
   },
   "alerts": [
+    {
+      "symbol": "DIXON",
+      "date": "2026-12-09",
+      "close": 12895.0,
+      "pct_change": -5.64,
+      "vol_ratio": 2.38,
+      "sigma": -2.2,
+      "triggers": [
+        {
+          "type": "price_move",
+          "value": -5.64,
+          "threshold": 4.0
+        },
+        {
+          "type": "volume_spike",
+          "value": 2.38,
+          "threshold": 2.0
+        }
+      ],
+      "severity": "high",
+      "headline": "-5.6% on the day, 2.4x its 20-day avg volume, a 2.2σ move for this stock",
+      "name": "Dixon Technologies",
+      "sector": "Electronics Mfg"
+    },
     {
       "symbol": "INFY",
       "date": "2026-12-08",
@@ -495,135 +519,6 @@
       "headline": "+3.4% on the day, 5.6x its 20-day avg volume, a 2.6σ move for this stock",
       "name": "Titan Company",
       "sector": "Consumer"
-    },
-    {
-      "symbol": "HDFCBANK",
-      "date": "2026-11-06",
-      "close": 788.25,
-      "pct_change": 3.72,
-      "vol_ratio": 2.31,
-      "sigma": 2.68,
-      "triggers": [
-        {
-          "type": "volume_spike",
-          "value": 2.31,
-          "threshold": 2.0
-        }
-      ],
-      "severity": "medium",
-      "headline": "+3.7% on the day, 2.3x its 20-day avg volume, a 2.7σ move for this stock",
-      "name": "HDFC Bank",
-      "sector": "Private Bank"
-    },
-    {
-      "symbol": "MARUTI",
-      "date": "2026-11-05",
-      "close": 12652.0,
-      "pct_change": 5.48,
-      "vol_ratio": 2.59,
-      "sigma": 3.99,
-      "triggers": [
-        {
-          "type": "price_move",
-          "value": 5.48,
-          "threshold": 4.0
-        },
-        {
-          "type": "volume_spike",
-          "value": 2.59,
-          "threshold": 2.0
-        }
-      ],
-      "severity": "high",
-      "headline": "+5.5% on the day, 2.6x its 20-day avg volume, a 4.0σ move for this stock",
-      "name": "Maruti Suzuki",
-      "sector": "Auto"
-    },
-    {
-      "symbol": "ASIANPAINT",
-      "date": "2026-11-05",
-      "close": 2523.8,
-      "pct_change": 4.36,
-      "vol_ratio": 2.68,
-      "sigma": 3.26,
-      "triggers": [
-        {
-          "type": "price_move",
-          "value": 4.36,
-          "threshold": 4.0
-        },
-        {
-          "type": "volume_spike",
-          "value": 2.68,
-          "threshold": 2.0
-        }
-      ],
-      "severity": "high",
-      "headline": "+4.4% on the day, 2.7x its 20-day avg volume, a 3.3σ move for this stock",
-      "name": "Asian Paints",
-      "sector": "Paints"
-    },
-    {
-      "symbol": "BAJFINANCE",
-      "date": "2026-11-05",
-      "close": 1070.0,
-      "pct_change": 7.65,
-      "vol_ratio": 3.45,
-      "sigma": 4.63,
-      "triggers": [
-        {
-          "type": "price_move",
-          "value": 7.65,
-          "threshold": 4.0
-        },
-        {
-          "type": "volume_spike",
-          "value": 3.45,
-          "threshold": 2.0
-        }
-      ],
-      "severity": "high",
-      "headline": "+7.6% on the day, 3.5x its 20-day avg volume, a 4.6σ move for this stock",
-      "name": "Bajaj Finance",
-      "sector": "NBFC"
-    },
-    {
-      "symbol": "HDFCBANK",
-      "date": "2026-11-05",
-      "close": 760.0,
-      "pct_change": 3.16,
-      "vol_ratio": 2.17,
-      "sigma": 2.38,
-      "triggers": [
-        {
-          "type": "volume_spike",
-          "value": 2.17,
-          "threshold": 2.0
-        }
-      ],
-      "severity": "medium",
-      "headline": "+3.2% on the day, 2.2x its 20-day avg volume, a 2.4σ move for this stock",
-      "name": "HDFC Bank",
-      "sector": "Private Bank"
-    },
-    {
-      "symbol": "SUNPHARMA",
-      "date": "2026-11-05",
-      "close": 1829.0,
-      "pct_change": 3.14,
-      "vol_ratio": 2.03,
-      "sigma": 2.94,
-      "triggers": [
-        {
-          "type": "volume_spike",
-          "value": 2.03,
-          "threshold": 2.0
-        }
-      ],
-      "severity": "medium",
-      "headline": "+3.1% on the day, 2.0x its 20-day avg volume, a 2.9σ move for this stock",
-      "name": "Sun Pharma",
-      "sector": "Pharma"
     }
   ]
 }
