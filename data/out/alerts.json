@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T10:09:15+05:30",
+  "generated_at": "2026-12-12T09:58:24+05:30",
   "as_of": "2026-12-10",
   "thresholds": {
     "global": {
@@ -500,25 +500,6 @@
       "headline": "+3.8% on the day, 2.0x its 20-day avg volume, a 2.5σ move for this stock",
       "name": "IRFC",
       "sector": "PSU Finance"
-    },
-    {
-      "symbol": "TITAN",
-      "date": "2026-11-06",
-      "close": 5000.0,
-      "pct_change": 3.42,
-      "vol_ratio": 5.55,
-      "sigma": 2.59,
-      "triggers": [
-        {
-          "type": "volume_spike",
-          "value": 5.55,
-          "threshold": 2.0
-        }
-      ],
-      "severity": "high",
-      "headline": "+3.4% on the day, 5.6x its 20-day avg volume, a 2.6σ move for this stock",
-      "name": "Titan Company",
-      "sector": "Consumer"
     }
   ]
 }
