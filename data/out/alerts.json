@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T09:58:24+05:30",
-  "as_of": "2026-12-10",
+  "generated_at": "2026-12-15T14:24:01+05:30",
+  "as_of": "2026-12-14",
   "thresholds": {
     "global": {
       "price_move_pct": 4.0,
@@ -20,6 +20,25 @@
     }
   },
   "alerts": [
+    {
+      "symbol": "SUNPHARMA",
+      "date": "2026-12-14",
+      "close": 1991.0,
+      "pct_change": 3.32,
+      "vol_ratio": 2.61,
+      "sigma": 2.6,
+      "triggers": [
+        {
+          "type": "volume_spike",
+          "value": 2.61,
+          "threshold": 2.0
+        }
+      ],
+      "severity": "medium",
+      "headline": "+3.3% on the day, 2.6x its 20-day avg volume, a 2.6σ move for this stock",
+      "name": "Sun Pharma",
+      "sector": "Pharma"
+    },
     {
       "symbol": "DIXON",
       "date": "2026-12-09",
@@ -462,44 +481,6 @@
       "headline": "-2.1% on the day, 3.3x its 20-day avg volume",
       "name": "Hindustan Aeronautics",
       "sector": "Defence"
-    },
-    {
-      "symbol": "IRFC",
-      "date": "2026-11-11",
-      "close": 86.7,
-      "pct_change": 3.83,
-      "vol_ratio": 7.43,
-      "sigma": 2.41,
-      "triggers": [
-        {
-          "type": "volume_spike",
-          "value": 7.43,
-          "threshold": 2.0
-        }
-      ],
-      "severity": "high",
-      "headline": "+3.8% on the day, 7.4x its 20-day avg volume, a 2.4σ move for this stock",
-      "name": "IRFC",
-      "sector": "PSU Finance"
-    },
-    {
-      "symbol": "IRFC",
-      "date": "2026-11-09",
-      "close": 83.5,
-      "pct_change": 3.82,
-      "vol_ratio": 2.04,
-      "sigma": 2.53,
-      "triggers": [
-        {
-          "type": "volume_spike",
-          "value": 2.04,
-          "threshold": 2.0
-        }
-      ],
-      "severity": "medium",
-      "headline": "+3.8% on the day, 2.0x its 20-day avg volume, a 2.5σ move for this stock",
-      "name": "IRFC",
-      "sector": "PSU Finance"
     }
   ]
 }
