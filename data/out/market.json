@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T10:41:18+05:30",
+  "generated_at": "2026-12-17T01:54:32+05:30",
   "as_of": "2026-12-15",
   "stocks": [
     {
@@ -372,16 +372,15 @@
     },
     {
       "symbol": "ASIANPAINT",
-      "date": "2026-12-14",
-      "close": 2628.7,
-      "pct_change": 0.46,
-      "vol_ratio": 1.0,
-      "sigma": 0.31,
+      "date": "2026-12-15",
+      "close": 2611.2,
+      "pct_change": -0.67,
+      "vol_ratio": 0.58,
+      "sigma": -0.46,
       "high_52w": 2896.4,
       "low_52w": 2121.3,
-      "pct_from_52w_high": -9.24,
+      "pct_from_52w_high": -9.85,
       "spark": [
-        2320.0,
         2344.3,
         2437.8,
         2418.3,
@@ -410,24 +409,24 @@
         2575.8,
         2572.7,
         2616.6,
-        2628.7
+        2628.7,
+        2611.2
       ],
       "name": "Asian Paints",
       "sector": "Paints",
-      "stale": true
+      "stale": false
     },
     {
       "symbol": "BAJFINANCE",
-      "date": "2026-12-14",
-      "close": 1103.5,
-      "pct_change": 0.68,
-      "vol_ratio": 0.8,
-      "sigma": 0.31,
+      "date": "2026-12-15",
+      "close": 1094.7,
+      "pct_change": -0.8,
+      "vol_ratio": 0.51,
+      "sigma": -0.37,
       "high_52w": 1158.8,
       "low_52w": 801.55,
-      "pct_from_52w_high": -4.77,
+      "pct_from_52w_high": -5.53,
       "spark": [
-        939.1,
         959.4,
         970.0,
         994.0,
@@ -456,11 +455,12 @@
         1090.9,
         1073.4,
         1096.0,
-        1103.5
+        1103.5,
+        1094.7
       ],
       "name": "Bajaj Finance",
       "sector": "NBFC",
-      "stale": true
+      "stale": false
     },
     {
       "symbol": "TITAN",
