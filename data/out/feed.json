@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T01:54:55+05:30",
+ "generated_at": "2026-12-17T22:49:06+05:30",
  "window": {
   "from": "2026-11-17",
   "to": "2026-12-17",
@@ -29,11 +29,174 @@
   "worth": 40
  },
  "counts": {
-  "routine": 125,
-  "worth": 21,
-  "top": 7
+  "routine": 132,
+  "top": 8,
+  "worth": 21
  },
  "items": [
+  {
+   "id": "46f5d2f193795d17",
+   "symbol": "HAL",
+   "name": "Hindustan Aeronautics",
+   "sector": "Defence",
+   "filed_at": "2026-12-17T17:35:51+05:30",
+   "source": "NSE",
+   "category": "investor_meetings",
+   "tags": [],
+   "title": "Hindustan Aeronautics Limited has informed the Exchange about Schedule of meet",
+   "exchange_category": "Analysts/Institutional Investor Meet/Con. Call Updates",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/HAL_17122026173540_InvestorsMeet_17122026.pdf",
+   "summary": "Intimated the schedule for an institutional investor meeting.",
+   "score": 8.0,
+   "tier": "routine",
+   "why": [],
+   "enriched": null,
+   "related": []
+  },
+  {
+   "id": "e636c2d9832f2293",
+   "symbol": "PERSISTENT",
+   "name": "Persistent Systems",
+   "sector": "IT Services",
+   "filed_at": "2026-12-17T17:20:51+05:30",
+   "source": "NSE",
+   "category": "unclassified",
+   "tags": [],
+   "title": "Persistent Systems Limited has informed the Exchange regarding 'Intimation of proposed Secondary Market Purchase of Persistent Shares by ESOPTrust of the Company in a scheduled manner'.",
+   "exchange_category": "Updates",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/PERSISTENTUSER1_17122026172024_IntimationofscheduledpurchasefromthesecondarymarketDec172026signed.pdf",
+   "summary": "Intends to purchase up to 50,000 equity shares through its ESOP Trust in the secondary market before December 31, 2026.",
+   "score": 5.0,
+   "tier": "routine",
+   "why": [],
+   "enriched": null,
+   "related": []
+  },
+  {
+   "id": "6eafae9c0ff7a422",
+   "symbol": "HDFCBANK",
+   "name": "HDFC Bank",
+   "sector": "Private Bank",
+   "filed_at": "2026-12-17T14:21:28+05:30",
+   "source": "NSE",
+   "category": "unclassified",
+   "tags": [
+    "routine"
+   ],
+   "title": "HDFC Bank Limited has informed the Exchange regarding Allotment of 1296876 Shares.",
+   "exchange_category": "ESOP/ESOS/ESPS",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_17122026142050_SELetterESOP17122026.pdf",
+   "summary": "HDFC Bank allotted 12,96,876 equity shares to employees on December 17, 2026, pursuant to the exercise of options and restricted stock units under its Employees Stock…",
+   "score": 1.0,
+   "tier": "routine",
+   "why": [],
+   "enriched": null,
+   "related": []
+  },
+  {
+   "id": "5ac46d44b4bf7967",
+   "symbol": "LT",
+   "name": "Larsen & Toubro",
+   "sector": "Capital Goods",
+   "filed_at": "2026-12-17T14:09:44+05:30",
+   "source": "NSE",
+   "category": "management_change",
+   "tags": [
+    "top_role"
+   ],
+   "title": "Larsen & Toubro Limited has informed the Exchange about the sad demise of Shri A. M. Naik, Chairman Emeritus",
+   "exchange_category": "General Updates",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/PAM_17122026140907_AMNIntimation17122026.pdf",
+   "summary": "Intimates the sad demise of Shri A.",
+   "score": 80.0,
+   "tier": "top",
+   "why": [
+    "Top-role change"
+   ],
+   "enriched": null,
+   "related": []
+  },
+  {
+   "id": "5f497ca3c80ceed1",
+   "symbol": "DIXON",
+   "name": "Dixon Technologies",
+   "sector": "Electronics Mfg",
+   "filed_at": "2026-12-17T13:52:33+05:30",
+   "source": "NSE",
+   "category": "investor_meetings",
+   "tags": [],
+   "title": "Dixon Technologies (India) Limited has informed the Exchange about Outcome of Analyst/ Institutional Investor Meet",
+   "exchange_category": "Analysts/Institutional Investor Meet/Con. Call Updates",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/DIXON_17122026135216_InvestorMeetOutcome17122026.pdf",
+   "summary": "Dixon Technologies (India) Limited intimates that its officials held meetings with Nippon Asset Management on 16th December 2026 at 2:15 P.M.",
+   "score": 8.0,
+   "tier": "routine",
+   "why": [],
+   "enriched": null,
+   "related": []
+  },
+  {
+   "id": "b099e0b7949d7910",
+   "symbol": "ITC",
+   "name": "ITC",
+   "sector": "FMCG",
+   "filed_at": "2026-12-17T11:55:16+05:30",
+   "source": "NSE",
+   "category": "unclassified",
+   "tags": [
+    "routine"
+   ],
+   "title": "ITC Limited has informed the Exchange regarding allotment of 271500 securities pursuant to ESOP/ESPS at its meeting held on December 17, 2026",
+   "exchange_category": "Allotment of Securities",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/ITC_17122026115508_SE.pdf",
+   "summary": "Allotted 2,71,500 ordinary shares of Rs.",
+   "score": 1.0,
+   "tier": "routine",
+   "why": [],
+   "enriched": null,
+   "related": []
+  },
+  {
+   "id": "043cfcdb88331de3",
+   "symbol": "TRENT",
+   "name": "Trent",
+   "sector": "Retail",
+   "filed_at": "2026-12-17T11:07:05+05:30",
+   "source": "NSE",
+   "category": "unclassified",
+   "tags": [
+    "newspaper_ad",
+    "routine"
+   ],
+   "title": "Trent Limited has informed the Exchange about Newspaper Publication confirming the dispatch of Postal Ballot Notice",
+   "exchange_category": "Copy of Newspaper Publication",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/TRENT_17122026110609_Reg30NewspaperAdvertisementPostalBallotNoticeDec2026.pdf",
+   "summary": "Published newspaper advertisements on 17th December 2026 confirming the dispatch of a Postal Ballot Notice.",
+   "score": 1.0,
+   "tier": "routine",
+   "why": [],
+   "enriched": null,
+   "related": []
+  },
+  {
+   "id": "f32c605e99bf5cd8",
+   "symbol": "RELIANCE",
+   "name": "Reliance Industries",
+   "sector": "Energy & Conglomerate",
+   "filed_at": "2026-12-17T08:20:44+05:30",
+   "source": "NSE",
+   "category": "press_release",
+   "tags": [],
+   "title": "Please find attached a media release by the Company, titled Reliance in partnership with ONGC Videsh and Repsol signs agreement with PDVSA for Carabobo 1 Centro Norte project .",
+   "exchange_category": "Updates",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/kavinavora_17122026081958_17122026.pdf",
+   "summary": "Reliance Industries Limited, through its wholly owned subsidiary, signed a Productive Participation Contract for Hydrocarbons with Venezuela’s state-owned oil company,…",
+   "score": 30.0,
+   "tier": "routine",
+   "why": [],
+   "enriched": null,
+   "related": []
+  },
   {
    "id": "494610702013c6f5",
    "symbol": "INFY",
@@ -225,11 +388,21 @@
    "exchange_category": "General Updates",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/PAM_15122026214510_SEIntimationLTMetroDivestment151226.pdf",
    "summary": "Completed the disposal of its entire shareholding in its subsidiary, L&T Metro Rail Hyderabad Limited, to Hyderabad Metro Rail Limited, a Government of Telangana…",
-   "score": 75.0,
+   "score": 95.0,
    "tier": "top",
-   "why": [],
+   "why": [
+    "Stock moved on it"
+   ],
    "enriched": null,
-   "related": []
+   "related": [],
+   "alert": {
+    "date": "2026-12-16",
+    "pct_change": 0.68,
+    "vol_ratio": 2.33,
+    "sigma": 0.52,
+    "headline": "+0.7% on the day, 2.3x its 20-day avg volume",
+    "severity": "medium"
+   }
   },
   {
    "id": "0ad3ee99ec81fcb9",
@@ -282,11 +455,21 @@
    "exchange_category": "Credit Rating",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/SUNSEC_15122026175603_Intimation_to_SE_-_SPILGTC_SP_Credit_Rating.pdf",
    "summary": "And its subsidiary Sun Pharma Global Treasury Centre IFSC Limited have been assigned long-term issuer credit ratings of BBB+ with a stable outlook by S&P Global Ratings.",
-   "score": 45.0,
+   "score": 65.0,
    "tier": "worth",
-   "why": [],
+   "why": [
+    "Stock moved on it"
+   ],
    "enriched": null,
-   "related": []
+   "related": [],
+   "alert": {
+    "date": "2026-12-16",
+    "pct_change": 2.04,
+    "vol_ratio": 2.11,
+    "sigma": 1.48,
+    "headline": "+2.0% on the day, 2.1x its 20-day avg volume",
+    "severity": "medium"
+   }
   },
   {
    "id": "b437a67873c655da",
@@ -804,7 +987,7 @@
    "title": "Find enclosed the communication pertaining to the ESG rating received by the Company from CFC Finlease Private Limited.",
    "exchange_category": "General Updates",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_10122026140244_ESG_Rating_CFC_Finlease_Signed.pdf",
-   "summary": "Been assigned an Environmental, Social and Governance rating of 75 by CFC Finlease Private Limited.",
+   "summary": null,
    "score": 1.0,
    "tier": "routine",
    "why": [],
@@ -826,7 +1009,7 @@
    "title": "HDFC Bank Limited has informed the Exchange about Copy of Newspaper Publication",
    "exchange_category": "Copy of Newspaper Publication",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_10122026120952_SE_Intimation-_PB_advertisement.pdf",
-   "summary": "Published a newspaper advertisement confirming the dispatch of the Postal Ballot Notice dated November 25, 2026.",
+   "summary": null,
    "score": 1.0,
    "tier": "routine",
    "why": [],

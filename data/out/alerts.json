@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T01:54:32+05:30",
-  "as_of": "2026-12-15",
+  "generated_at": "2026-12-17T22:48:44+05:30",
+  "as_of": "2026-12-17",
   "thresholds": {
     "global": {
       "price_move_pct": 4.0,
@@ -20,6 +20,44 @@
     }
   },
   "alerts": [
+    {
+      "symbol": "LT",
+      "date": "2026-12-16",
+      "close": 4290.0,
+      "pct_change": 0.68,
+      "vol_ratio": 2.33,
+      "sigma": 0.52,
+      "triggers": [
+        {
+          "type": "volume_spike",
+          "value": 2.33,
+          "threshold": 2.0
+        }
+      ],
+      "severity": "medium",
+      "headline": "+0.7% on the day, 2.3x its 20-day avg volume",
+      "name": "Larsen & Toubro",
+      "sector": "Capital Goods"
+    },
+    {
+      "symbol": "SUNPHARMA",
+      "date": "2026-12-16",
+      "close": 2084.3,
+      "pct_change": 2.04,
+      "vol_ratio": 2.11,
+      "sigma": 1.48,
+      "triggers": [
+        {
+          "type": "volume_spike",
+          "value": 2.11,
+          "threshold": 2.0
+        }
+      ],
+      "severity": "medium",
+      "headline": "+2.0% on the day, 2.1x its 20-day avg volume",
+      "name": "Sun Pharma",
+      "sector": "Pharma"
+    },
     {
       "symbol": "LT",
       "date": "2026-12-15",
@@ -462,25 +500,6 @@
       "headline": "-5.3% on the day, a 3.7σ move for this stock",
       "name": "Titan Company",
       "sector": "Consumer"
-    },
-    {
-      "symbol": "ITC",
-      "date": "2026-11-16",
-      "close": 295.1,
-      "pct_change": 3.54,
-      "vol_ratio": 2.48,
-      "sigma": 2.06,
-      "triggers": [
-        {
-          "type": "volume_spike",
-          "value": 2.48,
-          "threshold": 2.0
-        }
-      ],
-      "severity": "medium",
-      "headline": "+3.5% on the day, 2.5x its 20-day avg volume, a 2.1σ move for this stock",
-      "name": "ITC",
-      "sector": "FMCG"
     }
   ]
 }
