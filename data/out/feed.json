@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-17T22:49:06+05:30",
+ "generated_at": "2026-12-18T22:24:46+05:30",
  "window": {
-  "from": "2026-11-17",
-  "to": "2026-12-17",
+  "from": "2026-11-18",
+  "to": "2026-12-18",
   "days": 30
  },
  "weights": {
@@ -29,11 +29,59 @@
   "worth": 40
  },
  "counts": {
-  "routine": 132,
-  "top": 8,
-  "worth": 21
+  "worth": 21,
+  "routine": 129,
+  "top": 8
  },
  "items": [
+  {
+   "id": "0a80900d5fe23517",
+   "symbol": "SUNPHARMA",
+   "name": "Sun Pharma",
+   "sector": "Pharma",
+   "filed_at": "2026-12-18T19:51:08+05:30",
+   "source": "NSE",
+   "category": "credit_rating",
+   "tags": [],
+   "title": "Sun Pharmaceutical Industries Limited has informed the Exchange about Credit Rating",
+   "exchange_category": "Credit Rating",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/SUNSEC_18122026194647_Intimation_to_SE_SPIL_Organon_Moody_Credit_Rating.pdf",
+   "summary": "Intimates that Moody’s Ratings has assigned a Baa2 long-term issuer rating with a stable outlook to Organon, an indirect wholly owned subsidiary.",
+   "score": 45.0,
+   "tier": "worth",
+   "why": [],
+   "enriched": null,
+   "related": []
+  },
+  {
+   "id": "ed0444d74fb0002a",
+   "symbol": "BHARTIARTL",
+   "name": "Bharti Airtel",
+   "sector": "Telecom",
+   "filed_at": "2026-12-18T12:03:08+05:30",
+   "source": "NSE",
+   "category": "unclassified",
+   "tags": [],
+   "title": "Bharti Airtel Limited has informed the Exchange about Action(s) taken or orders passed",
+   "exchange_category": "Action(s) taken or orders passed",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_18122026120249_BhartiAirtelReg30discl_dec18.pdf",
+   "summary": "Received a notice from the Department of Telecommunications, Karnataka, on December 17, 2026.",
+   "score": 25.0,
+   "tier": "routine",
+   "why": [
+    "Stock moved on it"
+   ],
+   "enriched": null,
+   "related": [],
+   "alert": {
+    "date": "2026-12-18",
+    "pct_change": -1.75,
+    "vol_ratio": 2.97,
+    "sigma": -1.12,
+    "headline": "-1.7% on the day, 3.0x its 20-day avg volume",
+    "severity": "medium"
+   }
+  },
   {
    "id": "46f5d2f193795d17",
    "symbol": "HAL",
@@ -172,11 +220,21 @@
    "exchange_category": "Copy of Newspaper Publication",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/TRENT_17122026110609_Reg30NewspaperAdvertisementPostalBallotNoticeDec2026.pdf",
    "summary": "Published newspaper advertisements on 17th December 2026 confirming the dispatch of a Postal Ballot Notice.",
-   "score": 1.0,
+   "score": 21.0,
    "tier": "routine",
-   "why": [],
+   "why": [
+    "Stock moved on it"
+   ],
    "enriched": null,
-   "related": []
+   "related": [],
+   "alert": {
+    "date": "2026-12-18",
+    "pct_change": -0.78,
+    "vol_ratio": 21.96,
+    "sigma": -0.33,
+    "headline": "-0.8% on the day, 22.0x its 20-day avg volume",
+    "severity": "high"
+   }
   },
   {
    "id": "f32c605e99bf5cd8",
@@ -232,11 +290,21 @@
    "exchange_category": "Updates",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_16122026191737_STX_Intimation.pdf",
    "summary": "Converted 190,510 partly paid-up equity shares into fully paid-up equity shares following receipt of the First and Final Call.",
-   "score": 5.0,
+   "score": 25.0,
    "tier": "routine",
-   "why": [],
+   "why": [
+    "Stock moved on it"
+   ],
    "enriched": null,
-   "related": []
+   "related": [],
+   "alert": {
+    "date": "2026-12-18",
+    "pct_change": -1.75,
+    "vol_ratio": 2.97,
+    "sigma": -1.12,
+    "headline": "-1.7% on the day, 3.0x its 20-day avg volume",
+    "severity": "medium"
+   }
   },
   {
    "id": "fa18e1fd02747317",
@@ -272,11 +340,21 @@
    "exchange_category": "Trading Window",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/TRENT_16122026172336_BSENSE31122026signed.pdf",
    "summary": "Closed its trading window for dealing in company securities.",
-   "score": 1.0,
+   "score": 21.0,
    "tier": "routine",
-   "why": [],
+   "why": [
+    "Stock moved on it"
+   ],
    "enriched": null,
-   "related": []
+   "related": [],
+   "alert": {
+    "date": "2026-12-18",
+    "pct_change": -0.78,
+    "vol_ratio": 21.96,
+    "sigma": -0.33,
+    "headline": "-0.8% on the day, 22.0x its 20-day avg volume",
+    "severity": "high"
+   }
   },
   {
    "id": "c999a77e030e1db8",
@@ -331,11 +409,21 @@
    "exchange_category": "Shareholders meeting",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/TRENT_16122026150718_PostalBallotNoticeAppointmentofDirectorsDec2026.pdf",
    "summary": "Issued a notice for a postal ballot to seek shareholder approval for the appointment of directors.",
-   "score": 8.0,
+   "score": 28.0,
    "tier": "routine",
-   "why": [],
+   "why": [
+    "Stock moved on it"
+   ],
    "enriched": null,
-   "related": []
+   "related": [],
+   "alert": {
+    "date": "2026-12-18",
+    "pct_change": -0.78,
+    "vol_ratio": 21.96,
+    "sigma": -0.33,
+    "headline": "-0.8% on the day, 22.0x its 20-day avg volume",
+    "severity": "high"
+   }
   },
   {
    "id": "3dc5ad621453d8e0",
@@ -563,11 +651,21 @@
    "exchange_category": "Copy of Newspaper Publication",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/TRENT_15122026104035_Reg30Noticeofrelodgementoftransferrequestsofphysicalshares.pdf",
    "summary": "Published a notice regarding a special window for the re-lodgement of transfer requests for physical shares.",
-   "score": 1.0,
+   "score": 21.0,
    "tier": "routine",
-   "why": [],
+   "why": [
+    "Stock moved on it"
+   ],
    "enriched": null,
-   "related": []
+   "related": [],
+   "alert": {
+    "date": "2026-12-18",
+    "pct_change": -0.78,
+    "vol_ratio": 21.96,
+    "sigma": -0.33,
+    "headline": "-0.8% on the day, 22.0x its 20-day avg volume",
+    "severity": "high"
+   }
   },
   {
    "id": "fb570ab4fd474499",
@@ -736,7 +834,7 @@
    "title": "Update about Subsidiary Company",
    "exchange_category": "General Updates",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/SUNSEC_11122026204547_SE_Intimation_update_on_subsidiary_company.pdf",
-   "summary": "Intimates that its wholly owned subsidiary, Sun Pharma America, Inc., has merged with and into Organon & Co., effective 11 December 2026.",
+   "summary": null,
    "score": 25.0,
    "tier": "routine",
    "why": [
@@ -768,7 +866,7 @@
    "title": "Infosys Limited has informed the Exchange about Copy of Newspaper Publication",
    "exchange_category": "Copy of Newspaper Publication",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/Infosys_11122026202823_SE_Intimation_adv_in_newspaper__002_.pdf",
-   "summary": "Published newspaper advertisements regarding the loss of share certificates.",
+   "summary": null,
    "score": 1.0,
    "tier": "routine",
    "why": [],
@@ -787,7 +885,7 @@
    "title": "Completion of Acquisition of Organon & Co.",
    "exchange_category": "General Updates",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/SUNSEC_11122026191730_Sun_Organon_Completion_SE_Intimation.pdf",
-   "summary": "Intimates the completion of its acquisition of Organon and Co.",
+   "summary": null,
    "score": 95.0,
    "tier": "top",
    "why": [
@@ -816,7 +914,7 @@
    "title": "Titan Company Limited has informed the Exchange about Disclosure under Regulation 30 of SEBI (Listing Obligations & Disclosure Requirements) Regulations, 2015 - Issue of Listed, Unsecured, Rated, Redeemable Non-Convertible Debentures (NCDs) on private placement basis",
    "exchange_category": "General Updates",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/TITAN_11122026181852_SE_intimation__NCD_11Dec2026.pdf",
-   "summary": "Finalized the issuance of 2,50,000 listed, unsecured, rated, redeemable non-convertible debentures on a private placement basis.",
+   "summary": null,
    "score": 60.0,
    "tier": "worth",
    "why": [],
@@ -837,7 +935,7 @@
    "title": "Maruti Suzuki India Limited has informed the Exchange about ESG rating by SES ESG Research Private Limited",
    "exchange_category": "General Updates",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/MARUTIASHISH_11122026162747_STxIntimation_SESESGRating_11Dec2026.pdf",
-   "summary": "Been informed that SES ESG Research Private Limited upgraded the company's ESG score to 77.6 for the financial year 2025-26, up from 76.6 in the financial year 2024-25.",
+   "summary": null,
    "score": 1.0,
    "tier": "routine",
    "why": [],
@@ -869,7 +967,7 @@
    "title": "Indian Railway Finance Corporation Limited has informed the Exchange regarding a press release dated December 11, 2026, titled \"IRFC Conferred Maharatna Status - Becomes the FirstMaharatna CPSE under the Ministry of Railways and lndia's 15th Maharatna -Fastest elevationto Maharatna since the category was created\".",
    "exchange_category": "Press Release",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/IRFC_11122026153726_SEINTIMATIONMAHARATNA11122026.pdf",
-   "summary": "Been granted Maharatna status by the Department of Public Enterprises and the Ministry of Railways.",
+   "summary": null,
    "score": 30.0,
    "tier": "routine",
    "why": [],
@@ -888,7 +986,7 @@
    "title": "Indian Railway Finance Corporation Limited has informed the Exchange about Grant of \"MAHARATNA status to IRFC",
    "exchange_category": "General Updates",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/IRFC_11122026152307_SEINTIMATIONMAHARATNA11122026.pdf",
-   "summary": "Been granted Maharatna status by the Department of Public Enterprises and the Ministry of Railways.",
+   "summary": null,
    "score": 5.0,
    "tier": "routine",
    "why": [],
@@ -909,7 +1007,7 @@
    "title": "Asian Paints Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
    "exchange_category": "Trading Window",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_11122026150725_SE_Intimation_Dec_2026.pdf",
-   "summary": "Closed its trading window for designated persons.",
+   "summary": null,
    "score": 1.0,
    "tier": "routine",
    "why": [],
@@ -928,7 +1026,7 @@
    "title": "Reliance Industries Limited has informed the Exchange regarding a press release dated December 11, 2026, titled Gas Migration Dispute Settlement Agreement with RIL restores Govt. with principal and interest at current exchange rate .",
    "exchange_category": "Press Release",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/kavinavora_11122026120916_SE_11122026MR_signed.pdf",
-   "summary": "Filed a media release regarding a settlement of the KG-D6 gas migration dispute with the Government of India.",
+   "summary": null,
    "score": 65.0,
    "tier": "worth",
    "why": [],
@@ -947,7 +1045,7 @@
    "title": "Update to disclosure dated March 4, 2025 on the KG D6 Gas Migration Claims against RelianceIndustries Limited (RIL) by Government of India (GoI)",
    "exchange_category": "General Updates",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/kavinavora_11122026115709_SE_11122026Reg30_signed.pdf",
-   "summary": "Executed a settlement agreement with the Government of India regarding KG D6 Gas Migration Claims.",
+   "summary": null,
    "score": 5.0,
    "tier": "routine",
    "why": [],
@@ -966,7 +1064,7 @@
    "title": "Titan Company Limited has informed the Exchange about Redemption of Commercial Paper",
    "exchange_category": "General Updates",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/TITAN_10122026235956_SECPRedemption10122026.pdf",
-   "summary": "Fully redeemed its Commercial Papers totaling Rs.",
+   "summary": null,
    "score": 5.0,
    "tier": "routine",
    "why": [],
@@ -3396,112 +3494,6 @@
      "filed_at": "2026-11-18T13:45:55+05:30"
     }
    ]
-  },
-  {
-   "id": "12d8b721ad301dc0",
-   "symbol": "RELIANCE",
-   "name": "Reliance Industries",
-   "sector": "Energy & Conglomerate",
-   "filed_at": "2026-11-17T18:47:04+05:30",
-   "source": "NSE",
-   "category": "investor_meetings",
-   "tags": [],
-   "title": "This is further to the disclosure dated November 12, 2026 made by the Company. We wish to inform you that the Company executives participated in the Institutional Investors' Meeting - JM Financial India Conference and no unpublished price sensitive information was shared/discussed in the said one-on-one meeting.",
-   "exchange_category": "Updates",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/kavinavora_17112026184407_SE_17112026.pdf",
-   "summary": null,
-   "score": 8.0,
-   "tier": "routine",
-   "why": [],
-   "enriched": null,
-   "related": []
-  },
-  {
-   "id": "87b67880cfbccb20",
-   "symbol": "HDFCBANK",
-   "name": "HDFC Bank",
-   "sector": "Private Bank",
-   "filed_at": "2026-11-17T15:54:23+05:30",
-   "source": "NSE",
-   "category": "unclassified",
-   "tags": [
-    "routine"
-   ],
-   "title": "HDFC Bank Limited has informed the Exchange regarding 'Grant of stock options under Employee Stock Option Scheme (ESOS Plan H-2024) and Grant of Restricted Stock Units under Employees Stock Incentive Master Scheme 2022'.",
-   "exchange_category": "Updates",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_17112026155359_SE_Intimation_grant_of_ESOP_17112026.pdf",
-   "summary": null,
-   "score": 1.0,
-   "tier": "routine",
-   "why": [],
-   "enriched": null,
-   "related": [
-    {
-     "id": "5370af0faacd6df5",
-     "title": "HDFC Bank Limited has informed the Exchange regarding Allotment of 1412278 Shares.",
-     "pdf_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_17112026135613_SELetterESOP17112026.pdf",
-     "filed_at": "2026-11-17T13:59:06+05:30"
-    }
-   ]
-  },
-  {
-   "id": "9847cd2978746db3",
-   "symbol": "INFY",
-   "name": "Infosys",
-   "sector": "IT Services",
-   "filed_at": "2026-11-17T14:58:50+05:30",
-   "source": "NSE",
-   "category": "unclassified",
-   "tags": [],
-   "title": "Infosys Limited has informed the Exchange regarding 'Infosys Positioned as a Leader in the 2026 Gartner® Magic Quadrant for Public Cloud Optimization and Transformation Services for the Fourth Consecutive Year'.",
-   "exchange_category": "Updates",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/Infosys_17112026145826_PR_17112026.pdf",
-   "summary": null,
-   "score": 5.0,
-   "tier": "routine",
-   "why": [],
-   "enriched": null,
-   "related": []
-  },
-  {
-   "id": "0e6d745b42eea124",
-   "symbol": "TRENT",
-   "name": "Trent",
-   "sector": "Retail",
-   "filed_at": "2026-11-17T14:06:22+05:30",
-   "source": "NSE",
-   "category": "investor_meetings",
-   "tags": [
-    "intimation"
-   ],
-   "title": "Trent Limited has informed the Exchange about Intimation of schedule of Analyst / Institutional Investors Meetings",
-   "exchange_category": "Analysts/Institutional Investor Meet/Con. Call Updates",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/TRENT_17112026140114_Investor_Analyst_Meeting_17112026.pdf",
-   "summary": null,
-   "score": 1.6,
-   "tier": "routine",
-   "why": [],
-   "enriched": null,
-   "related": []
-  },
-  {
-   "id": "24c8694c3e370e58",
-   "symbol": "BAJFINANCE",
-   "name": "Bajaj Finance",
-   "sector": "NBFC",
-   "filed_at": "2026-11-17T08:25:32+05:30",
-   "source": "NSE",
-   "category": "fund_raise",
-   "tags": [],
-   "title": "Bajaj Finance Limited has informed the Exchange regarding allotment of 114146341 securities pursuant to Qualified Institution Placement at its meeting held on November 17, 2026",
-   "exchange_category": "Allotment of Securities",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_17112026082518_BSENSE_Intimationofallotment.pdf",
-   "summary": null,
-   "score": 60.0,
-   "tier": "worth",
-   "why": [],
-   "enriched": null,
-   "related": []
   }
  ]
 }

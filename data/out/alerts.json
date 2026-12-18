@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T22:48:44+05:30",
-  "as_of": "2026-12-17",
+  "generated_at": "2026-12-18T22:24:23+05:30",
+  "as_of": "2026-12-18",
   "thresholds": {
     "global": {
       "price_move_pct": 4.0,
@@ -20,6 +20,68 @@
     }
   },
   "alerts": [
+    {
+      "symbol": "SUNPHARMA",
+      "date": "2026-12-18",
+      "close": 2170.8,
+      "pct_change": 4.62,
+      "vol_ratio": 3.84,
+      "sigma": 3.35,
+      "triggers": [
+        {
+          "type": "price_move",
+          "value": 4.62,
+          "threshold": 4.0
+        },
+        {
+          "type": "volume_spike",
+          "value": 3.84,
+          "threshold": 2.0
+        }
+      ],
+      "severity": "high",
+      "headline": "+4.6% on the day, 3.8x its 20-day avg volume, a 3.4σ move for this stock",
+      "name": "Sun Pharma",
+      "sector": "Pharma"
+    },
+    {
+      "symbol": "TRENT",
+      "date": "2026-12-18",
+      "close": 3195.9,
+      "pct_change": -0.78,
+      "vol_ratio": 21.96,
+      "sigma": -0.33,
+      "triggers": [
+        {
+          "type": "volume_spike",
+          "value": 21.96,
+          "threshold": 2.0
+        }
+      ],
+      "severity": "high",
+      "headline": "-0.8% on the day, 22.0x its 20-day avg volume",
+      "name": "Trent",
+      "sector": "Retail"
+    },
+    {
+      "symbol": "BHARTIARTL",
+      "date": "2026-12-18",
+      "close": 2002.4,
+      "pct_change": -1.75,
+      "vol_ratio": 2.97,
+      "sigma": -1.12,
+      "triggers": [
+        {
+          "type": "volume_spike",
+          "value": 2.97,
+          "threshold": 2.0
+        }
+      ],
+      "severity": "medium",
+      "headline": "-1.7% on the day, 3.0x its 20-day avg volume",
+      "name": "Bharti Airtel",
+      "sector": "Telecom"
+    },
     {
       "symbol": "LT",
       "date": "2026-12-16",
