@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-18T22:24:46+05:30",
+ "generated_at": "2026-12-22T01:54:45+05:30",
  "window": {
-  "from": "2026-11-18",
-  "to": "2026-12-18",
+  "from": "2026-11-22",
+  "to": "2026-12-22",
   "days": 30
  },
  "weights": {
@@ -29,11 +29,87 @@
   "worth": 40
  },
  "counts": {
-  "worth": 21,
-  "routine": 129,
-  "top": 8
+  "routine": 119,
+  "worth": 20,
+  "top": 9
  },
  "items": [
+  {
+   "id": "bd38ca3d6ba0c6b1",
+   "symbol": "TITAN",
+   "name": "Titan Company",
+   "sector": "Consumer",
+   "filed_at": "2026-12-21T15:13:16+05:30",
+   "source": "NSE",
+   "category": "unclassified",
+   "tags": [],
+   "title": "Titan Company Limited has informed the Exchange about General Updates",
+   "exchange_category": "General Updates",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/TITAN_21122026151247_SEintimation21Dec2026.pdf",
+   "summary": "Received an order from the Office of the Special Commissioner, Goods & Services Tax, Govt.",
+   "score": 5.0,
+   "tier": "routine",
+   "why": [],
+   "enriched": null,
+   "related": []
+  },
+  {
+   "id": "7e2779640b87e27b",
+   "symbol": "BAJFINANCE",
+   "name": "Bajaj Finance",
+   "sector": "NBFC",
+   "filed_at": "2026-12-21T15:04:39+05:30",
+   "source": "NSE",
+   "category": "management_change",
+   "tags": [],
+   "title": "Bajaj Finance Limited has informed the Exchange regarding Appointment of Rajeev Kumar as President - Credit Risk and Underwriting (Commercial Business) of the company w.e.f. December 21, 2026.",
+   "exchange_category": "Appointment",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_21122026150354_Change_in_SMT_Appoitment_Rajeev_Kumar.pdf",
+   "summary": "Appointed Shri Rajeev Kumar as President – Credit Risk & Underwriting (Commercial Business), effective 21 December 2026.",
+   "score": 55.0,
+   "tier": "worth",
+   "why": [],
+   "enriched": null,
+   "related": []
+  },
+  {
+   "id": "6b7a115ba9a8a979",
+   "symbol": "LT",
+   "name": "Larsen & Toubro",
+   "sector": "Capital Goods",
+   "filed_at": "2026-12-21T14:39:24+05:30",
+   "source": "NSE",
+   "category": "M&A",
+   "tags": [],
+   "title": "Larsen & Toubro Limited has informed the Exchange about Scheme of Amalgamation - Notice to Equity Shareholders and Creditors of Larsen & Toubro Limited",
+   "exchange_category": "Amalgamation/Merger",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/PAM_21122026143807_SEIntimation211226.pdf",
+   "summary": "Issued a notice regarding the proposed scheme of amalgamation with its wholly owned subsidiary, L&T Power Development Limited.",
+   "score": 75.0,
+   "tier": "top",
+   "why": [],
+   "enriched": null,
+   "related": []
+  },
+  {
+   "id": "f305beb8c5ef3fe1",
+   "symbol": "RELIANCE",
+   "name": "Reliance Industries",
+   "sector": "Energy & Conglomerate",
+   "filed_at": "2026-12-18T23:15:05+05:30",
+   "source": "NSE",
+   "category": "unclassified",
+   "tags": [],
+   "title": "This is to inform that Radisys Systems Equipment Trading (Shanghai) Co., Ltd. ( Radisys Shanghai ), a step-down subsidiary of the Company, had filed for voluntary dissolution and as per certificate received from China (Shanghai) Pilot Free Trade Zone Administration for Market Regulation, Radisys Shanghai stands dissolved effective December 16, 2026.",
+   "exchange_category": "Other Restructuring",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/kavinavora_18122026231440_SE18122026.pdf",
+   "summary": "Discloses that its step-down subsidiary, Radisys Systems Equipment Trading Shanghai Co.",
+   "score": 5.0,
+   "tier": "routine",
+   "why": [],
+   "enriched": null,
+   "related": []
+  },
   {
    "id": "0a80900d5fe23517",
    "symbol": "SUNPHARMA",
@@ -76,9 +152,9 @@
    "alert": {
     "date": "2026-12-18",
     "pct_change": -1.75,
-    "vol_ratio": 2.97,
+    "vol_ratio": 2.81,
     "sigma": -1.12,
-    "headline": "-1.7% on the day, 3.0x its 20-day avg volume",
+    "headline": "-1.7% on the day, 2.8x its 20-day avg volume",
     "severity": "medium"
    }
   },
@@ -230,9 +306,9 @@
    "alert": {
     "date": "2026-12-18",
     "pct_change": -0.78,
-    "vol_ratio": 21.96,
+    "vol_ratio": 11.96,
     "sigma": -0.33,
-    "headline": "-0.8% on the day, 22.0x its 20-day avg volume",
+    "headline": "-0.8% on the day, 12.0x its 20-day avg volume",
     "severity": "high"
    }
   },
@@ -300,9 +376,9 @@
    "alert": {
     "date": "2026-12-18",
     "pct_change": -1.75,
-    "vol_ratio": 2.97,
+    "vol_ratio": 2.81,
     "sigma": -1.12,
-    "headline": "-1.7% on the day, 3.0x its 20-day avg volume",
+    "headline": "-1.7% on the day, 2.8x its 20-day avg volume",
     "severity": "medium"
    }
   },
@@ -350,9 +426,9 @@
    "alert": {
     "date": "2026-12-18",
     "pct_change": -0.78,
-    "vol_ratio": 21.96,
+    "vol_ratio": 11.96,
     "sigma": -0.33,
-    "headline": "-0.8% on the day, 22.0x its 20-day avg volume",
+    "headline": "-0.8% on the day, 12.0x its 20-day avg volume",
     "severity": "high"
    }
   },
@@ -419,9 +495,9 @@
    "alert": {
     "date": "2026-12-18",
     "pct_change": -0.78,
-    "vol_ratio": 21.96,
+    "vol_ratio": 11.96,
     "sigma": -0.33,
-    "headline": "-0.8% on the day, 22.0x its 20-day avg volume",
+    "headline": "-0.8% on the day, 12.0x its 20-day avg volume",
     "severity": "high"
    }
   },
@@ -661,9 +737,9 @@
    "alert": {
     "date": "2026-12-18",
     "pct_change": -0.78,
-    "vol_ratio": 21.96,
+    "vol_ratio": 11.96,
     "sigma": -0.33,
-    "headline": "-0.8% on the day, 22.0x its 20-day avg volume",
+    "headline": "-0.8% on the day, 12.0x its 20-day avg volume",
     "severity": "high"
    }
   },
@@ -679,7 +755,7 @@
    "title": "Titan Company Limited has informed the Exchange regarding allotment of Non-Convertible Debentures on Private Placement basis",
    "exchange_category": "Allotment of Securities",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/Titan002_14122026200842_SEallotint.pdf",
-   "summary": "Approved the allotment of 2,27,500 Non-Convertible Debentures on 14th December 2026.",
+   "summary": null,
    "score": 60.0,
    "tier": "worth",
    "why": [],
@@ -698,7 +774,7 @@
    "title": "Larsen & Toubro Limited has informed the Exchange about Execution of Shareholders Agreement and Share Subscription Agreement by Vyoma.AI Limited and its subsidiary, LTN Compute Private Limited, with NVIDIA Corporation and allotment of shares subscribed",
    "exchange_category": "Arrangements for strategic, technical, manufacturing, or marketing tie up",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/AB_14122026200800_SEIntimation_Saleofdisposal_LTNCPL.pdf",
-   "summary": "Discloses that its wholly owned subsidiary Vyoma.AI Limited and its subsidiary LTN Compute Private Limited have executed agreements with NVIDIA Corporation for an…",
+   "summary": null,
    "score": 50.0,
    "tier": "worth",
    "why": [
@@ -727,7 +803,7 @@
    "title": "HDFC Bank Limited has informed the Exchange about change in Management",
    "exchange_category": "Change in Management",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_14122026200527_SE_Intimation-_N_Srinivasan.pdf",
-   "summary": "Appointed Mr.",
+   "summary": null,
    "score": 55.0,
    "tier": "worth",
    "why": [],
@@ -748,7 +824,7 @@
    "title": "HDFC Bank Limited has informed the Exchange about Grant Of Stock Options And Restricted Stock Units Under ESOP/RSU Scheme",
    "exchange_category": "General Updates",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_14122026194937_SE_Intimation-ESOP_grant.pdf",
-   "summary": "HDFC Bank granted 1,24,040 equity stock options under ESOS Plan H-2024 at Rs.",
+   "summary": null,
    "score": 1.0,
    "tier": "routine",
    "why": [],
@@ -767,7 +843,7 @@
    "title": "ITC Limited has informed the Exchange about Strategic combination of ITC Infotech India Limited and Happiest Minds Technologies Limited Update",
    "exchange_category": "General Updates",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/ITC_14122026184925_SE_HMTL_.pdf",
-   "summary": "Reports that its wholly owned subsidiary, ITC Infotech India Limited, has acquired 1,67,50,229 equity shares of Happiest Minds Technologies Limited.",
+   "summary": null,
    "score": 5.0,
    "tier": "routine",
    "why": [],
@@ -786,7 +862,7 @@
    "title": "Larsen & Toubro Limited has informed the Exchange about Credit Rating- New",
    "exchange_category": "Credit Rating- New",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/AB_14122026132556_ESGRatingIntimtion14122026.pdf",
-   "summary": "Discloses that CFC Finlease Private Limited assigned the company an Environmental, Social and Governance rating of 69, Grade B, under the Good category on December 12,…",
+   "summary": null,
    "score": 65.0,
    "tier": "worth",
    "why": [
@@ -815,7 +891,7 @@
    "title": "Maruti Suzuki India Limited has informed the Exchange about Disruption of Operations",
    "exchange_category": "Disruption of Operations",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/MARUTIASHISH_12122026215643_StxIntimation_Fireincident_MSILSupplier_12Dec2026.pdf",
-   "summary": "Reports a fire incident on 12th December 2026 at the premises of one of its suppliers.",
+   "summary": null,
    "score": 5.0,
    "tier": "routine",
    "why": [],
@@ -3182,318 +3258,6 @@
    "why": [],
    "enriched": null,
    "related": []
-  },
-  {
-   "id": "1054cd2a4d31fe79",
-   "symbol": "DIXON",
-   "name": "Dixon Technologies",
-   "sector": "Electronics Mfg",
-   "filed_at": "2026-11-21T20:31:34+05:30",
-   "source": "NSE",
-   "category": "press_release",
-   "tags": [],
-   "title": "Dixon Technologies (India) Limited has informed the Exchange regarding 'Update on Asset Purchase Agreement executed between Dixon Technologies (India) Limited and Vimal Plast (India) Private Limited'.",
-   "exchange_category": "Updates",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/DIXON_21112026203112_VimalClosingAnnouncement21112026.pdf",
-   "summary": null,
-   "score": 30.0,
-   "tier": "routine",
-   "why": [],
-   "enriched": null,
-   "related": []
-  },
-  {
-   "id": "518e5c702c353a37",
-   "symbol": "SUNPHARMA",
-   "name": "Sun Pharma",
-   "sector": "Pharma",
-   "filed_at": "2026-11-21T12:47:03+05:30",
-   "source": "NSE",
-   "category": "unclassified",
-   "tags": [
-    "newspaper_ad",
-    "routine"
-   ],
-   "title": "Newspaper Advertisements about opening of Special Window for transfer of physical shares",
-   "exchange_category": "Copy of Newspaper Publication",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/SUNSEC_21112026124625_SEIntimationSpecialWindow21112026_signed.pdf",
-   "summary": null,
-   "score": 1.0,
-   "tier": "routine",
-   "why": [],
-   "enriched": null,
-   "related": []
-  },
-  {
-   "id": "ad122dbf35f317ad",
-   "symbol": "HDFCBANK",
-   "name": "HDFC Bank",
-   "sector": "Private Bank",
-   "filed_at": "2026-11-20T20:43:09+05:30",
-   "source": "NSE",
-   "category": "postal_ballot",
-   "tags": [],
-   "title": "HDFC Bank Limited has submitted the Exchange a copy Srutinizers report of Postal Ballot. Further, the company has informed the Exchange regarding voting results.",
-   "exchange_category": "Shareholders meeting",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK_20112026204256_SE_Intimation_-_PB_Results_-20112026.pdf",
-   "summary": null,
-   "score": 8.0,
-   "tier": "routine",
-   "why": [],
-   "enriched": null,
-   "related": []
-  },
-  {
-   "id": "8db1b9c9f2a262b5",
-   "symbol": "TRENT",
-   "name": "Trent",
-   "sector": "Retail",
-   "filed_at": "2026-11-20T18:07:41+05:30",
-   "source": "NSE",
-   "category": "investor_meetings",
-   "tags": [
-    "intimation"
-   ],
-   "title": "Trent Limited has informed the Exchange about Intimation of schedule of Analyst / Institutional Investors Meetings",
-   "exchange_category": "Analysts/Institutional Investor Meet/Con. Call Updates",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/TRENT_20112026175823_InvestorAnalystMeeting20112026.pdf",
-   "summary": null,
-   "score": 1.6,
-   "tier": "routine",
-   "why": [],
-   "enriched": null,
-   "related": []
-  },
-  {
-   "id": "e223ba33a0a9d03e",
-   "symbol": "TITAN",
-   "name": "Titan Company",
-   "sector": "Consumer",
-   "filed_at": "2026-11-20T17:36:07+05:30",
-   "source": "NSE",
-   "category": "investor_meetings",
-   "tags": [],
-   "title": "Titan Company Limited has informed the Exchange about Schedule of meet",
-   "exchange_category": "Analysts/Institutional Investor Meet/Con. Call Updates",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/Titan002_20112026173557_SEintimation_20_November.pdf",
-   "summary": null,
-   "score": 8.0,
-   "tier": "routine",
-   "why": [],
-   "enriched": null,
-   "related": [
-    {
-     "id": "80ba2bd0886e3e55",
-     "title": "Titan Company Limited has informed the Exchange about Schedule of meet",
-     "pdf_url": "https://nsearchives.nseindia.in/corporate/Titan002_20112026173215_SEintimation_20_Nov.pdf",
-     "filed_at": "2026-11-20T17:32:33+05:30"
-    }
-   ]
-  },
-  {
-   "id": "2457ded497689111",
-   "symbol": "MARUTI",
-   "name": "Maruti Suzuki",
-   "sector": "Auto",
-   "filed_at": "2026-11-20T14:08:13+05:30",
-   "source": "NSE",
-   "category": "investor_meetings",
-   "tags": [],
-   "title": "Maruti Suzuki India Limited has informed the Exchange about Schedule of meet",
-   "exchange_category": "Analysts/Institutional Investor Meet/Con. Call Updates",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/MARUTIASHISH_20112026140538_STxIntimation_InvstCall_26Nov2026.pdf",
-   "summary": null,
-   "score": 28.0,
-   "tier": "routine",
-   "why": [
-    "Stock moved on it"
-   ],
-   "enriched": null,
-   "related": [],
-   "alert": {
-    "date": "2026-11-20",
-    "pct_change": 3.11,
-    "vol_ratio": 2.64,
-    "sigma": 1.64,
-    "headline": "+3.1% on the day, 2.6x its 20-day avg volume",
-    "severity": "medium"
-   }
-  },
-  {
-   "id": "075a0d8097c9648d",
-   "symbol": "DIXON",
-   "name": "Dixon Technologies",
-   "sector": "Electronics Mfg",
-   "filed_at": "2026-11-20T12:13:59+05:30",
-   "source": "NSE",
-   "category": "investor_meetings",
-   "tags": [],
-   "title": "Dixon Technologies (India) Limited has informed the Exchange about Outcome of Analyst /Institutional Investor Meet",
-   "exchange_category": "Analysts/Institutional Investor Meet/Con. Call Updates",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/DIXON_20112026121311_InvestorMeetOutcome20112026.pdf",
-   "summary": null,
-   "score": 8.0,
-   "tier": "routine",
-   "why": [],
-   "enriched": null,
-   "related": []
-  },
-  {
-   "id": "283731ab2770333f",
-   "symbol": "ASIANPAINT",
-   "name": "Asian Paints",
-   "sector": "Paints",
-   "filed_at": "2026-11-20T11:20:15+05:30",
-   "source": "NSE",
-   "category": "insider_trading",
-   "tags": [],
-   "title": "Asian Paints Limited has informed the Exchange regarding Trading Plan pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
-   "exchange_category": "Trading Plan under PIT",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_20112026111957_Stock_Exchange_Intimation.pdf",
-   "summary": null,
-   "score": 40.0,
-   "tier": "worth",
-   "why": [],
-   "enriched": null,
-   "related": []
-  },
-  {
-   "id": "6fed840529a1e979",
-   "symbol": "RELIANCE",
-   "name": "Reliance Industries",
-   "sector": "Energy & Conglomerate",
-   "filed_at": "2026-11-19T18:35:25+05:30",
-   "source": "NSE",
-   "category": "investor_meetings",
-   "tags": [],
-   "title": "This is further to the disclosure dated November 13, 2026 made by the Company. We wish to inform you that the Company executives participated in the Institutional Investors' Meeting - Morgan Stanley 25th Annual Asia-Pacific Summit and no unpublished price sensitive information was shared/discussed in the said one-on-one meeting.",
-   "exchange_category": "Updates",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/kavinavora_19112026183441_SE_19112026.pdf",
-   "summary": null,
-   "score": 8.0,
-   "tier": "routine",
-   "why": [],
-   "enriched": null,
-   "related": []
-  },
-  {
-   "id": "2ab3f6ca80386046",
-   "symbol": "IRFC",
-   "name": "IRFC",
-   "sector": "PSU Finance",
-   "filed_at": "2026-11-19T17:40:16+05:30",
-   "source": "NSE",
-   "category": "management_change",
-   "tags": [],
-   "title": "Indian Railway Finance Corporation Limited has informed the Exchange regarding Appointment of Ms Pallavi Joshi as part-time Chief Vigilance Officer, IRFC (additional charge) of the company w.e.f. November 19, 2026.",
-   "exchange_category": "Appointment",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/IRFC_19112026173949_SEintimation19112026.pdf",
-   "summary": null,
-   "score": 55.0,
-   "tier": "worth",
-   "why": [],
-   "enriched": null,
-   "related": [
-    {
-     "id": "96edcb2700a450bb",
-     "title": "Indian Railway Finance Corporation Limited has informed the Exchange about change in Senior Management",
-     "pdf_url": "https://nsearchives.nseindia.in/corporate/IRFC_19112026173304_SEintimation19112026.pdf",
-     "filed_at": "2026-11-19T17:33:17+05:30"
-    }
-   ]
-  },
-  {
-   "id": "86e61777e73804cf",
-   "symbol": "INFY",
-   "name": "Infosys",
-   "sector": "IT Services",
-   "filed_at": "2026-11-18T22:10:55+05:30",
-   "source": "NSE",
-   "category": "unclassified",
-   "tags": [],
-   "title": "Infosys Limited has informed the Exchange regarding 'Change in Corporate office address of the Company s Registrar and Share Transfer Agent'.",
-   "exchange_category": "Updates",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/INFY_18112026221036_SE_filing_17112027__1_.pdf",
-   "summary": null,
-   "score": 5.0,
-   "tier": "routine",
-   "why": [],
-   "enriched": null,
-   "related": [
-    {
-     "id": "7f01ab976144e28d",
-     "title": "Infosys Limited has informed the Exchange regarding 'Disclosure Under Regulation 30 Of SEBI LODR Regulations'.",
-     "pdf_url": "https://nsearchives.nseindia.in/corporate/INFY_18112026220604_Reg_30_disclosure_18112026.pdf",
-     "filed_at": "2026-11-18T22:06:40+05:30"
-    }
-   ]
-  },
-  {
-   "id": "0bb72635f24a96ae",
-   "symbol": "TITAN",
-   "name": "Titan Company",
-   "sector": "Consumer",
-   "filed_at": "2026-11-18T20:53:56+05:30",
-   "source": "NSE",
-   "category": "investor_meetings",
-   "tags": [],
-   "title": "Titan Company Limited has informed the Exchange about Schedule of meet",
-   "exchange_category": "Analysts/Institutional Investor Meet/Con. Call Updates",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/TITAN_18112026205330_SEintimation_18_Nov_26.pdf",
-   "summary": null,
-   "score": 8.0,
-   "tier": "routine",
-   "why": [],
-   "enriched": null,
-   "related": []
-  },
-  {
-   "id": "a3d46ca972f00246",
-   "symbol": "BHARTIARTL",
-   "name": "Bharti Airtel",
-   "sector": "Telecom",
-   "filed_at": "2026-11-18T15:38:37+05:30",
-   "source": "NSE",
-   "category": "unclassified",
-   "tags": [
-    "newspaper_ad",
-    "routine"
-   ],
-   "title": "Bharti Airtel Limited has informed the Exchange about Copy of Newspaper Publication",
-   "exchange_category": "Copy of Newspaper Publication",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_18112026153820_Newspaper_Advertisement.pdf",
-   "summary": null,
-   "score": 1.0,
-   "tier": "routine",
-   "why": [],
-   "enriched": null,
-   "related": []
-  },
-  {
-   "id": "53e7cb30da0ae477",
-   "symbol": "IRFC",
-   "name": "IRFC",
-   "sector": "PSU Finance",
-   "filed_at": "2026-11-18T13:50:34+05:30",
-   "source": "NSE",
-   "category": "unclassified",
-   "tags": [],
-   "title": "Indian Railway Finance Corporation Limited has informed the Exchange about General Updates",
-   "exchange_category": "General Updates",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/IRFC_18112026135021_OUTCOME18112026.pdf",
-   "summary": null,
-   "score": 5.0,
-   "tier": "routine",
-   "why": [],
-   "enriched": null,
-   "related": [
-    {
-     "id": "62cbbd8f64ddb3d1",
-     "title": "Indian Railway Finance Corporation Limited has informed the Exchange regarding Outcome of Board Meeting held on November 18, 2026.",
-     "pdf_url": "https://nsearchives.nseindia.in/corporate/IRFC_18112026134539_OUTCOME18112026.pdf",
-     "filed_at": "2026-11-18T13:45:55+05:30"
-    }
-   ]
   }
  ]
 }
