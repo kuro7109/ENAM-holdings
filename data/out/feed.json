@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-22T23:41:41+05:30",
+ "generated_at": "2026-12-23T23:38:31+05:30",
  "window": {
-  "from": "2026-11-22",
-  "to": "2026-12-22",
+  "from": "2026-11-23",
+  "to": "2026-12-23",
   "days": 30
  },
  "weights": {
@@ -29,11 +29,98 @@
   "worth": 40
  },
  "counts": {
-  "worth": 21,
-  "routine": 121,
+  "worth": 22,
+  "routine": 123,
   "top": 10
  },
  "items": [
+  {
+   "id": "98510c1a5c7ebd51",
+   "symbol": "RELIANCE",
+   "name": "Reliance Industries",
+   "sector": "Energy & Conglomerate",
+   "filed_at": "2026-12-23T20:40:47+05:30",
+   "source": "NSE",
+   "category": "insider_trading",
+   "tags": [],
+   "title": "Pursuant to the inter-se transfer of 78,55,68,919 shares amongst the promoters, Network18 Media & Investments Limited has become a direct subsidiary of the Company.",
+   "exchange_category": "General Updates",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/kavinavora_23122026203937_SE_23122026.pdf",
+   "summary": "Discloses that Network18 Media and Investments Limited has become a direct subsidiary of the Company.",
+   "score": 40.0,
+   "tier": "worth",
+   "why": [],
+   "enriched": null,
+   "related": []
+  },
+  {
+   "id": "7f4ff622de0cf9d9",
+   "symbol": "TITAN",
+   "name": "Titan Company",
+   "sector": "Consumer",
+   "filed_at": "2026-12-23T19:04:44+05:30",
+   "source": "NSE",
+   "category": "unclassified",
+   "tags": [
+    "routine"
+   ],
+   "title": "Titan Company Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
+   "exchange_category": "Trading Window",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/TITAN_23122026190413_Trading_Window_Closure_Q3FY27.pdf",
+   "summary": "Closed its trading window for Designated Persons and their Immediate Relatives effective 24th December 2026.",
+   "score": 1.0,
+   "tier": "routine",
+   "why": [],
+   "enriched": null,
+   "related": []
+  },
+  {
+   "id": "705c1cddd54e7d20",
+   "symbol": "LT",
+   "name": "Larsen & Toubro",
+   "sector": "Capital Goods",
+   "filed_at": "2026-12-23T15:50:28+05:30",
+   "source": "NSE",
+   "category": "unclassified",
+   "tags": [
+    "routine"
+   ],
+   "title": "Larsen & Toubro Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
+   "exchange_category": "Trading Window",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/PAM_23122026154915_FixedClosedPeriodDec26.pdf",
+   "summary": "Intimated the closure of its trading window for dealing in company securities.",
+   "score": 1.0,
+   "tier": "routine",
+   "why": [],
+   "enriched": null,
+   "related": [
+    {
+     "id": "c6742b3b4145148c",
+     "title": "Larsen & Toubro Limited has informed the Exchange about Copy of Newspaper Publication",
+     "pdf_url": "https://nsearchives.nseindia.in/corporate/PAM_23122026154601_NewspaperAdvt231226.pdf",
+     "filed_at": "2026-12-23T15:46:50+05:30"
+    }
+   ]
+  },
+  {
+   "id": "a5ad63f0d00e93f1",
+   "symbol": "INFY",
+   "name": "Infosys",
+   "sector": "IT Services",
+   "filed_at": "2026-12-23T10:09:10+05:30",
+   "source": "NSE",
+   "category": "unclassified",
+   "tags": [],
+   "title": "Infosys Limited has informed the Exchange about General Updates",
+   "exchange_category": "General Updates",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/Infosys_23122026100625_Reg30Disclosure_Optimum_V4.pdf",
+   "summary": "Disclosed that its step-down wholly owned subsidiary, Optimum Achieve Holdings, Inc., has approved an internal reorganization.",
+   "score": 5.0,
+   "tier": "routine",
+   "why": [],
+   "enriched": null,
+   "related": []
+  },
   {
    "id": "07013dacb6cca1de",
    "symbol": "RELIANCE",
@@ -432,7 +519,7 @@
    "title": "Infosys Limited has informed the Exchange about Copy of Newspaper Publication",
    "exchange_category": "Copy of Newspaper Publication",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/Infosys_16122026205534_SE_filing_Newspaper_ad.pdf",
-   "summary": "Published advertisements in English and Kannada newspapers regarding a Board meeting notice.",
+   "summary": null,
    "score": 1.0,
    "tier": "routine",
    "why": [],
@@ -451,7 +538,7 @@
    "title": "Bharti Airtel Limited has informed the Exchange regarding 'Update on conversion of partly paid-up equity shares into fully paid-up equity shares, upon receipt of First and Final Call pursuant to Second Reminder Notice issued by the Company.'",
    "exchange_category": "Updates",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_16122026191737_STX_Intimation.pdf",
-   "summary": "Converted 190,510 partly paid-up equity shares into fully paid-up equity shares following receipt of the First and Final Call.",
+   "summary": null,
    "score": 25.0,
    "tier": "routine",
    "why": [
@@ -480,7 +567,7 @@
    "title": "Polycab India Limited has informed the Exchange about Analyst(s)/Investor(s) meet.",
    "exchange_category": "General Updates",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/POLYCAB_16122026191450_Intimationtostockexchange.pdf",
-   "summary": "Intimated the BSE and NSE regarding investor meetings under Regulation 30 of the SEBI Listing Regulations.",
+   "summary": null,
    "score": 8.0,
    "tier": "routine",
    "why": [],
@@ -501,7 +588,7 @@
    "title": "Trent Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
    "exchange_category": "Trading Window",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/TRENT_16122026172336_BSENSE31122026signed.pdf",
-   "summary": "Closed its trading window for dealing in company securities.",
+   "summary": null,
    "score": 21.0,
    "tier": "routine",
    "why": [
@@ -532,7 +619,7 @@
    "title": "HDFC Bank Limited has informed the Exchange regarding 'ESG Ratings'.",
    "exchange_category": "Updates",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_16122026165028_SE_Intimation-_ESG_rating.pdf",
-   "summary": "Intimates that NSE Sustainability Ratings & Analytics Limited has assigned an ESG rating of 73 to the Bank.",
+   "summary": null,
    "score": 1.0,
    "tier": "routine",
    "why": [],
@@ -551,7 +638,7 @@
    "title": "Maruti Suzuki India Limited has informed the Exchange regarding a press release dated December 16, 2026, titled \"Maruti Suzuki partners with BPCL to deepen after-sales service network across India\".",
    "exchange_category": "Press Release",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/MARUTIASHISH_16122026155240_STxIntimation_PR_ServiceMoUwithBPCL_16Dec26.pdf",
-   "summary": "And Bharat Petroleum Corporation Limited have signed a memorandum of understanding to establish Maruti Suzuki vehicle service touchpoints at select BPCL fuel retail…",
+   "summary": null,
    "score": 30.0,
    "tier": "routine",
    "why": [],
@@ -570,7 +657,7 @@
    "title": "Trent Limited has informed the Exchange regarding Notice of Postal Ballot",
    "exchange_category": "Shareholders meeting",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/TRENT_16122026150718_PostalBallotNoticeAppointmentofDirectorsDec2026.pdf",
-   "summary": "Issued a notice for a postal ballot to seek shareholder approval for the appointment of directors.",
+   "summary": null,
    "score": 28.0,
    "tier": "routine",
    "why": [
@@ -599,7 +686,7 @@
    "title": "Dixon Technologies (India) Limited has informed the Exchange about Analyst/Institutional Investor Meet Outcome",
    "exchange_category": "Analysts/Institutional Investor Meet/Con. Call Updates",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/DIXON_16122026141152_InvestorMeetOutcome16122026.pdf",
-   "summary": "Dixon Technologies held a virtual one-on-one meeting with Axis Max Life Insurance on 15th December 2026 at 2:45 P.M.",
+   "summary": null,
    "score": 8.0,
    "tier": "routine",
    "why": [],
@@ -618,7 +705,7 @@
    "title": "Bajaj Finance Limited has informed the Exchange regarding allotment of 181500 Non Convertible Debentures at its meeting held on December 16, 2026",
    "exchange_category": "Allotment of Securities",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_16122026134110_REG30_Allotment_intimation.pdf",
-   "summary": "Allotted 1,81,500 Secured Redeemable Non-Convertible Debentures on 16 December 2026.",
+   "summary": null,
    "score": 60.0,
    "tier": "worth",
    "why": [],
@@ -3325,25 +3412,6 @@
     "headline": "+2.6% on the day, 2.1x its 20-day avg volume",
     "severity": "medium"
    }
-  },
-  {
-   "id": "31bfa4cea43331ba",
-   "symbol": "MARUTI",
-   "name": "Maruti Suzuki",
-   "sector": "Auto",
-   "filed_at": "2026-11-22T00:08:35+05:30",
-   "source": "NSE",
-   "category": "unclassified",
-   "tags": [],
-   "title": "Maruti Suzuki India Limited has informed the Exchange about Price increase",
-   "exchange_category": "General Updates",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/MARUTIASHISH_22112026000413_StxIntimation_PriceIncrease_22Nov20267.pdf",
-   "summary": null,
-   "score": 5.0,
-   "tier": "routine",
-   "why": [],
-   "enriched": null,
-   "related": []
   }
  ]
 }

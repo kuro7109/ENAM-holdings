@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T23:41:17+05:30",
-  "as_of": "2026-12-22",
+  "generated_at": "2026-12-23T23:38:09+05:30",
+  "as_of": "2026-12-23",
   "thresholds": {
     "global": {
       "price_move_pct": 4.0,
@@ -21,16 +21,35 @@
   },
   "alerts": [
     {
+      "symbol": "IRFC",
+      "date": "2026-12-23",
+      "close": 76.75,
+      "pct_change": 0.5,
+      "vol_ratio": 2.21,
+      "sigma": 0.28,
+      "triggers": [
+        {
+          "type": "volume_spike",
+          "value": 2.21,
+          "threshold": 2.0
+        }
+      ],
+      "severity": "medium",
+      "headline": "+0.5% on the day, 2.2x its 20-day avg volume",
+      "name": "IRFC",
+      "sector": "PSU Finance"
+    },
+    {
       "symbol": "SUZLON",
       "date": "2026-12-22",
       "close": 31.02,
       "pct_change": -3.0,
-      "vol_ratio": 2.13,
+      "vol_ratio": 2.12,
       "sigma": -1.31,
       "triggers": [
         {
           "type": "volume_spike",
-          "value": 2.13,
+          "value": 2.12,
           "threshold": 2.0
         }
       ],
@@ -471,49 +490,6 @@
       "headline": "+2.6% on the day, 2.1x its 20-day avg volume",
       "name": "Persistent Systems",
       "sector": "IT Services"
-    },
-    {
-      "symbol": "PERSISTENT",
-      "date": "2026-11-20",
-      "close": 6124.0,
-      "pct_change": 4.15,
-      "vol_ratio": 3.25,
-      "sigma": 2.27,
-      "triggers": [
-        {
-          "type": "price_move",
-          "value": 4.15,
-          "threshold": 4.0
-        },
-        {
-          "type": "volume_spike",
-          "value": 3.25,
-          "threshold": 2.0
-        }
-      ],
-      "severity": "high",
-      "headline": "+4.1% on the day, 3.2x its 20-day avg volume, a 2.3σ move for this stock",
-      "name": "Persistent Systems",
-      "sector": "IT Services"
-    },
-    {
-      "symbol": "MARUTI",
-      "date": "2026-11-20",
-      "close": 14011.0,
-      "pct_change": 3.11,
-      "vol_ratio": 2.64,
-      "sigma": 1.64,
-      "triggers": [
-        {
-          "type": "volume_spike",
-          "value": 2.64,
-          "threshold": 2.0
-        }
-      ],
-      "severity": "medium",
-      "headline": "+3.1% on the day, 2.6x its 20-day avg volume",
-      "name": "Maruti Suzuki",
-      "sector": "Auto"
     }
   ]
 }
