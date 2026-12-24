@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T23:38:09+05:30",
-  "as_of": "2026-12-23",
+  "generated_at": "2026-12-24T23:24:50+05:30",
+  "as_of": "2026-12-24",
   "thresholds": {
     "global": {
       "price_move_pct": 4.0,
@@ -25,12 +25,12 @@
       "date": "2026-12-23",
       "close": 76.75,
       "pct_change": 0.5,
-      "vol_ratio": 2.21,
+      "vol_ratio": 2.2,
       "sigma": 0.28,
       "triggers": [
         {
           "type": "volume_spike",
-          "value": 2.21,
+          "value": 2.2,
           "threshold": 2.0
         }
       ],
@@ -470,25 +470,6 @@
       "severity": "medium",
       "headline": "+4.7% on the day, a 2.3σ move for this stock",
       "name": "Infosys",
-      "sector": "IT Services"
-    },
-    {
-      "symbol": "PERSISTENT",
-      "date": "2026-11-23",
-      "close": 6282.5,
-      "pct_change": 2.59,
-      "vol_ratio": 2.1,
-      "sigma": 1.36,
-      "triggers": [
-        {
-          "type": "volume_spike",
-          "value": 2.1,
-          "threshold": 2.0
-        }
-      ],
-      "severity": "medium",
-      "headline": "+2.6% on the day, 2.1x its 20-day avg volume",
-      "name": "Persistent Systems",
       "sector": "IT Services"
     }
   ]
