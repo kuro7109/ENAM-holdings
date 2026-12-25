@@ -1,31 +1,47 @@
 {
-  "generated_at": "2026-12-24T23:25:13+05:30",
+  "generated_at": "2026-12-25T23:25:03+05:30",
   "window": {
-    "from": "2026-11-24",
-    "to": "2026-12-24",
+    "from": "2026-11-25",
+    "to": "2026-12-25",
     "days": 30
   },
   "summary": {
-    "total": 163,
+    "total": 159,
     "material": 38,
-    "needs_llm": 52,
+    "needs_llm": 50,
     "by_category": {
-      "unclassified": 82,
-      "investor_meetings": 38,
+      "unclassified": 80,
+      "investor_meetings": 36,
       "management_change": 11,
       "M&A": 8,
       "press_release": 8,
       "credit_rating": 4,
       "postal_ballot": 4,
       "fund_raise": 3,
+      "litigation": 2,
       "insider_trading": 1,
-      "litigation": 1,
       "earnings_call": 1,
-      "capex": 1,
-      "results": 1
+      "capex": 1
     }
   },
   "items": [
+    {
+      "id": "9dfc727241c904f8",
+      "symbol": "ASIANPAINT",
+      "company": "Asian Paints Limited",
+      "source": "NSE",
+      "filed_at": "2026-12-25T15:22:13+05:30",
+      "exchange_category": "Action(s) taken or orders passed",
+      "subject": "An Order passed under Sections 73 and 122 of both, the Central Goods and Services Tax Act, 2017, Integrated Goods and Services Tax Act, 2017 and the corresponding provisions of the Punjab Goods and Services Tax Act, 2017 ( Acts ) for FY 2022-23 confirming demand of tax amounting to Rs. 4,79,19,948/- alongwith applicable interest and penalty of Rs. 47,91,995/-",
+      "pdf_url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_25122026152138_Reg30IntimationPenaltyOrderSigned.pdf",
+      "category": "litigation",
+      "secondary": [],
+      "tags": [],
+      "needs_llm": false,
+      "fetched_at": "2026-12-25T23:24:42+05:30",
+      "exchange_summary": "Asian Paints Limited intimates that the Office of the Joint Commissioner of Central GST Commissionerate, Jalandhar, passed an order on 24th December 2026. The order imposes a tax demand of Rs. 4,79,19,948/- along with interest and a penalty of Rs. 47,91,995/- for the financial year 2022-23. The demand arises from a mismatch between tax liability in E-Way bills and GST returns. The company states it has valid reasons for the difference and will file an appeal within prescribed timelines. The company asserts there is no material impact on its financials, operations, or other activities.",
+      "material": true
+    },
     {
       "id": "e5d689befa1c9c82",
       "symbol": "BHARTIARTL",
@@ -41,7 +57,7 @@
         "routine"
       ],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": "Bharti Airtel Limited has closed its trading window for dealing in company securities starting Friday, January 01, 2027. This closure is due to the finalization of financial results for the quarter and nine months ending December 31, 2026. The trading window will reopen 48 hours after the financial results are declared to the stock exchanges.",
       "material": false
     },
@@ -60,7 +76,7 @@
         "routine"
       ],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": "Persistent Systems Limited intimates the closure of the trading window under SEBI PIT Regulations 2015. The window closes from Friday, December 25, 2026, until 48 hours after the declaration and release of financial results for the quarter and nine months ended December 31, 2026. The company has notified Promoters, Board members, Key Managerial Personnel, and designated persons regarding this restriction. An intimation of the Board of Directors meeting will be submitted to the stock exchanges in due course.",
       "material": false
     },
@@ -79,7 +95,7 @@
       ],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": "Infosys Limited’s majority owned subsidiary Stater Belgium N.V./S.A. has entered into a joint venture agreement with HypoPass CV. HypoPass CV is a Belgian cooperative company incorporated on December 23, 2026, focused on standardizing and digitalizing the national mortgage process. Stater Belgium will acquire a 10% shareholding in HypoPass CV for EUR 25,000. The consideration is proposed to be settled through the conversion of existing 2026 service fees into equity. The transaction does not fall within related party transactions and requires no governmental or regulatory approvals. HypoPass CV aims to replace fragmented workflows with a uniform data exchange platform for mortgage brokers, lenders, insurers, and loan servicers.",
       "material": true
     },
@@ -98,7 +114,7 @@
         "routine"
       ],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": "Indian Railway Finance Corporation Limited intimates the closure of the trading window for equity shares and listed debt securities. The closure is effective from 1st January 2027 until 48 hours after the Board Meeting for the financial results of the quarter and nine months ending 31st December 2026. This action follows SEBI Prohibition of Insider Trading Regulations 2015 and the company's internal code. All designated persons and their immediate relatives are advised not to trade during this period. The company previously intimated this closure via a letter dated 24th March 2026. The notice is signed by Vijay Babulal Shirode, Company Secretary and Compliance Officer.",
       "material": false
     },
@@ -117,7 +133,7 @@
         "routine"
       ],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": "Maruti Suzuki India Limited has closed the trading window for designated persons. The closure is effective from Friday, 1st January 2027. It will remain closed until forty eight hours after the announcement of financial results for the third quarter ending on 31st December 2026. This action follows the Company’s Code of Internal Procedures and Conduct for Prevention of Insider Trading in Securities. The notice was issued by Sanjeev Grover, Executive Officer and Company Secretary. The communication was addressed to the National Stock Exchange of India Limited and BSE Limited on 24th December 2026.",
       "material": false
     },
@@ -137,7 +153,7 @@
         "routine"
       ],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": "Asian Paints Limited informs investors of a special window from 5th February 2026 to 4th February 2027 to facilitate transfer and dematerialisation of physical shares sold or purchased prior to 1st April 2019. Eligible investors must submit documents to MUFG Intime India Private Limited by 4th February 2027. Re-lodged requests will be issued in dematerialised form and locked in for one year. Tata Investment Corporation Limited proposes the appointment of Mr. Abizer Diwanji, DIN 02540442, as an Independent Director via postal ballot. Remote e-voting commences on Saturday, December 26, 2026, at 9:00 a.m. and concludes on Sunday, January 24, 2027, at 5:00 p.m. Results are awaited pending the Scrutinizer's report. United Spirits Limited has issued a notice regarding the loss of share certificates from Evonile Pharma Limited. Integrum Energy Markets Private Limited has applied for a Category-V license for inter-state electricity trading.",
       "material": false
     },
@@ -156,7 +172,7 @@
         "routine"
       ],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": "Suzlon Energy Limited has closed its trading window for insiders. The closure is effective from Friday, 1st January 2027. It will remain in place until 48 hours after the declaration of financial results. The results are for the quarter and nine months ending on 31st December 2026. This action complies with the SEBI Prohibition of Insider Trading Regulations, 2015. The company code of conduct regulates trading by insiders. The notice was issued on 24th December 2026. Geetanjali S.Vaidya, Company Secretary, signed the communication.",
       "material": false
     },
@@ -175,7 +191,7 @@
         "routine"
       ],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": "HDFC Bank allotted 2,42,242 equity shares to employees on December 24, 2026, pursuant to the exercise of options and restricted stock units under its Employees Stock Options Schemes and Employee Stock Incentive Scheme. Consequently, the bank's paid-up share capital increased from 15,43,63,15,142 equity shares of Re. 1 each to 15,43,65,57,384 equity shares of Re. 1 each. The company secretary, Ajay Agarwal, submitted this notice to the BSE and NSE for their records.",
       "material": false
     },
@@ -192,7 +208,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": "Reliance Industries Limited discloses that Network18 Media and Investments Limited has become a direct subsidiary of the Company. This change follows the inter-se transfer of 78,55,68,919 shares amongst the promoters. Network18 Media and Investments Limited is a subsidiary in terms of Indian Accounting Standards and its financial statements are consolidated with those of the Company. The disclosure is made under Regulation 30 of the Securities and Exchange Board of India Listing Obligations and Disclosure Requirements Regulations, 2015. The information is submitted for records.",
       "material": true
     },
@@ -211,7 +227,7 @@
         "routine"
       ],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": "Titan Company Limited has closed its trading window for Designated Persons and their Immediate Relatives effective 24th December 2026. The closure is pursuant to SEBI Prohibition of Insider Trading Regulations 2015. The window will reopen 48 hours after the Board of Directors meeting concludes. This meeting will consider Unaudited Financial Results for the quarter ending 31st December 2026. The specific date of the Board Meeting will be intimated separately. The notice was issued by Dinesh Shetty, General Counsel and Company Secretary, on 23rd December 2026.",
       "material": false
     },
@@ -230,7 +246,7 @@
         "routine"
       ],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": "Larsen & Toubro Limited has intimated the closure of its trading window for dealing in company securities. The window remains closed starting Friday, January 1, 2027. This closure is in connection with the declaration of financial results for the quarter ending December 31, 2026. The trading window will reopen 48 hours after the declaration of these financial results. The notice was issued by Subramanian Narayan, Company Secretary and Compliance Officer.",
       "material": false
     },
@@ -250,7 +266,7 @@
         "routine"
       ],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": "Larsen & Toubro Limited has filed a Scheme of Amalgamation application with the National Company Law Tribunal, Mumbai Bench, to merge its wholly owned subsidiary, L&T Power Development Limited. The application was filed on August 26, 2026. The Tribunal, via orders dated November 19, 2026, and December 2, 2026, dispensed with the requirement to hold separate meetings of equity shareholders, secured creditors, and unsecured creditors for approving the scheme. Notices regarding the scheme have been issued to the equity shareholders, secured creditors, and unsecured creditors of Larsen & Toubro Limited. The scheme remains subject to the subsequent approval of the National Company Law Tribunal. Representations on the scheme may be filed within 30 days of the newspaper publication dated December 23, 2026.",
       "material": false
     },
@@ -267,7 +283,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": true,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": "Infosys Limited disclosed that its step-down wholly owned subsidiary, Optimum Achieve Holdings, Inc., has approved an internal reorganization. The Board approved the merger of Optimum CAN Holdings, LLC, OptimumTech Services, LLC, and TSC Companies, LLC into Optimum Healthcare IT, LLC. This transaction is exempt from related party transaction regulations as it involves wholly owned subsidiaries. The merger aims to reduce administrative complexities. No cash consideration will be paid. Membership interests in the transferor companies will be converted into a single membership interest representing 100% ownership of the transferee company. There will be no change in ultimate ownership. The transaction does not affect the shareholding pattern of the listed entity.",
       "material": false
     },
@@ -284,7 +300,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": "Reliance Industries Limited informs that India Ratings and Research Private Limited has reaffirmed the credit rating for the company's bank loan facilities and Commercial Paper. The rating for bank loan facilities is IND AAA with a Stable Outlook. The rating for Commercial Paper is IND A1+. This information was communicated via a press release dated December 22, 2026. The announcement is for information and records.",
       "material": true
     },
@@ -301,7 +317,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": true,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": "Maruti Suzuki India Limited provides an update on the fire incident at a supplier's premises, previously disclosed on 12th December 2026. There has been no loss of life or human injury. The Company is coordinating with the supplier to restore normal production levels. The estimated impact on production volume for the fiscal year 2026-27 is a maximum of approximately 35,000 units. The Company aims to minimize this impact.",
       "material": false
     },
@@ -318,7 +334,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": "Larsen & Toubro Limited executed a Share Purchase Agreement to acquire the entire shareholding in L&T-MHI Power Boilers Private Limited and L&T-MHI Power Turbine Generators Private Limited. The Company holds a 51% stake in both entities. The acquisition involves purchasing the remaining 49% stake from Mitsubishi Heavy Industries Limited and Mitsubishi Electric Corporation. For L&T-MHI Power Boilers Private Limited, the Company will acquire 11,47,09,000 equity shares for an aggregate consideration of 561.55 Crore. For L&T-MHI Power Turbine Generators Private Limited, the Company will acquire 27,71,34,000 shares from Mitsubishi Heavy Industries Limited for 79.55 Crore and 7,10,60,000 shares from Mitsubishi Electric Corporation for 20.40 Crore. The transactions are classified as related party transactions conducted on an arm's length basis. No governmental or regulatory approvals are required. The Company expects to complete the transaction by March 31, 2027. Upon completion, both entities will become wholly owned subsidiaries.",
       "material": true
     },
@@ -335,7 +351,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": "Bharti Airtel Limited filed a press release dated December 22, 2026, regarding the launch of its virtual IPTV service. The service allows customers to watch live TV channels and access OTT apps on Android Smart TVs via Airtel Wi-Fi without a set-top box. The rollout began in Chandigarh on December 22, 2026, with expansion across India over the next few weeks. Eligible plans include Wi-Fi plus TV options priced at Rs. 599, Rs. 699, Rs. 899, Rs. 1199, Rs. 1599, and Rs. 3999. These plans provide access to over 700 TV channels and more than 22 content apps. Specific plan availability varies by circle, with the Rs. 699 plan available only in Delhi, Kerala, Karnataka, Andhra Pradesh, Telangana, and Maharashtra circles.",
       "material": true
     },
@@ -352,7 +368,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": true,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": "Titan Company Limited received an order from the Office of the Special Commissioner, Goods & Services Tax, Govt. of West Bengal, on 18th December 2026. The order relates to the computation and payment of GST liability for FY 2022-23 under Section 73 of the GST Act, 2017. The penalty amount is INR 1.42 crore. Titan Company states that the GST liability was correctly discharged after accounting for relevant credit notes. The company intends to file an appeal against the order. Titan Company asserts that there is no material impact on its financials, operations, or other activities due to this order.",
       "material": false
     },
@@ -369,7 +385,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": "Bajaj Finance Limited has appointed Shri Rajeev Kumar as President – Credit Risk & Underwriting (Commercial Business), effective 21 December 2026. This disclosure is made pursuant to Regulation 30 of the SEBI Listing Regulations, 2015. Shri Rajeev Kumar is a senior credit and risk professional with over 20 years of experience across HDFC Bank and State Bank of India. He has led large wholesale credit portfolios across Large Corporates, MSME, Large-ticket Infrastructure, Transportation and Healthcare Finance. During his tenure at HDFC Bank, he held senior credit responsibilities, overseeing portfolios of approximately Rs. 2.5 lakh crore and Rs. 4.5 lakh crore. Prior thereto, he managed an NBFC and PSU portfolio exceeding Rs. 8 lakh crore. He is a CFA charter holder and holds a Bachelor of Commerce degree from Patna University. He has also completed the CAIIB certification and the General Management Program from IIM Lucknow. The appointment is on the terms and conditions as applicable to senior employees of the Company as per Company policy.",
       "material": true
     },
@@ -386,7 +402,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": "Larsen & Toubro Limited has issued a notice regarding the proposed scheme of amalgamation with its wholly owned subsidiary, L&T Power Development Limited. The National Company Law Tribunal, Mumbai Bench, issued an order on November 19, 2026, read with a rectification order dated December 2, 2026, dispensing with the requirement to convene meetings of equity shareholders and creditors for this scheme. Shareholders are directed to submit any representations concerning the scheme to the Tribunal within thirty days from the date of receiving the notice. The scheme remains subject to shareholder approval and is pending finalization.",
       "material": true
     },
@@ -403,8 +419,8 @@
       "secondary": [],
       "tags": [],
       "needs_llm": true,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
-      "exchange_summary": "Reliance Industries Limited discloses that its step-down subsidiary, Radisys Systems Equipment Trading Shanghai Co. Ltd., has been dissolved effective December 16, 2026. The company filed for voluntary dissolution and received the certificate from the China Shanghai Pilot Free Trade Zone Administration for Market Regulation. Radisys Shanghai was a non-operating entity with nil turnover in calendar year 2025. Its net worth as on December 31, 2025, was Rs. 6.29 crore. This amount contributed 0.0007% to the consolidated net worth of Reliance Industries Limited for the financial year 2025-26. The intimation was received by the company on December 18, 2026, at 2:42 PM IST.",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
+      "exchange_summary": null,
       "material": false
     },
     {
@@ -420,8 +436,8 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
-      "exchange_summary": "Sun Pharmaceutical Industries Limited intimates that Moody’s Ratings has assigned a Baa2 long-term issuer rating with a stable outlook to Organon, an indirect wholly owned subsidiary. This action follows the completion of Sun Pharma’s acquisition of Organon on 11 December 2026. Moody’s withdrew Organon’s existing Ba3 corporate family rating and related facility ratings. The Baa2 rating reflects Organon’s integration into the Sun Pharma group, repayment of its outstanding debt, and expected financial support from the parent company. Organon repaid approximately 8.46 billion dollars in debt at closing. The acquisition was completed at an enterprise value of 11.75 billion dollars. Sun Pharma expects around 350 million dollars of cost synergies over two to four years.",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
+      "exchange_summary": null,
       "material": true
     },
     {
@@ -437,8 +453,8 @@
       "secondary": [],
       "tags": [],
       "needs_llm": true,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
-      "exchange_summary": "Bharti Airtel Limited received a notice from the Department of Telecommunications, Karnataka, on December 17, 2026. The notice imposes a penalty of Rs. 2,18,000 for alleged violation of subscriber verification norms. The DoT conducted a Customer Application Form Audit for October, 2026. The audit identified non-compliance with licensing terms regarding customer verification. Bharti Airtel has opted not to contest the penalty. The company will pay the amount. The financial impact is limited to the penalty levied. This disclosure is made under Regulation 30 of SEBI Listing Regulations.",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
+      "exchange_summary": null,
       "material": false
     },
     {
@@ -454,7 +470,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -471,7 +487,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": true,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -490,7 +506,7 @@
         "routine"
       ],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -509,7 +525,7 @@
         "top_role"
       ],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": true
     },
@@ -526,7 +542,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -545,7 +561,7 @@
         "routine"
       ],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -565,7 +581,7 @@
         "routine"
       ],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -582,7 +598,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": true
     },
@@ -602,7 +618,7 @@
         "routine"
       ],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -619,7 +635,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": true,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -636,7 +652,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -655,7 +671,7 @@
         "routine"
       ],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -674,7 +690,7 @@
         "routine"
       ],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -691,7 +707,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": true
     },
@@ -710,7 +726,7 @@
       ],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -727,7 +743,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -744,7 +760,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": true
     },
@@ -761,7 +777,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": true
     },
@@ -778,7 +794,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -795,7 +811,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": true,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -812,7 +828,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": true
     },
@@ -829,7 +845,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": true
     },
@@ -846,7 +862,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -863,7 +879,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": true,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -880,7 +896,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -900,7 +916,7 @@
         "routine"
       ],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -917,7 +933,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": true
     },
@@ -934,7 +950,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": true
     },
@@ -951,7 +967,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": true,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": true
     },
@@ -970,7 +986,7 @@
         "routine"
       ],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -987,7 +1003,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": true,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -1004,7 +1020,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": true
     },
@@ -1021,7 +1037,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": true,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -1038,7 +1054,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": true,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -1058,7 +1074,7 @@
         "routine"
       ],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -1075,7 +1091,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": true
     },
@@ -1092,7 +1108,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": true
     },
@@ -1111,7 +1127,7 @@
         "routine"
       ],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -1128,7 +1144,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": true
     },
@@ -1145,7 +1161,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": true,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -1162,7 +1178,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": true,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -1181,7 +1197,7 @@
         "routine"
       ],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -1201,7 +1217,7 @@
         "routine"
       ],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -1220,7 +1236,7 @@
       ],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": true
     },
@@ -1237,7 +1253,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": true,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -1254,7 +1270,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": true,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -1273,7 +1289,7 @@
         "routine"
       ],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -1293,7 +1309,7 @@
         "routine"
       ],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -1310,7 +1326,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": true
     },
@@ -1329,7 +1345,7 @@
       ],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -1346,7 +1362,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": true,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -1363,7 +1379,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": true,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -1380,7 +1396,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -1397,7 +1413,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -1414,7 +1430,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -1431,7 +1447,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": true
     },
@@ -1451,7 +1467,7 @@
         "routine"
       ],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -1470,7 +1486,7 @@
       ],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": true
     },
@@ -1487,7 +1503,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": true,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -1504,7 +1520,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": true,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": true
     },
@@ -1523,7 +1539,7 @@
       ],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -1542,7 +1558,7 @@
       ],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -1561,7 +1577,7 @@
       ],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -1578,7 +1594,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -1595,7 +1611,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": true,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -1612,7 +1628,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": true,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -1629,7 +1645,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -1646,7 +1662,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -1665,7 +1681,7 @@
         "intimation"
       ],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -1682,7 +1698,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": true,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -1699,7 +1715,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": true
     },
@@ -1716,7 +1732,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -1736,7 +1752,7 @@
         "routine"
       ],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -1753,7 +1769,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -1770,7 +1786,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": true,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": true
     },
@@ -1789,7 +1805,7 @@
         "routine"
       ],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -1806,7 +1822,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -1823,7 +1839,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -1842,7 +1858,7 @@
         "intimation"
       ],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -1859,7 +1875,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": true,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -1876,7 +1892,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": true,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -1895,7 +1911,7 @@
         "routine"
       ],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -1912,7 +1928,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": true,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -1929,7 +1945,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": true,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -1946,7 +1962,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -1966,7 +1982,7 @@
         "routine"
       ],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -1983,7 +1999,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": true,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -2000,7 +2016,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": true,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -2020,7 +2036,7 @@
         "routine"
       ],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -2037,7 +2053,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": true,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -2054,7 +2070,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -2071,7 +2087,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -2090,7 +2106,7 @@
         "intimation"
       ],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -2107,7 +2123,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": true,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -2124,7 +2140,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": true
     },
@@ -2141,7 +2157,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": true
     },
@@ -2158,7 +2174,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": true
     },
@@ -2175,7 +2191,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": true,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -2194,7 +2210,7 @@
         "routine"
       ],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -2211,7 +2227,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": true,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -2228,7 +2244,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": true
     },
@@ -2245,7 +2261,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": true,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -2264,7 +2280,7 @@
         "routine"
       ],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -2281,7 +2297,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": true,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -2298,7 +2314,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": true,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": true
     },
@@ -2315,7 +2331,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": true,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -2334,7 +2350,7 @@
         "intimation"
       ],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -2351,7 +2367,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": true
     },
@@ -2370,7 +2386,7 @@
         "routine"
       ],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -2387,7 +2403,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -2404,7 +2420,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": true,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -2421,7 +2437,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": true,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -2440,7 +2456,7 @@
         "intimation"
       ],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -2460,7 +2476,7 @@
         "routine"
       ],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -2477,7 +2493,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": true,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -2494,7 +2510,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": true,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -2511,7 +2527,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -2528,7 +2544,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -2545,7 +2561,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -2562,7 +2578,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": true,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -2579,7 +2595,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": true,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -2596,7 +2612,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": true,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -2613,7 +2629,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -2632,7 +2648,7 @@
         "intimation"
       ],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -2649,7 +2665,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -2668,7 +2684,7 @@
         "intimation"
       ],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -2687,7 +2703,7 @@
         "intimation"
       ],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -2704,7 +2720,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": true
     },
@@ -2721,7 +2737,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -2738,7 +2754,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -2755,7 +2771,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": true,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -2772,7 +2788,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": true
     },
@@ -2789,7 +2805,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": true,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -2806,7 +2822,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": true,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     },
@@ -2823,94 +2839,7 @@
       "secondary": [],
       "tags": [],
       "needs_llm": true,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
-      "exchange_summary": null,
-      "material": false
-    },
-    {
-      "id": "2d64174f453b8593",
-      "symbol": "LT",
-      "company": "Larsen & Toubro Limited",
-      "source": "NSE",
-      "filed_at": "2026-11-24T17:33:26+05:30",
-      "exchange_category": "Analysts/Institutional Investor Meet/Con. Call Updates",
-      "subject": "Larsen & Toubro Limited has informed the Exchange about Schedule of meet",
-      "pdf_url": "https://nsearchives.nseindia.in/corporate/PAM_24112026173302_Intimation24112026.pdf",
-      "category": "investor_meetings",
-      "secondary": [],
-      "tags": [],
-      "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
-      "exchange_summary": null,
-      "material": false
-    },
-    {
-      "id": "7854480e2c2f74ac",
-      "symbol": "DIXON",
-      "company": "Dixon Technologies (India) Limited",
-      "source": "NSE",
-      "filed_at": "2026-11-24T15:04:54+05:30",
-      "exchange_category": "Appointment",
-      "subject": "Dixon Technologies (India) Limited has informed the Exchange regarding Appointment of Ms Aruna Jayanthi (DIN: 00817860) as Other of the company w.e.f. November 24, 2026.",
-      "pdf_url": "https://nsearchives.nseindia.in/corporate/DIXON_24112026150148_Reg30DisclosureArunaJayanthi24112026.pdf",
-      "category": "unclassified",
-      "secondary": [],
-      "tags": [],
-      "needs_llm": true,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
-      "exchange_summary": null,
-      "material": false
-    },
-    {
-      "id": "f97f15f668bfe4c4",
-      "symbol": "ASIANPAINT",
-      "company": "Asian Paints Limited",
-      "source": "NSE",
-      "filed_at": "2026-11-24T14:24:16+05:30",
-      "exchange_category": "Analysts/Institutional Investor Meet/Con. Call Updates",
-      "subject": "This is to inform you that the management representatives would be meeting the members of the Promoter(s) & Promoter(s) Group on Friday, 27th November 2026, 4.00 pm (IST) onwards in Mumbai, to brief them on the performance of the Company for the quarter and half year ended 30th September 2026.",
-      "pdf_url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_24112026142403_SEINTIMATIONPROMOTERMEETNOV2026signed.pdf",
-      "category": "results",
-      "secondary": [
-        "investor_meetings"
-      ],
-      "tags": [],
-      "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
-      "exchange_summary": null,
-      "material": true
-    },
-    {
-      "id": "234020465050b62e",
-      "symbol": "BHARTIARTL",
-      "company": "Bharti Airtel Limited",
-      "source": "NSE",
-      "filed_at": "2026-11-24T13:13:15+05:30",
-      "exchange_category": "Action(s) taken or orders passed",
-      "subject": "Bharti Airtel Limited has informed the Exchange about Action(s) taken or orders passed",
-      "pdf_url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_24112026131238_BhartiAirtelSTXdisclosure.pdf",
-      "category": "unclassified",
-      "secondary": [],
-      "tags": [],
-      "needs_llm": true,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
-      "exchange_summary": null,
-      "material": false
-    },
-    {
-      "id": "5861df7de6a11651",
-      "symbol": "POLYCAB",
-      "company": "Polycab India Limited",
-      "source": "NSE",
-      "filed_at": "2026-11-24T10:46:47+05:30",
-      "exchange_category": "General Updates",
-      "subject": "Polycab India Limited has informed the Exchange about Analyst(s)/Investor(s) meet.",
-      "pdf_url": "https://nsearchives.nseindia.in/corporate/POLYCAB_24112026104607_Intimationtostockexchange.pdf",
-      "category": "investor_meetings",
-      "secondary": [],
-      "tags": [],
-      "needs_llm": false,
-      "fetched_at": "2026-12-24T23:24:52+05:30",
+      "fetched_at": "2026-12-25T23:24:42+05:30",
       "exchange_summary": null,
       "material": false
     }
