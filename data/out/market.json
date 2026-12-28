@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T23:24:41+05:30",
+  "generated_at": "2026-12-29T03:10:16+05:30",
   "as_of": "2026-12-24",
   "stocks": [
     {
@@ -147,9 +147,9 @@
       "pct_change": -2.44,
       "vol_ratio": 0.97,
       "sigma": -1.48,
-      "high_52w": 406.6,
+      "high_52w": 403.0,
       "low_52w": 255.0,
-      "pct_from_52w_high": -27.08,
+      "pct_from_52w_high": -26.43,
       "spark": [
         284.05,
         285.0,
@@ -515,9 +515,9 @@
       "pct_change": 0.23,
       "vol_ratio": 0.46,
       "sigma": 0.1,
-      "high_52w": 4289.6,
+      "high_52w": 4279.0,
       "low_52w": 2197.2,
-      "pct_from_52w_high": -25.14,
+      "pct_from_52w_high": -24.96,
       "spark": [
         3180.0,
         3165.2,
@@ -791,9 +791,9 @@
       "pct_change": 0.38,
       "vol_ratio": 1.49,
       "sigma": 0.21,
-      "high_52w": 133.64,
+      "high_52w": 128.48,
       "low_52w": 73.37,
-      "pct_from_52w_high": -42.35,
+      "pct_from_52w_high": -40.04,
       "spark": [
         85.29,
         83.3,
