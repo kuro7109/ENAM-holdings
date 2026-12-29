@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T03:10:16+05:30",
-  "as_of": "2026-12-24",
+  "generated_at": "2026-12-30T00:31:50+05:30",
+  "as_of": "2026-12-28",
   "thresholds": {
     "global": {
       "price_move_pct": 4.0,
@@ -20,6 +20,44 @@
     }
   },
   "alerts": [
+    {
+      "symbol": "ITC",
+      "date": "2026-12-28",
+      "close": 297.2,
+      "pct_change": 0.24,
+      "vol_ratio": 2.27,
+      "sigma": 0.14,
+      "triggers": [
+        {
+          "type": "volume_spike",
+          "value": 2.27,
+          "threshold": 2.0
+        }
+      ],
+      "severity": "medium",
+      "headline": "+0.2% on the day, 2.3x its 20-day avg volume",
+      "name": "ITC",
+      "sector": "FMCG"
+    },
+    {
+      "symbol": "SUZLON",
+      "date": "2026-12-28",
+      "close": 32.2,
+      "pct_change": 3.87,
+      "vol_ratio": 2.98,
+      "sigma": 1.7,
+      "triggers": [
+        {
+          "type": "volume_spike",
+          "value": 2.98,
+          "threshold": 2.0
+        }
+      ],
+      "severity": "medium",
+      "headline": "+3.9% on the day, 3.0x its 20-day avg volume",
+      "name": "Suzlon Energy",
+      "sector": "Renewables"
+    },
     {
       "symbol": "IRFC",
       "date": "2026-12-23",
