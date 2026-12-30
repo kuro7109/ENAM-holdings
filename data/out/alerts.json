@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-30T00:31:50+05:30",
-  "as_of": "2026-12-28",
+  "generated_at": "2026-12-31T04:41:51+05:30",
+  "as_of": "2026-12-29",
   "thresholds": {
     "global": {
       "price_move_pct": 4.0,
@@ -490,25 +490,6 @@
       "headline": "+3.3% on the day, 3.0x its 20-day avg volume, a 2.0σ move for this stock",
       "name": "Hindustan Aeronautics",
       "sector": "Defence"
-    },
-    {
-      "symbol": "INFY",
-      "date": "2026-11-26",
-      "close": 1183.0,
-      "pct_change": 4.69,
-      "vol_ratio": 1.49,
-      "sigma": 2.29,
-      "triggers": [
-        {
-          "type": "price_move",
-          "value": 4.69,
-          "threshold": 4.0
-        }
-      ],
-      "severity": "medium",
-      "headline": "+4.7% on the day, a 2.3σ move for this stock",
-      "name": "Infosys",
-      "sector": "IT Services"
     }
   ]
 }
