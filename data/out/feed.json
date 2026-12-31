@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-31T04:42:14+05:30",
+ "generated_at": "2027-01-01T00:28:01+05:30",
  "window": {
-  "from": "2026-12-01",
-  "to": "2026-12-31",
+  "from": "2026-12-02",
+  "to": "2027-01-01",
   "days": 30
  },
  "weights": {
@@ -29,11 +29,162 @@
   "worth": 40
  },
  "counts": {
-  "routine": 110,
-  "worth": 24,
-  "top": 10
+  "top": 15,
+  "routine": 104,
+  "worth": 20
  },
  "items": [
+  {
+   "id": "eb4fd5b8b742a0bf",
+   "symbol": "HDFCBANK",
+   "name": "HDFC Bank",
+   "sector": "Private Bank",
+   "filed_at": "2026-12-31T20:25:56+05:30",
+   "source": "NSE",
+   "category": "management_change",
+   "tags": [
+    "top_role"
+   ],
+   "title": "HDFC Bank Limited has informed the Exchange regarding Cessation of Mr Kaizad Bharucha as Executive Director of the company w.e.f. December 31, 2026.",
+   "exchange_category": "Cessation",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_31122026202447_SE_Intimation_-_KB.pdf",
+   "summary": "Informs that Mr.",
+   "score": 80.0,
+   "tier": "top",
+   "why": [
+    "Top-role change"
+   ],
+   "enriched": null,
+   "related": [
+    {
+     "id": "183dce44f4d5e5ba",
+     "title": "HDFC Bank Limited has informed the Exchange about change in Management",
+     "pdf_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_31122026185319_SE_Intimation_Gourab_Roy.pdf",
+     "filed_at": "2026-12-31T18:53:56+05:30"
+    }
+   ]
+  },
+  {
+   "id": "497f9d4cb1796abd",
+   "symbol": "ASIANPAINT",
+   "name": "Asian Paints",
+   "sector": "Paints",
+   "filed_at": "2026-12-31T17:47:30+05:30",
+   "source": "NSE",
+   "category": "investor_meetings",
+   "tags": [],
+   "title": "Find enclosed communication with respect to the investor conference to be held on 19th January 2027, wherein the management will brief the investors on the performance of the Company for the quarter and nine months period ending 31st December 2026",
+   "exchange_category": "Analysts/Institutional Investor Meet/Con. Call Updates",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_31122026174649_Investor_conference_Q3_2026-27.pdf",
+   "summary": "Intimated that its Board of Directors meeting will be held on 19th January 2027 to consider the approval of audited standalone and unaudited consolidated financial…",
+   "score": 8.0,
+   "tier": "routine",
+   "why": [],
+   "enriched": null,
+   "related": []
+  },
+  {
+   "id": "ba7b08a51b23cf86",
+   "symbol": "LT",
+   "name": "Larsen & Toubro",
+   "sector": "Capital Goods",
+   "filed_at": "2026-12-31T17:06:59+05:30",
+   "source": "NSE",
+   "category": "M&A",
+   "tags": [],
+   "title": "Larsen & Toubro Limited has informed the Exchange about Completion of Business Transfer Agreement with Vyoma.AI Limited (Vyoma), Wholly owned Subsidiary of the Company and Share Purchase Agreement towards sale of entire stake held in L&T Network Services Private Limited (LTNSPL) to Vyoma",
+   "exchange_category": "General Updates",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/PAM_31122026170608_Intimation311226.pdf",
+   "summary": "Completed the transfer of its Data Center and Cloud Services Business to Vyoma.AI Limited, a wholly owned subsidiary, on a slump sale basis for a total consideration of…",
+   "score": 75.0,
+   "tier": "top",
+   "why": [],
+   "enriched": null,
+   "related": []
+  },
+  {
+   "id": "964184dead8d6c37",
+   "symbol": "RELIANCE",
+   "name": "Reliance Industries",
+   "sector": "Energy & Conglomerate",
+   "filed_at": "2026-12-31T16:45:42+05:30",
+   "source": "NSE",
+   "category": "unclassified",
+   "tags": [
+    "routine"
+   ],
+   "title": "Reliance Industries Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
+   "exchange_category": "Trading Window",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/Bparekh_31122026164454_SE_TWC_311226.pdf",
+   "summary": "Closed the trading window for designated persons.",
+   "score": 1.0,
+   "tier": "routine",
+   "why": [],
+   "enriched": null,
+   "related": []
+  },
+  {
+   "id": "e6267cf5057741c3",
+   "symbol": "ASIANPAINT",
+   "name": "Asian Paints",
+   "sector": "Paints",
+   "filed_at": "2026-12-31T16:27:59+05:30",
+   "source": "NSE",
+   "category": "unclassified",
+   "tags": [
+    "newspaper_ad",
+    "routine"
+   ],
+   "title": "Pursuant to Regulation 30 read with Para A Part A of Schedule III of the Listing Regulations, please find enclosed copies of notice given to the shareholders regarding transfer of equity shares to the IEPF Authority.",
+   "exchange_category": "Copy of Newspaper Publication",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_31122026162626_SEIntimationIEPFNewspaperAdvertisementsigned.pdf",
+   "summary": "Published notices regarding the transfer of equity shares to the Investor Education and Protection Fund Authority in Business Standard, The Free Press Journal,…",
+   "score": 1.0,
+   "tier": "routine",
+   "why": [],
+   "enriched": null,
+   "related": []
+  },
+  {
+   "id": "e9b9e55941a0b6e5",
+   "symbol": "BHARTIARTL",
+   "name": "Bharti Airtel",
+   "sector": "Telecom",
+   "filed_at": "2026-12-31T15:50:10+05:30",
+   "source": "NSE",
+   "category": "unclassified",
+   "tags": [],
+   "title": "Bharti Airtel Limited has informed the Exchange about Action(s) taken or orders passed",
+   "exchange_category": "Action(s) taken or orders passed",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_31122026154456_BhartiAirtelReg30disclosure.pdf",
+   "summary": "Disclosed notices from the Department of Telecommunications regarding alleged violations of subscriber verification norms.",
+   "score": 5.0,
+   "tier": "routine",
+   "why": [],
+   "enriched": null,
+   "related": []
+  },
+  {
+   "id": "d1b34f424420ccd1",
+   "symbol": "DIXON",
+   "name": "Dixon Technologies",
+   "sector": "Electronics Mfg",
+   "filed_at": "2026-12-31T12:41:28+05:30",
+   "source": "NSE",
+   "category": "unclassified",
+   "tags": [
+    "routine"
+   ],
+   "title": "Dixon Technologies (India) Limited has informed the Exchange regarding 'ESG Rating assigned by NSE Sustainability Ratings & Analytics Limited for FY 2026'.",
+   "exchange_category": "Updates",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/DIXON_31122026124044_ESGRating-_NSE30122026.pdf",
+   "summary": "On 30th December, 2026.",
+   "score": 1.0,
+   "tier": "routine",
+   "why": [],
+   "enriched": null,
+   "related": []
+  },
   {
    "id": "e7e3ec5301d73331",
    "symbol": "IRFC",
@@ -144,11 +295,21 @@
    "exchange_category": "Allotment of Securities",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_30122026113951_REG30_Allotment_intimation.pdf",
    "summary": "Allotted 1,12,000 Secured Redeemable Non-Convertible Debentures on 30 December 2026.",
-   "score": 60.0,
-   "tier": "worth",
-   "why": [],
+   "score": 80.0,
+   "tier": "top",
+   "why": [
+    "Stock moved on it"
+   ],
    "enriched": null,
-   "related": []
+   "related": [],
+   "alert": {
+    "date": "2026-12-30",
+    "pct_change": 2.3,
+    "vol_ratio": 2.33,
+    "sigma": 1.17,
+    "headline": "+2.3% on the day, 2.3x its 20-day avg volume",
+    "severity": "medium"
+   }
   },
   {
    "id": "a95da446e57652a9",
@@ -163,9 +324,11 @@
    "exchange_category": "Analysts/Institutional Investor Meet/Con. Call Updates",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/DIXON_30122026100016_InvestorMeetOutcome30122026.pdf",
    "summary": "Dixon Technologies held an in-person one-on-one meeting with DSP Mutual Fund on 29th December 2026 at 12:30 P.M.",
-   "score": 8.0,
+   "score": 28.0,
    "tier": "routine",
-   "why": [],
+   "why": [
+    "Stock moved on it"
+   ],
    "enriched": null,
    "related": [
     {
@@ -180,7 +343,15 @@
      "pdf_url": "https://nsearchives.nseindia.in/corporate/DIXON_30122026091350_InvestorMeetIntimation301202026.pdf",
      "filed_at": "2026-12-30T09:14:19+05:30"
     }
-   ]
+   ],
+   "alert": {
+    "date": "2026-12-30",
+    "pct_change": -5.94,
+    "vol_ratio": 11.81,
+    "sigma": -2.28,
+    "headline": "-5.9% on the day, 11.8x its 20-day avg volume, a 2.3σ move for this stock",
+    "severity": "high"
+   }
   },
   {
    "id": "dd2f96a2175483c8",
@@ -195,11 +366,21 @@
    "exchange_category": "Updates",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/DIXON_29122026191520_HKCAnnouncement.pdf",
    "summary": "Dixon Technologies (India) Limited has ceased the proposed joint venture arrangement with HKC Overseas Limited for its subsidiary Dixon Display Technologies Private…",
-   "score": 75.0,
+   "score": 95.0,
    "tier": "top",
-   "why": [],
+   "why": [
+    "Stock moved on it"
+   ],
    "enriched": null,
-   "related": []
+   "related": [],
+   "alert": {
+    "date": "2026-12-30",
+    "pct_change": -5.94,
+    "vol_ratio": 11.81,
+    "sigma": -2.28,
+    "headline": "-5.9% on the day, 11.8x its 20-day avg volume, a 2.3σ move for this stock",
+    "severity": "high"
+   }
   },
   {
    "id": "350385341db0a40e",
@@ -289,11 +470,21 @@
    "exchange_category": "Trading Window",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_29122026163405_TWC_Intimation.pdf",
    "summary": "Closed the trading window for designated persons and their immediate relatives from Friday, 1 January 2027.",
-   "score": 1.0,
+   "score": 21.0,
    "tier": "routine",
-   "why": [],
+   "why": [
+    "Stock moved on it"
+   ],
    "enriched": null,
-   "related": []
+   "related": [],
+   "alert": {
+    "date": "2026-12-30",
+    "pct_change": 2.3,
+    "vol_ratio": 2.33,
+    "sigma": 1.17,
+    "headline": "+2.3% on the day, 2.3x its 20-day avg volume",
+    "severity": "medium"
+   }
   },
   {
    "id": "897a0b60c3971297",
@@ -370,11 +561,21 @@
    "exchange_category": "Action(s) taken or orders passed",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_29122026134034_Reg30IntimationPenaltyOrderHaryana_Signed.pdf",
    "summary": "Intimates that the Deputy Excise and Taxation Commissioner, Rohtak, Haryana, passed an order on 28th December 2026 under the Central Goods and Services Tax Act, 2017,…",
-   "score": 65.0,
-   "tier": "worth",
-   "why": [],
+   "score": 85.0,
+   "tier": "top",
+   "why": [
+    "Stock moved on it"
+   ],
    "enriched": null,
-   "related": []
+   "related": [],
+   "alert": {
+    "date": "2026-12-30",
+    "pct_change": -1.23,
+    "vol_ratio": 2.09,
+    "sigma": -0.83,
+    "headline": "-1.2% on the day, 2.1x its 20-day avg volume",
+    "severity": "medium"
+   }
   },
   {
    "id": "a42ea487b2254823",
@@ -450,11 +651,21 @@
    "exchange_category": "Trading Window",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/POLYCAB_28122026160632_Intimation_Trading_Window_Closure.pdf",
    "summary": "Closed its trading window for designated persons and their immediate relatives.",
-   "score": 1.0,
+   "score": 21.0,
    "tier": "routine",
-   "why": [],
+   "why": [
+    "Stock moved on it"
+   ],
    "enriched": null,
-   "related": []
+   "related": [],
+   "alert": {
+    "date": "2026-12-30",
+    "pct_change": -5.1,
+    "vol_ratio": 3.82,
+    "sigma": -2.98,
+    "headline": "-5.1% on the day, 3.8x its 20-day avg volume, a 3.0σ move for this stock",
+    "severity": "high"
+   }
   },
   {
    "id": "d274ece07d0041a1",
@@ -469,11 +680,21 @@
    "exchange_category": "Appointment",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/PERSISTENTUSER1_28122026133720_PSL_UpdateonthechangeinDirectorshipoftheCompanysigned.pdf",
    "summary": "Intimates that Ms.",
-   "score": 55.0,
-   "tier": "worth",
-   "why": [],
+   "score": 75.0,
+   "tier": "top",
+   "why": [
+    "Stock moved on it"
+   ],
    "enriched": null,
-   "related": []
+   "related": [],
+   "alert": {
+    "date": "2026-12-30",
+    "pct_change": 0.51,
+    "vol_ratio": 2.64,
+    "sigma": 0.28,
+    "headline": "+0.5% on the day, 2.6x its 20-day avg volume",
+    "severity": "medium"
+   }
   },
   {
    "id": "1ec47c5a32268bbb",
@@ -548,7 +769,7 @@
    "title": "Bharti Airtel Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
    "exchange_category": "Trading Window",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_24122026225619_Intimation.pdf",
-   "summary": "Closed its trading window for dealing in company securities starting Friday, January 01, 2027.",
+   "summary": null,
    "score": 1.0,
    "tier": "routine",
    "why": [],
@@ -569,7 +790,7 @@
    "title": "Persistent Systems Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
    "exchange_category": "Trading Window",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/PERSISTENTUSER1_24122026222224_PSLIntimationofclosureoftradingwindowsigned.pdf",
-   "summary": "Intimates the closure of the trading window under SEBI PIT Regulations 2015.",
+   "summary": null,
    "score": 1.0,
    "tier": "routine",
    "why": [],
@@ -588,7 +809,7 @@
    "title": "Infosys Limited has informed the Exchange about stepdown majority owned subsidiary Stater Belgium N.V./S.A. has entered into a joint venture agreement with HypoPass CV.",
    "exchange_category": "General Updates",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/Infosys_24122026205900_SE_Intimation_24122026_Hypopass.pdf",
-   "summary": "Infosys Limited’s majority owned subsidiary Stater Belgium N.V./S.A.",
+   "summary": null,
    "score": 75.0,
    "tier": "top",
    "why": [],
@@ -609,7 +830,7 @@
    "title": "Indian Railway Finance Corporation Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
    "exchange_category": "Trading Window",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/IRFC_24122026172612_SETradingWindow31122026.pdf",
-   "summary": "Intimates the closure of the trading window for equity shares and listed debt securities.",
+   "summary": null,
    "score": 1.0,
    "tier": "routine",
    "why": [],
@@ -630,7 +851,7 @@
    "title": "Maruti Suzuki India Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
    "exchange_category": "Trading Window",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/MARUTIASHISH_24122026171153_STxIntimation_TWClosure_24Dec2026.pdf",
-   "summary": "Closed the trading window for designated persons.",
+   "summary": null,
    "score": 1.0,
    "tier": "routine",
    "why": [],
@@ -652,7 +873,7 @@
    "title": "This is to inform that SEBI vide its Circular dated 30th January 2026, has decided to open a special window for a period of one year from 5th February 2026 to 4th February 2027 to facilitate transfer and dematerialisation of physical shares of the Company. Pursuant to the said Circular, please find attached copies of notice given to the investors of the Company.",
    "exchange_category": "Copy of Newspaper Publication",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_24122026160748_SEIntimationSigned.pdf",
-   "summary": "Informs investors of a special window from 5th February 2026 to 4th February 2027 to facilitate transfer and dematerialisation of physical shares sold or purchased…",
+   "summary": null,
    "score": 1.0,
    "tier": "routine",
    "why": [],
@@ -673,7 +894,7 @@
    "title": "Suzlon Energy Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
    "exchange_category": "Trading Window",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/SUZLON1_24122026150920_Suzlon24122026.pdf",
-   "summary": "Closed its trading window for insiders.",
+   "summary": null,
    "score": 21.0,
    "tier": "routine",
    "why": [
@@ -704,7 +925,7 @@
    "title": "HDFC Bank Limited has informed the Exchange regarding Allotment of 242242 Shares.",
    "exchange_category": "ESOP/ESOS/ESPS",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK_24122026124024_SELetterESOP24122026.pdf",
-   "summary": "HDFC Bank allotted 2,42,242 equity shares to employees on December 24, 2026, pursuant to the exercise of options and restricted stock units under its Employees Stock…",
+   "summary": null,
    "score": 1.0,
    "tier": "routine",
    "why": [],
@@ -2907,277 +3128,6 @@
    "pdf_url": "https://nsearchives.nseindia.in/corporate/PAM_02122026112330_PressRelease02122026-1.pdf",
    "summary": null,
    "score": 5.0,
-   "tier": "routine",
-   "why": [],
-   "enriched": null,
-   "related": []
-  },
-  {
-   "id": "b7c87159045ec096",
-   "symbol": "INFY",
-   "name": "Infosys",
-   "sector": "IT Services",
-   "filed_at": "2026-12-01T20:36:01+05:30",
-   "source": "NSE",
-   "category": "investor_meetings",
-   "tags": [],
-   "title": "Infosys Limited has informed the Exchange regarding 'Investor Conference'.",
-   "exchange_category": "Updates",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/Infosys_01122026203548_SE_filing_Investor_conference_01122026.pdf",
-   "summary": null,
-   "score": 8.0,
-   "tier": "routine",
-   "why": [],
-   "enriched": null,
-   "related": []
-  },
-  {
-   "id": "d8942c4b3f1a4efe",
-   "symbol": "DIXON",
-   "name": "Dixon Technologies",
-   "sector": "Electronics Mfg",
-   "filed_at": "2026-12-01T18:20:28+05:30",
-   "source": "NSE",
-   "category": "investor_meetings",
-   "tags": [],
-   "title": "Dixon Technologies (India) Limited has informed the Exchange about Outcome of Analyst/ Institutional Investor Meet",
-   "exchange_category": "Analysts/Institutional Investor Meet/Con. Call Updates",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/DIXON_01122026182017_InvestorMeetOutcome01122026.pdf",
-   "summary": null,
-   "score": 28.0,
-   "tier": "routine",
-   "why": [
-    "Stock moved on it"
-   ],
-   "enriched": null,
-   "related": [],
-   "alert": {
-    "date": "2026-12-04",
-    "pct_change": -3.14,
-    "vol_ratio": 2.12,
-    "sigma": -1.29,
-    "headline": "-3.1% on the day, 2.1x its 20-day avg volume",
-    "severity": "medium"
-   }
-  },
-  {
-   "id": "a0c0526ceb94e98e",
-   "symbol": "TRENT",
-   "name": "Trent",
-   "sector": "Retail",
-   "filed_at": "2026-12-01T16:34:04+05:30",
-   "source": "NSE",
-   "category": "investor_meetings",
-   "tags": [
-    "intimation"
-   ],
-   "title": "Trent Limited has informed the Exchange about Intimation of schedule of Analyst / Institutional Investors Meeting",
-   "exchange_category": "Analysts/Institutional Investor Meet/Con. Call Updates",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/TRENT_01122026163238_InvestorAnalystMeeting1122026.pdf",
-   "summary": null,
-   "score": 21.6,
-   "tier": "routine",
-   "why": [
-    "Stock moved on it"
-   ],
-   "enriched": null,
-   "related": [],
-   "alert": {
-    "date": "2026-12-02",
-    "pct_change": 3.76,
-    "vol_ratio": 2.77,
-    "sigma": 1.65,
-    "headline": "+3.8% on the day, 2.8x its 20-day avg volume",
-    "severity": "medium"
-   }
-  },
-  {
-   "id": "7165bdfff695c66c",
-   "symbol": "RELIANCE",
-   "name": "Reliance Industries",
-   "sector": "Energy & Conglomerate",
-   "filed_at": "2026-12-01T16:23:50+05:30",
-   "source": "NSE",
-   "category": "unclassified",
-   "tags": [],
-   "title": "Reliance Industries Limited has informed the Exchange about Action(s) taken or orders passed",
-   "exchange_category": "Action(s) taken or orders passed",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/Bparekh_01122026162251_RIL_SE_011226.pdf",
-   "summary": null,
-   "score": 5.0,
-   "tier": "routine",
-   "why": [],
-   "enriched": null,
-   "related": []
-  },
-  {
-   "id": "c3810f005cde3a9f",
-   "symbol": "SUNPHARMA",
-   "name": "Sun Pharma",
-   "sector": "Pharma",
-   "filed_at": "2026-12-01T15:59:26+05:30",
-   "source": "NSE",
-   "category": "management_change",
-   "tags": [],
-   "title": "Sun Pharmaceutical Industries Limited has informed the Exchange about Resignation of Director/KMP/SMP",
-   "exchange_category": "Resignation of Director/KMP/SMP",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/SUNPHARMA_ROID_105447_KMP_Doc.zip",
-   "summary": null,
-   "score": 55.0,
-   "tier": "worth",
-   "why": [],
-   "enriched": null,
-   "related": [
-    {
-     "id": "3d9b0fd0f968a808",
-     "title": "Resignation of Senior Management Personnel",
-     "pdf_url": "https://nsearchives.nseindia.in/corporate/SUNSEC_01122026154550_SEIntimationforresignationofSMP.pdf",
-     "filed_at": "2026-12-01T15:46:45+05:30"
-    }
-   ]
-  },
-  {
-   "id": "df65d34532722b20",
-   "symbol": "PERSISTENT",
-   "name": "Persistent Systems",
-   "sector": "IT Services",
-   "filed_at": "2026-12-01T13:35:40+05:30",
-   "source": "NSE",
-   "category": "press_release",
-   "tags": [],
-   "title": "Persistent Systems Limited has informed the Exchange regarding a press release dated December 01, 2026, titled \"Persistent Launches Forward Deployed Engineering Program Integrated with Microsoft Foundry to Accelerate Enterprise Agentic AI Adoption \".",
-   "exchange_category": "Press Release",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/PERSISTENTUSER1_01122026133530_PSLPressReleaseDecember12026signed.pdf",
-   "summary": null,
-   "score": 30.0,
-   "tier": "routine",
-   "why": [],
-   "enriched": null,
-   "related": []
-  },
-  {
-   "id": "d44c4576c7e34b8f",
-   "symbol": "HAL",
-   "name": "Hindustan Aeronautics",
-   "sector": "Defence",
-   "filed_at": "2026-12-01T13:29:41+05:30",
-   "source": "NSE",
-   "category": "unclassified",
-   "tags": [],
-   "title": "Hindustan Aeronautics Limited has informed the Exchange about General Updates",
-   "exchange_category": "General Updates",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/HAL_01122026132928_ChangeInMngt_01122026.pdf",
-   "summary": null,
-   "score": 25.0,
-   "tier": "routine",
-   "why": [
-    "Stock moved on it"
-   ],
-   "enriched": null,
-   "related": [],
-   "alert": {
-    "date": "2026-12-01",
-    "pct_change": 2.57,
-    "vol_ratio": 2.33,
-    "sigma": 1.45,
-    "headline": "+2.6% on the day, 2.3x its 20-day avg volume",
-    "severity": "medium"
-   }
-  },
-  {
-   "id": "db9cde883eaebccb",
-   "symbol": "SUZLON",
-   "name": "Suzlon Energy",
-   "sector": "Renewables",
-   "filed_at": "2026-12-01T13:11:15+05:30",
-   "source": "NSE",
-   "category": "unclassified",
-   "tags": [
-    "routine"
-   ],
-   "title": "Suzlon Energy Limited has informed the Exchange regarding Allotment of 533849 Shares.",
-   "exchange_category": "ESOP/ESOS/ESPS",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/SUZLON1_01122026131022_Suzlon01122026.pdf",
-   "summary": null,
-   "score": 1.0,
-   "tier": "routine",
-   "why": [],
-   "enriched": null,
-   "related": []
-  },
-  {
-   "id": "4f97f2cbdb5b2947",
-   "symbol": "MARUTI",
-   "name": "Maruti Suzuki",
-   "sector": "Auto",
-   "filed_at": "2026-12-01T12:43:18+05:30",
-   "source": "NSE",
-   "category": "unclassified",
-   "tags": [],
-   "title": "Maruti Suzuki India Limited has informed the Exchange about Maruti Suzuki Production Volume: November 2026",
-   "exchange_category": "General Updates",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/MARUTI_01122026124211_STxIntimation_Prod_Nov2026.pdf",
-   "summary": null,
-   "score": 5.0,
-   "tier": "routine",
-   "why": [],
-   "enriched": null,
-   "related": []
-  },
-  {
-   "id": "4b25283827b5601c",
-   "symbol": "MARUTI",
-   "name": "Maruti Suzuki",
-   "sector": "Auto",
-   "filed_at": "2026-12-01T12:29:19+05:30",
-   "source": "NSE",
-   "category": "press_release",
-   "tags": [],
-   "title": "Maruti Suzuki India Limited has informed the Exchange regarding a press release dated December 01, 2026, titled \"Maruti Suzuki sales in November 2026\".",
-   "exchange_category": "Press Release",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/MARUTI_01122026122054_STxIntimation_Sales_Nov2026.pdf",
-   "summary": null,
-   "score": 30.0,
-   "tier": "routine",
-   "why": [],
-   "enriched": null,
-   "related": []
-  },
-  {
-   "id": "02088fb16abdbb4d",
-   "symbol": "LT",
-   "name": "Larsen & Toubro",
-   "sector": "Capital Goods",
-   "filed_at": "2026-12-01T10:41:09+05:30",
-   "source": "NSE",
-   "category": "unclassified",
-   "tags": [],
-   "title": "Larsen & Toubro Limited has informed the Exchange about Bagging/Receiving of orders/contracts",
-   "exchange_category": "Bagging/Receiving of orders/contracts",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/PAM_01122026104052_PressRelease01122026.pdf",
-   "summary": null,
-   "score": 5.0,
-   "tier": "routine",
-   "why": [],
-   "enriched": null,
-   "related": []
-  },
-  {
-   "id": "0dd5083eded26299",
-   "symbol": "INFY",
-   "name": "Infosys",
-   "sector": "IT Services",
-   "filed_at": "2026-12-01T07:59:52+05:30",
-   "source": "NSE",
-   "category": "unclassified",
-   "tags": [
-    "routine"
-   ],
-   "title": "Infosys Limited has informed the Exchange regarding Allotment of 283474 Shares.",
-   "exchange_category": "ESOP/ESOS/ESPS",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/Infosys_01122026075915_ESOP_Allotment_Batch102.pdf",
-   "summary": null,
-   "score": 1.0,
    "tier": "routine",
    "why": [],
    "enriched": null,
